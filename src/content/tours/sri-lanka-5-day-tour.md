@@ -59,7 +59,7 @@ exclusions:
 priceNote: Price depends on hotel class, season and group size — ask for a quote.
 reviewed: false
 heroImage: ../../assets/images/photos/nuwara-eliya.jpg
-heroAlt: Rolling tea plantations in the hills near Nuwara Eliya
+heroAlt: Terraced tea estates and a waterfall in the green hills of Nuwara Eliya
 ---
 
 Every tour is private and can be changed: add days, swap hotels, include flights or a visa, or combine it with an Ayurveda stay. Tell us what you like and we will send a tailored plan.

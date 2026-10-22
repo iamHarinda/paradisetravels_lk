@@ -107,7 +107,7 @@ exclusions:
 priceNote: Price depends on hotel class, season and group size — ask for a quote.
 reviewed: false
 heroImage: ../../assets/images/photos/sigiriya-view.jpg
-heroAlt: Sigiriya rock seen from above the surrounding plains and hills
+heroAlt: Sigiriya rock fortress seen from Pidurangala, with forest and hills to the horizon
 ---
 
 Every tour is private and can be changed: add days, swap hotels, include flights or a visa, or combine it with an Ayurveda stay. Tell us what you like and we will send a tailored plan.

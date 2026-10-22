@@ -31,7 +31,7 @@ seo:
   keyword: dambulla cave temple
 reviewed: false
 heroImage: ../../assets/images/photos/dambulla.jpg
-heroAlt: Painted ceiling and Buddha statues inside the Dambulla cave temple
+heroAlt: Golden seated Buddha statues beneath the painted rock ceiling of the Dambulla cave temple
 ---
 
 The Dambulla cave temple complex is a UNESCO World Heritage Site: a series of caves under a huge rock, filled with Buddha statues and painted ceilings. It sits on the road between Kandy and Sigiriya, so it fits easily into a Cultural Triangle day.

@@ -29,7 +29,7 @@ seo:
   keyword: whale watching sri lanka
 reviewed: false
 heroImage: ../../assets/images/photos/whale.jpg
-heroAlt: The tail of a blue whale diving off the south coast of Sri Lanka
+heroAlt: The tail fluke of a blue whale rising from the Indian Ocean off southern Sri Lanka
 ---
 
 Whales pass close to Sri Lanka’s coast, and boat trips go out from Mirissa in the south (roughly November–April) and Trincomalee in the east (roughly May–October). Sightings are not guaranteed; choose an operator that follows responsible-viewing guidelines.

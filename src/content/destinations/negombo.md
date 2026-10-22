@@ -34,7 +34,7 @@ seo:
   keyword: negombo sri lanka
 reviewed: false
 heroImage: ../../assets/images/photos/negombo.jpg
-heroAlt: Palm trees on the beach at Negombo
+heroAlt: Traditional oruwa sailing boats out on the sea off Negombo
 ---
 
 Negombo sits a short drive from the international airport, which makes it the most practical place to sleep after a late arrival or before an early flight. It has a long beach, a busy fishing community and a lagoon lined with mangroves.

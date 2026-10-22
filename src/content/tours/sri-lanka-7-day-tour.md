@@ -71,7 +71,7 @@ exclusions:
 priceNote: Price depends on hotel class, season and group size — ask for a quote.
 reviewed: false
 heroImage: ../../assets/images/photos/ella-train.jpg
-heroAlt: A blue train crossing the Nine Arch Bridge near Ella
+heroAlt: A blue train crossing the Nine Arches Bridge through misty forest near Ella
 ---
 
 Every tour is private and can be changed: add days, swap hotels, include flights or a visa, or combine it with an Ayurveda stay. Tell us what you like and we will send a tailored plan.

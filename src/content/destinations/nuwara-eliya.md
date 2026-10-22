@@ -32,7 +32,7 @@ seo:
   keyword: nuwara eliya
 reviewed: false
 heroImage: ../../assets/images/photos/nuwara-eliya.jpg
-heroAlt: Rolling tea plantations in the hills near Nuwara Eliya
+heroAlt: Terraced tea estates and a waterfall in the green hills of Nuwara Eliya
 ---
 
 Nuwara Eliya sits high in the central hills, surrounded by tea estates. The climate is cool, the gardens and bungalows recall the colonial era, and early mornings bring mist over the plantations. It is the base for Horton Plains National Park and the walk to World’s End.

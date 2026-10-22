@@ -32,7 +32,7 @@ seo:
   keyword: trincomalee
 reviewed: false
 heroImage: ../../assets/images/photos/trincomalee.jpg
-heroAlt: White sand and clear water at Pigeon Island near Trincomalee
+heroAlt: White sand and clear water at Pigeon Island National Park, Trincomalee
 ---
 
 Trincomalee sits on one of the finest natural harbours in the world. North of town, the beaches of Uppuveli and Nilaveli are calm and clear during the east-coast season, roughly May to September — exactly when the west and south are wet.

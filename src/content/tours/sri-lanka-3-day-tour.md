@@ -55,7 +55,7 @@ exclusions:
 priceNote: Price depends on hotel class, season and group size — ask for a quote.
 reviewed: false
 heroImage: ../../assets/images/photos/kandy.jpg
-heroAlt: Kandy Lake with the Temple of the Sacred Tooth Relic on the shore
+heroAlt: The octagonal Paththirippuwa of the Temple of the Sacred Tooth Relic, Kandy, lit at dusk
 ---
 
 Every tour is private and can be changed: add days, swap hotels, include flights or a visa, or combine it with an Ayurveda stay. Tell us what you like and we will send a tailored plan.

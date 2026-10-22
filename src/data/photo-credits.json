@@ -1,67 +1,67 @@
 {
   "colombo": {
     "file": "colombo.jpg",
-    "alt": "Galle Face promenade and beach with the Colombo skyline",
-    "title": "Colombo galle face beach.JPG",
-    "author": "Saqib Qayyum",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Colombo_galle_face_beach.JPG"
+    "alt": "The Lotus Tower rising over Beira Lake in Colombo",
+    "title": "Blue lotus tower.jpg",
+    "author": "Mohamed Rilwan1210",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Blue_lotus_tower.jpg"
   },
   "negombo": {
     "file": "negombo.jpg",
-    "alt": "Palm trees on the beach at Negombo",
-    "title": "Negombo Beach, Sri Lanka.jpg",
-    "author": "S B from Sydney, Australia",
+    "alt": "Traditional oruwa sailing boats out on the sea off Negombo",
+    "title": "Boats near Negombo beach, Sri Lanka.jpg",
+    "author": "Indi Samarajiva from Colombo, Sri Lanka",
     "license": "CC BY 2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Negombo_Beach,_Sri_Lanka.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Boats_near_Negombo_beach,_Sri_Lanka.jpg"
   },
   "kandy": {
     "file": "kandy.jpg",
-    "alt": "Kandy Lake with the Temple of the Sacred Tooth Relic on the shore",
-    "title": "Sacred Tooth Relic Temple 1.jpg",
-    "author": "Philip Nalangan",
+    "alt": "The octagonal Paththirippuwa of the Temple of the Sacred Tooth Relic, Kandy, lit at dusk",
+    "title": "Paththirippuwa i el fossat.jpg",
+    "author": "Josep Renalias Lohen11",
     "license": "CC BY 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Sacred_Tooth_Relic_Temple_1.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Paththirippuwa_i_el_fossat.jpg"
   },
   "sigiriya": {
     "file": "sigiriya.jpg",
-    "alt": "The rock fortress of Sigiriya rising above the forest",
-    "title": "Sigirîya Lion Rock (36231936082).jpg",
-    "author": "V. Epiney",
-    "license": "CC BY-SA 2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Sigir%C3%AEya_Lion_Rock_(36231936082).jpg"
-  },
-  "sigiriya-view": {
-    "file": "sigiriya-view.jpg",
-    "alt": "Sigiriya rock seen from above the surrounding plains and hills",
-    "title": "Sigiriya Rock Fortress View from Pidurangala Rock.jpg",
-    "author": "Gayomiw",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Sigiriya_Rock_Fortress_View_from_Pidurangala_Rock.jpg"
-  },
-  "sigiriya-gardens": {
-    "file": "sigiriya-gardens.jpg",
-    "alt": "The water gardens leading to Sigiriya rock",
+    "alt": "Sigiriya Lion Rock rising above the royal water gardens",
     "title": "Sigiriya.jpg",
     "author": "Bernard Gagnon",
     "license": "CC BY-SA 3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Sigiriya.jpg"
   },
+  "sigiriya-view": {
+    "file": "sigiriya-view.jpg",
+    "alt": "Sigiriya rock fortress seen from Pidurangala, with forest and hills to the horizon",
+    "title": "Sigiriya-Panorama.jpg",
+    "author": "Wimukthi Bandara",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sigiriya-Panorama.jpg"
+  },
+  "sigiriya-gardens": {
+    "file": "sigiriya-gardens.jpg",
+    "alt": "The garden path leading through the water gardens to Sigiriya rock",
+    "title": "Front view of sigiriya Fortress.jpg",
+    "author": "WKMI96",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Front_view_of_sigiriya_Fortress.jpg"
+  },
   "dambulla": {
     "file": "dambulla.jpg",
-    "alt": "Painted ceiling and Buddha statues inside the Dambulla cave temple",
-    "title": "Buddha Dambulla 4.jpg",
-    "author": "Philip Nalangan",
-    "license": "CC BY 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Buddha_Dambulla_4.jpg"
+    "alt": "Golden seated Buddha statues beneath the painted rock ceiling of the Dambulla cave temple",
+    "title": "Dambulla Royal Cave Temple 8.jpg",
+    "author": "Dulakshi",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dambulla_Royal_Cave_Temple_8.jpg"
   },
   "anuradhapura": {
     "file": "anuradhapura.jpg",
-    "alt": "The white dome of Ruwanwelisaya stupa in Anuradhapura",
-    "title": "Ruwanwelisaya Stupa view2.JPG",
-    "author": "Saqib Qayyum",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Ruwanwelisaya_Stupa_view2.JPG"
+    "alt": "Ruwanwelisaya stupa in Anuradhapura, ringed by Buddhist flags and its elephant wall",
+    "title": "Ruwanwelisaya side view.jpg",
+    "author": "AKS.9955",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ruwanwelisaya_side_view.jpg"
   },
   "polonnaruwa": {
     "file": "polonnaruwa.jpg",
@@ -73,27 +73,27 @@
   },
   "nuwara-eliya": {
     "file": "nuwara-eliya.jpg",
-    "alt": "Rolling tea plantations in the hills near Nuwara Eliya",
-    "title": "Tea-plantation Nuwara Eliya-2567.jpg",
-    "author": "Bergentroll",
-    "license": "CC0",
-    "source": "https://commons.wikimedia.org/wiki/File:Tea-plantation_Nuwara_Eliya-2567.jpg"
+    "alt": "Terraced tea estates and a waterfall in the green hills of Nuwara Eliya",
+    "title": "Plantations de thé dans la région de Nuwara Eliya.jpg",
+    "author": "Dinkum",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Plantations_de_th%C3%A9_dans_la_r%C3%A9gion_de_Nuwara_Eliya.jpg"
   },
   "ella": {
     "file": "ella.jpg",
-    "alt": "The Nine Arch Bridge curving through the forest near Ella",
-    "title": "Nine Arch Bridge, Demodara Ella.jpg",
-    "author": "Dr.S.Rajivraja",
+    "alt": "The Nine Arches Bridge curving past tea terraces near Ella",
+    "title": "Nine arch Sri Lanka.jpg",
+    "author": "Janith Pramuditha",
     "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Nine_Arch_Bridge,_Demodara_Ella.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Nine_arch_Sri_Lanka.jpg"
   },
   "ella-train": {
     "file": "ella-train.jpg",
-    "alt": "A blue train crossing the Nine Arch Bridge near Ella",
-    "title": "Nine Arch Bridge in Ella.jpg",
-    "author": "Dilshan255",
+    "alt": "A blue train crossing the Nine Arches Bridge through misty forest near Ella",
+    "title": "The nine arch.jpg",
+    "author": "Malake100",
     "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Nine_Arch_Bridge_in_Ella.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:The_nine_arch.jpg"
   },
   "yala": {
     "file": "yala.jpg",
@@ -113,19 +113,19 @@
   },
   "minneriya": {
     "file": "minneriya.jpg",
-    "alt": "A wild elephant and her suckling calf on the grasslands of Minneriya National Park",
-    "title": "Elephas maximus maximus - 01.jpg",
-    "author": "Carlos Delgado",
+    "alt": "A herd of wild elephants gathering on the grasslands of Minneriya National Park",
+    "title": "Minneriya National Park, elephants gathering.jpg",
+    "author": "Walter Gehr",
     "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Elephas_maximus_maximus_-_01.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Minneriya_National_Park,_elephants_gathering.jpg"
   },
   "galle": {
     "file": "galle.jpg",
-    "alt": "Galle Fort ramparts and lighthouse beside the sea",
-    "title": "Galle Fort lighthouse Leuchtturm (35113214702).jpg",
-    "author": "FLASHPACKER TRAVELGUIDE",
-    "license": "CC BY-SA 2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Galle_Fort_lighthouse_Leuchtturm_(35113214702).jpg"
+    "alt": "Aerial view of Galle Fort, its ramparts and red-roofed old town on a headland in the sea",
+    "title": "Galle Fort.jpg",
+    "author": "Rovin Shanila",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Galle_Fort.jpg"
   },
   "mirissa": {
     "file": "mirissa.jpg",
@@ -137,11 +137,11 @@
   },
   "trincomalee": {
     "file": "trincomalee.jpg",
-    "alt": "White sand and clear water at Pigeon Island near Trincomalee",
-    "title": "SriLanka PigeonIsland CGM 2019.jpg",
-    "author": "Chiranmayu Medis",
+    "alt": "White sand and clear water at Pigeon Island National Park, Trincomalee",
+    "title": "Pigeon Island National Park, Trincomalee.jpg",
+    "author": "AntanO",
     "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:SriLanka_PigeonIsland_CGM_2019.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Pigeon_Island_National_Park,_Trincomalee.jpg"
   },
   "arugam-bay": {
     "file": "arugam-bay.jpg",
@@ -169,11 +169,11 @@
   },
   "whale": {
     "file": "whale.jpg",
-    "alt": "The tail of a blue whale diving off the south coast of Sri Lanka",
-    "title": "Mirissa, whale watching, blue whale (6917912897).jpg",
-    "author": "Arian Zwegers",
-    "license": "CC BY 2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Mirissa,_whale_watching,_blue_whale_(6917912897).jpg"
+    "alt": "The tail fluke of a blue whale rising from the Indian Ocean off southern Sri Lanka",
+    "title": "Blue Whale Tail Fluke, Indian Ocean.JPG",
+    "author": "Arvindkumarn",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Blue_Whale_Tail_Fluke,_Indian_Ocean.JPG"
   },
   "airport": {
     "file": "airport.jpg",
@@ -217,11 +217,11 @@
   },
   "colombo-fort": {
     "file": "colombo-fort.jpg",
-    "alt": "Colonial-era buildings in the Fort district of Colombo",
-    "title": "Colombo Galle Face Roundabout.JPG",
-    "author": "Adbar",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Colombo_Galle_Face_Roundabout.JPG"
+    "alt": "The Colombo skyline seen across the water",
+    "title": "Colombo skyline 2024.jpg",
+    "author": "T Chamika",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Colombo_skyline_2024.jpg"
   },
   "yala-elephants": {
     "file": "yala-elephants.jpg",
@@ -297,11 +297,11 @@
   },
   "galle-lighthouse": {
     "file": "galle-lighthouse.jpg",
-    "alt": "The white lighthouse on the ramparts of Galle Fort",
-    "title": "Lighthouse, Galle Fort 0735.jpg",
-    "author": "Michael Gunther",
+    "alt": "The ramparts of Galle Fort with the Meeran Mosque and lighthouse beside the sea",
+    "title": "Galle Fort, Sri Lanka.JPG",
+    "author": "Grayswoodsurrey",
     "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Lighthouse,_Galle_Fort_0735.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Galle_Fort,_Sri_Lanka.JPG"
   },
   "hikkaduwa": {
     "file": "hikkaduwa.jpg",
@@ -377,10 +377,10 @@
   },
   "adams-peak": {
     "file": "adams-peak.jpg",
-    "alt": "Sunrise light over the ridges seen from Adam’s Peak (Sri Pada)",
-    "title": "Sunrise at Adams speak6.jpg",
-    "author": "Dhanushka Meegaswatte",
+    "alt": "The cone-shaped summit of Adam’s Peak (Sri Pada) against a clear blue sky",
+    "title": "Adam's Peak - January 2020.jpg",
+    "author": "Vital Vidun",
     "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Sunrise_at_Adams_speak6.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Adam%27s_Peak_-_January_2020.jpg"
   }
 }
