@@ -2,6 +2,7 @@
 import Logo from './Logo.astro';
 import Icon from '../ui/Icon.astro';
 import BrandBadge from '../ui/BrandBadge.astro';
+import CrestLabsCredit from './CrestLabsCredit.astro';
 import { SITE, whatsappLink } from '../../lib/site';
 import { TOUR_TYPES } from '../../data/tour-types';
 import { KO_GUIDES } from '../../data/ko-guides';
@@ -171,6 +172,10 @@ const legal = [
           </a>
         </li>
       </ul>
+      <!-- md:pr-16 keeps the badge clear of the fixed chat button (FloatingContact, bottom-right). -->
+      <div class="flex w-full justify-center md:w-auto md:pr-16">
+        <CrestLabsCredit source="paradisetravels.lk" theme="dark" />
+      </div>
     </div>
   </div>
 </footer>
