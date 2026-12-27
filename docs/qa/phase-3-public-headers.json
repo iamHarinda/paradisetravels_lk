@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-09",
+  "method": "HEAD only, curl default TLS verification, no cookies or credentials",
+  "httpsStatus": 200,
+  "httpStatus": 301,
+  "httpLocation": "https://paradisetravels.lk/",
+  "httpsHeaders": {
+    "server": "cloudflare",
+    "platform": "hostinger",
+    "x-turbo-charged-by": "LiteSpeed",
+    "content-security-policy": "upgrade-insecure-requests",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-frame-options": "SAMEORIGIN",
+    "permissions-policy": "camera=(), microphone=(), geolocation=(), interest-cohort=()",
+    "cache-control": "public, max-age=0, must-revalidate"
+  },
+  "strictTransportSecurityObserved": false,
+  "productionChanged": false
+}

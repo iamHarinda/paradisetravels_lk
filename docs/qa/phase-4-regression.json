@@ -1,0 +1,33 @@
+{
+  "browser": {
+    "passed": 69,
+    "failed": 0,
+    "durationSeconds": 35,
+    "config": "playwright.upgrade.config.ts",
+    "excludedPatterns": [
+      "inline validation errors from the server",
+      "robots, sitemap"
+    ],
+    "exclusionReason": "Static preview cannot execute PHP; live enquiry smoke test excluded. Indexing is checked by upgrade suite. PHP is exercised separately with synthetic config and intercepted transport."
+  },
+  "php": {
+    "passed": 75,
+    "failed": 0
+  },
+  "check": {
+    "files": 153,
+    "errors": 0,
+    "warnings": 0,
+    "hints": 0
+  },
+  "lint": "passed",
+  "stagingBuild": {
+    "pages": 89,
+    "passed": true
+  },
+  "productionBuild": {
+    "pages": 89,
+    "outDir": "/private/tmp/paradise-phase4-production",
+    "passed": true
+  }
+}

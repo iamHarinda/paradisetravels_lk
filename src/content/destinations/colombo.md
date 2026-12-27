@@ -36,8 +36,8 @@ seo:
   description: 'Things to do in Colombo, Sri Lanka’s capital: markets, temples, museums and Galle Face Green. Best time to visit, getting there and tours that include it.'
   keyword: things to do in colombo
 reviewed: false
-heroImage: ../../assets/images/photos/colombo.jpg
-heroAlt: The Lotus Tower rising over Beira Lake in Colombo
+heroImage: ../../assets/images/photos/colombo-skyline.jpg
+heroAlt: The Colombo skyline between Beira Lake and the Indian Ocean, from above
 ---
 
 Colombo is where most journeys in Sri Lanka begin and end. It is a working city rather than a resort, but it rewards a day of exploring: the crowded lanes of Pettah, Buddhist and Hindu temples, colonial-era buildings in Fort, and a sunset among families and food stalls on Galle Face Green.

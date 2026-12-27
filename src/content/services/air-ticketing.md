@@ -2,36 +2,31 @@
 title: Air Ticketing
 icon: plane
 order: 1
-short: Tickets on 12 leading airlines — SriLankan, Korean Air, Singapore, Cathay, Emirates and more — with real people to call when plans change.
-audience: Travellers flying to or from Sri Lanka, families, groups and workers travelling abroad
+short: Flight-arrangement assistance for travel to and from Sri Lanka, with clear fare conditions and a team to contact when your plans change.
+audience: Individual travellers, families, groups and people travelling overseas for work
 seo:
   title: Air Ticketing from Sri Lanka | Paradise Travels
-  description: Air tickets to and from Sri Lanka booked by a Colombo travel agency since 2007 — consolidator fares, group and worker travel, and help with changes.
+  description: Discuss flights to and from Sri Lanka with Paradise Travels. Compare route options, understand fare conditions and ask about changes before booking.
   keyword: air ticket agency colombo
 steps:
-  - title: Tell us your route
-    body: Dates, destinations, number of passengers and any flexibility.
-  - title: We compare fares
-    body: We check airline and consolidator fares and suggest the best-value options.
-  - title: Confirm and pay
-    body: Once you choose, we issue the ticket and send your e-ticket.
-  - title: Help when plans change
-    body: Call or message the same team for date changes and rebooking.
+  - title: Share your route
+    body: Tell us your destinations, dates, passenger numbers and any flexibility.
+  - title: Consider the options
+    body: Review suitable flight and fare options, including baggage and change conditions.
+  - title: Confirm the arrangement
+    body: Check availability, supplier terms and payment arrangements before ticket issuance.
+  - title: Ask about changes
+    body: Contact the team for rebooking enquiries. Airline fare rules and charges apply.
 faqs:
-  - q: Can you book flights for groups or workers travelling abroad?
-    a: Yes. Group and worker travel has been part of our ticketing work for years. Send us the route, dates and number of passengers for a quote.
+  - q: Can you help with a group flight enquiry?
+    a: Share the route, proposed dates and number of travellers. Group arrangements depend on airline availability and terms; the team will explain the options before you commit.
   - q: Can I change my ticket after booking?
-    a: It depends on the fare rules of the ticket. We explain the rules before you buy, and handle changes for you if your plans move.
+    a: Changes depend on the airline and fare conditions. Ask us to explain the applicable rules before purchase, including any charges and fare differences.
 reviewed: false
 ---
 
-Booking a flight online is easy — until something changes. A missed connection, a new date, a visa delay: that is when you want a person to call, not a chatbot.
+Flight planning involves more than choosing departure times. Connections, baggage allowances, flexibility and fare conditions can all affect the journey. Our team helps you consider these details before proceeding with an arrangement.
 
-We have been issuing air tickets in Colombo since 2007, including consolidator fares to Asia, the Middle East, Europe, Africa, the Americas and the South Pacific. We handle individual trips, family travel, groups and workers travelling overseas.
+Discuss one-way, return or multi-city travel, family itineraries and group requirements. Flights are operated by the relevant airlines, and all fares and seats remain subject to confirmed availability and supplier terms.
 
-**What we can arrange**
-
-- Return and one-way tickets to and from Colombo
-- Multi-city routes and stopovers
-- Group bookings
-- Date changes and rebooking support
+If your plans change, contact us with your booking details so we can explain the available options under your ticket conditions. Assistance does not guarantee a refund or an alternative seat.

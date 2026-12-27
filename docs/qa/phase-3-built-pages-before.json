@@ -1,0 +1,537 @@
+[
+  {
+    "file": "404.html",
+    "route": "/404.html",
+    "sha256": "24ecccd31fa144b8cd3f435e83f545c61c8e9884007be0fa6d6c1670c2784345"
+  },
+  {
+    "file": "about/index.html",
+    "route": "/about",
+    "sha256": "d011f4af726dd7ce82fcc36ef16ed06832bebbfaecc75238558b766b7c56f64d"
+  },
+  {
+    "file": "cancellation-policy/index.html",
+    "route": "/cancellation-policy",
+    "sha256": "57fda68c402d3fbad4ff152545e39ee0c068ac5f150a704d99909a577e9cc40d"
+  },
+  {
+    "file": "contact/index.html",
+    "route": "/contact",
+    "sha256": "dcc801e36b784815b1a13db8e52ed8f4f89e53ac1c857f736684c197436c3cf0"
+  },
+  {
+    "file": "destinations/anuradhapura/index.html",
+    "route": "/destinations/anuradhapura",
+    "sha256": "cfebb0bca8f73b83e2b249f9cf9b03ea444087d1f029e883c7df1fc9ce5760fd"
+  },
+  {
+    "file": "destinations/arugam-bay/index.html",
+    "route": "/destinations/arugam-bay",
+    "sha256": "3f5694bdffff8c87cc1eba2d6ecea1da702a10777952921b7144d9ca6a0e1a82"
+  },
+  {
+    "file": "destinations/bentota/index.html",
+    "route": "/destinations/bentota",
+    "sha256": "43013cf6d59200932710d8479d7fd4bdc57173be79a575703ff492feeeabc828"
+  },
+  {
+    "file": "destinations/colombo/index.html",
+    "route": "/destinations/colombo",
+    "sha256": "96cd7aa2664b376e6ba7cca2ed7aab7f448dc67bcba0cd10269f54f8779e7806"
+  },
+  {
+    "file": "destinations/dambulla/index.html",
+    "route": "/destinations/dambulla",
+    "sha256": "dad192b28e5f1405f901ad6ebbbad5a85ebe5f98d7b7044f78aaa3e87141143d"
+  },
+  {
+    "file": "destinations/ella/index.html",
+    "route": "/destinations/ella",
+    "sha256": "e7ea34804ece5b810d86bfa042d9741b24c0eb18c3b909261f7ed9572c5f9474"
+  },
+  {
+    "file": "destinations/galle/index.html",
+    "route": "/destinations/galle",
+    "sha256": "d47eac97c324094e1afba847d480fa8cc871de8282f1baeee2991ea399933ed4"
+  },
+  {
+    "file": "destinations/index.html",
+    "route": "/destinations",
+    "sha256": "eae334d7c6f66771fadf3bee425b9e69774e2cc784ddc1aa5f9cb286ddc447d9"
+  },
+  {
+    "file": "destinations/kandy/index.html",
+    "route": "/destinations/kandy",
+    "sha256": "ca3f7c4f53fb9d784cada40933cbe6d6721ad2ac39d9c367c371acaa8bbebc7a"
+  },
+  {
+    "file": "destinations/mirissa/index.html",
+    "route": "/destinations/mirissa",
+    "sha256": "435b91066a3c7c109a275f6052c86e928112138240739bcdb0e5c595f59ae978"
+  },
+  {
+    "file": "destinations/negombo/index.html",
+    "route": "/destinations/negombo",
+    "sha256": "737cb9fb8668ae6a978cdd84065c0482143b3448b5703c7c28f6b82dc56f9c88"
+  },
+  {
+    "file": "destinations/nuwara-eliya/index.html",
+    "route": "/destinations/nuwara-eliya",
+    "sha256": "91b660f5ffeb6e8f1faff9a2d21e961c2eeedd26b531c78a646b404886a7bb7a"
+  },
+  {
+    "file": "destinations/polonnaruwa/index.html",
+    "route": "/destinations/polonnaruwa",
+    "sha256": "fd9c25aa3eed96dc5669cbf2bc1f10ce0b4e4d3db28341cef04e69b4f721513f"
+  },
+  {
+    "file": "destinations/sigiriya/index.html",
+    "route": "/destinations/sigiriya",
+    "sha256": "687e6bd1d9a169ebe40ecb1d9db37450a913f306c22e9e799b631015457d1ee7"
+  },
+  {
+    "file": "destinations/trincomalee/index.html",
+    "route": "/destinations/trincomalee",
+    "sha256": "6f97cf794b2ec912cff9aa4fae14f7d8028e514ad21ccc1766813824ebf8744e"
+  },
+  {
+    "file": "destinations/udawalawe/index.html",
+    "route": "/destinations/udawalawe",
+    "sha256": "2fed724bb3ad192a9ef0b82d7d68377225c99b5c3676e82a78b9f16bc86e907b"
+  },
+  {
+    "file": "destinations/yala/index.html",
+    "route": "/destinations/yala",
+    "sha256": "7eb8d223382a8810766fff994ab77bbff18bb6c57da12fdb5b9772b2ef76cc41"
+  },
+  {
+    "file": "experiences/ayurveda-wellness/index.html",
+    "route": "/experiences/ayurveda-wellness",
+    "sha256": "6bc9a9ceb59681978eb40c1bd0f6069923c1e5083d2d157d024c74e6fbe8f3eb"
+  },
+  {
+    "file": "experiences/beaches/index.html",
+    "route": "/experiences/beaches",
+    "sha256": "962ba311ad598b8d46c8f48f2b86226166f827f2b6345422f302012d348f489d"
+  },
+  {
+    "file": "experiences/culture-heritage/index.html",
+    "route": "/experiences/culture-heritage",
+    "sha256": "28d380c6971391b7543803f565235aa888b987cc23903b9a88f12878dcb2211e"
+  },
+  {
+    "file": "experiences/honeymoon/index.html",
+    "route": "/experiences/honeymoon",
+    "sha256": "4f71fa98aac3e9e61993e1e296a5f93c5c505dfc335a6949af1345c32d5501e0"
+  },
+  {
+    "file": "experiences/index.html",
+    "route": "/experiences",
+    "sha256": "d882f3946d68db77c28fa08c6fa2c3d7901eb01e33a4768622829d95d5763255"
+  },
+  {
+    "file": "experiences/scenic-train-journeys/index.html",
+    "route": "/experiences/scenic-train-journeys",
+    "sha256": "dbf549674233ca1ce089e21de25207ca2cba37bdfdef177fc2d53a38b75d3ea3"
+  },
+  {
+    "file": "experiences/tea-country/index.html",
+    "route": "/experiences/tea-country",
+    "sha256": "91ced2a2b8df74d491cc2874f3624146c698362556aa5bf69a0787f74e2b1f2e"
+  },
+  {
+    "file": "experiences/whale-watching/index.html",
+    "route": "/experiences/whale-watching",
+    "sha256": "82ef06bb7e349898fa70cdec706e61021891c1d8ef2855162b2aa15aab667337"
+  },
+  {
+    "file": "experiences/wildlife-safaris/index.html",
+    "route": "/experiences/wildlife-safaris",
+    "sha256": "3ad3e8752a46649aa0cccae0d77038d47052c6f00286f815cc74bf6d03465888"
+  },
+  {
+    "file": "faq/index.html",
+    "route": "/faq",
+    "sha256": "b1056cbac51cebb1ea8512c798879cd4ea5cbbcd8e3a81956a57fffe7a74122f"
+  },
+  {
+    "file": "hotel-deals/index.html",
+    "route": "/hotel-deals",
+    "sha256": "b81d8e219fc537dadaeb252485c86816f9409b841decf295fc704f750015596f"
+  },
+  {
+    "file": "hotels/index.html",
+    "route": "/hotels",
+    "sha256": "1145ab9388783f618fa3a785072d506d131dc90320d37d6966f4cf1b5fa85be6"
+  },
+  {
+    "file": "index.html",
+    "route": "/",
+    "sha256": "9f7bcf46f68eb4c9604316f1fcb8dbf2e5a92426c10cdfb10aeeced51242cae5"
+  },
+  {
+    "file": "ko/about/index.html",
+    "route": "/ko/about",
+    "sha256": "a334919ffd47938f1a9b1de10e3829bfb9b8fda1761989e9e9beb55863983b4e"
+  },
+  {
+    "file": "ko/air-tickets/index.html",
+    "route": "/ko/air-tickets",
+    "sha256": "bb0714e3d2edfeac51e63e4e2891dc2fc97416b3b3d551e1075e2d63917ba1c1"
+  },
+  {
+    "file": "ko/contact/index.html",
+    "route": "/ko/contact",
+    "sha256": "96bd7f1d079fba1997c627e159b25e1edd346140aefeb5dd8da56cdbef0e3a0b"
+  },
+  {
+    "file": "ko/destinations/ella/index.html",
+    "route": "/ko/destinations/ella",
+    "sha256": "33aeffe562d82020a01f3bc9de6c5c59a8a76e46f6920323aba893141203214f"
+  },
+  {
+    "file": "ko/destinations/galle/index.html",
+    "route": "/ko/destinations/galle",
+    "sha256": "f1bf839a78c35cfc508191f9e65a35a3aac754a258d429d814f1f4a867afc9f3"
+  },
+  {
+    "file": "ko/destinations/index.html",
+    "route": "/ko/destinations",
+    "sha256": "35557ee012cc638f8019c6f102d5f21aa100e711476fcbf9e0a456cd90b45d14"
+  },
+  {
+    "file": "ko/destinations/kandy/index.html",
+    "route": "/ko/destinations/kandy",
+    "sha256": "fa74ce06cbe367caf082016bb11653d38e8a882cd4496df369a29cf429c3ad8f"
+  },
+  {
+    "file": "ko/destinations/mirissa/index.html",
+    "route": "/ko/destinations/mirissa",
+    "sha256": "c139de08f1da75c96e2ddfd2593f26da3b1cabf3f48720f019283085613fcda6"
+  },
+  {
+    "file": "ko/destinations/nuwara-eliya/index.html",
+    "route": "/ko/destinations/nuwara-eliya",
+    "sha256": "f8058452c745f69a0a2dfb11953f8818f562c6de4bcbe475b97a4128a9036039"
+  },
+  {
+    "file": "ko/destinations/sigiriya/index.html",
+    "route": "/ko/destinations/sigiriya",
+    "sha256": "5835222bdc7989d8033731a40f79def0e874f2e5d7637e1f005672e93aab148b"
+  },
+  {
+    "file": "ko/hotels/index.html",
+    "route": "/ko/hotels",
+    "sha256": "2fcb018dc58b007b57ee6f272027ecb29605437b0273ac941d1cbab55f4fdf0f"
+  },
+  {
+    "file": "ko/index.html",
+    "route": "/ko",
+    "sha256": "b8893e7e000fce31ff00eb1b5d308aedc85f31fcbd91d75c4cfe88931b032b4a"
+  },
+  {
+    "file": "ko/itinerary/7-days/index.html",
+    "route": "/ko/itinerary/7-days",
+    "sha256": "22e4e4ee4e4e36c34860918f879425cad050af829e57b3195b932e854dc23318"
+  },
+  {
+    "file": "ko/private-driver/index.html",
+    "route": "/ko/private-driver",
+    "sha256": "72e835852ed72815e675bcdbf45c1b77363c64648840cc9a1522f52ce8888c60"
+  },
+  {
+    "file": "ko/thank-you/index.html",
+    "route": "/ko/thank-you",
+    "sha256": "3d804dee929691c2ef185eeb33e537ff441e103a51971aea5980df003fa4208a"
+  },
+  {
+    "file": "ko/tours/ayurveda/index.html",
+    "route": "/ko/tours/ayurveda",
+    "sha256": "81f16d49d84f334c6f3d6c6b1870d29612aa7928158de969c95ecb3e92d4eb3c"
+  },
+  {
+    "file": "ko/tours/golf/index.html",
+    "route": "/ko/tours/golf",
+    "sha256": "fe1c0e57544b5eca2472f56b62b58a61055c852ae42efe3517fa5a06329dd09f"
+  },
+  {
+    "file": "ko/tours/honeymoon/index.html",
+    "route": "/ko/tours/honeymoon",
+    "sha256": "adc9a05ebe51df1b894479a5e66f5d3c08b784a35256e25886cad614005ca185"
+  },
+  {
+    "file": "ko/tours/index.html",
+    "route": "/ko/tours",
+    "sha256": "8640e89872ce3e068469debab8d279da06acae047527cf7e8ebcaaef53a327dd"
+  },
+  {
+    "file": "ko/tours/round-trips/index.html",
+    "route": "/ko/tours/round-trips",
+    "sha256": "4c98d42a5d2f3d938e5c7f44d01e50feacd579a723173139b68d9e183b65b9cb"
+  },
+  {
+    "file": "ko/tours/tea/index.html",
+    "route": "/ko/tours/tea",
+    "sha256": "25f1f8e0867b6160ad92c4ce72da75bdb3731dc31237f36be7cb9bbf134aa8dd"
+  },
+  {
+    "file": "ko/visa/index.html",
+    "route": "/ko/visa",
+    "sha256": "f5dbbdd380328bf9efdfc0499b5ee550d66e08cf47f31e500ecb9364b190d96a"
+  },
+  {
+    "file": "leadership/upul-thabrew/index.html",
+    "route": "/leadership/upul-thabrew",
+    "sha256": "e38680260d8ab4aabf8bf857bbc99be53f3fc8ddbffbb8b3e97228728c3c1eca"
+  },
+  {
+    "file": "naverebac4e6bfa964fbfa515b36ab8e02b8b.html",
+    "route": "/naverebac4e6bfa964fbfa515b36ab8e02b8b.html",
+    "sha256": "27e28c7809c5509e29a35e38ee8de817b269dcb60dcaa6c13cbad02c216dd554"
+  },
+  {
+    "file": "partnerships/south-korea/index.html",
+    "route": "/partnerships/south-korea",
+    "sha256": "c757705cb624213246c8db654752fd798540b9274ba91a786f7cc6b056fe2b16"
+  },
+  {
+    "file": "photo-credits/index.html",
+    "route": "/photo-credits",
+    "sha256": "599487ba73a5782fba96d83f0f0949e06e9182763bbfeaaaaa40a62b57b41794"
+  },
+  {
+    "file": "plan-your-trip/index.html",
+    "route": "/plan-your-trip",
+    "sha256": "e7c8e69cf628d47d5eb9f698cc53ed33b5005a23cad685a140e6593705d5d3fd"
+  },
+  {
+    "file": "privacy/index.html",
+    "route": "/privacy",
+    "sha256": "8eff910bf9b4abf77cd63fdd7d66ee2a442e55f9b7d113ab31f1f036f7d34169"
+  },
+  {
+    "file": "reviews/index.html",
+    "route": "/reviews",
+    "sha256": "f4f4fab39ec8ecb55b334cc3ff082e3e91cb170c7774a26b0843ccc9e3523e53"
+  },
+  {
+    "file": "services/air-ticketing/index.html",
+    "route": "/services/air-ticketing",
+    "sha256": "68942d889f8989454ddbc85423e74c325e359bd43636fa029cc30eb56eaf4969"
+  },
+  {
+    "file": "services/ayurveda-packages/index.html",
+    "route": "/services/ayurveda-packages",
+    "sha256": "dc495f4c455129a90660de0818121298d1d9c403eed031ef8e10272e1426b3e8"
+  },
+  {
+    "file": "services/conferences-mice/index.html",
+    "route": "/services/conferences-mice",
+    "sha256": "78f6f27ad406deae75a83a4263e1b22e4b361a48b54dd463cb8260ea1e4c890f"
+  },
+  {
+    "file": "services/day-outings/index.html",
+    "route": "/services/day-outings",
+    "sha256": "7c816968f9fb8cf20e4ff2384c88fd1d18adc4a26ca791af070f9f38f11a8a5d"
+  },
+  {
+    "file": "services/event-management/index.html",
+    "route": "/services/event-management",
+    "sha256": "7bb955901a66c5a6674ec9cf9b288e83e1906912fa40f520f19718a012a30052"
+  },
+  {
+    "file": "services/flight-tickets/index.html",
+    "route": "/services/flight-tickets",
+    "sha256": "3735996d17c173a5545c67990077e071492986484fcb9afcd1130784b5c4e5cf"
+  },
+  {
+    "file": "services/hotel-reservations/index.html",
+    "route": "/services/hotel-reservations",
+    "sha256": "4ed4d90e1aa91ae206e2768638f74ced5b05499cc54443a2947ea922ac407d67"
+  },
+  {
+    "file": "services/index.html",
+    "route": "/services",
+    "sha256": "12c779d7002e47f9eb014cf21ceb5abcd8028ed0652560da0b7d91fca87e9e8d"
+  },
+  {
+    "file": "services/interpreters/index.html",
+    "route": "/services/interpreters",
+    "sha256": "940c42c5c3df3c4885e997083027f15c727ab0c1bedb60a0ad6e36f900bc9336"
+  },
+  {
+    "file": "services/project-coordination/index.html",
+    "route": "/services/project-coordination",
+    "sha256": "a2e5f072de534552fc0b1d1a00a92b0fef9ebc04054a8de5498cadec97b95721"
+  },
+  {
+    "file": "services/tour-guides/index.html",
+    "route": "/services/tour-guides",
+    "sha256": "a63421eee7b9f6bc983488697a34ff250f730db22ee847a94a23e18b9564c4cf"
+  },
+  {
+    "file": "services/transport-chauffeur/index.html",
+    "route": "/services/transport-chauffeur",
+    "sha256": "6368400b9863eec4f2e019fc05d8a2218323035ca5875f9ebb640f96ab8507d5"
+  },
+  {
+    "file": "services/visa-assistance/index.html",
+    "route": "/services/visa-assistance",
+    "sha256": "20a672c96f0a936d34b220fd48b9c3d95447a406eeb75ffc370f6a6f675f4696"
+  },
+  {
+    "file": "services/visa-consultation/index.html",
+    "route": "/services/visa-consultation",
+    "sha256": "001b47f2afa512d0c1e8915eed5f7697a84784d0e1474802d77ba9eb44e517cd"
+  },
+  {
+    "file": "services/workshops/index.html",
+    "route": "/services/workshops",
+    "sha256": "ad8f83394d0683b4191b5aa2bd4c2f1d64dbddb666e6d3317db9a534d5da318f"
+  },
+  {
+    "file": "styleguide/index.html",
+    "route": "/styleguide",
+    "sha256": "87d9c6192dd582d4f118202a4ef81eda6351e859a2fb65220e612d81458306b3"
+  },
+  {
+    "file": "terms/index.html",
+    "route": "/terms",
+    "sha256": "fa1297f2af9e9c42d3dc620d21a62908511ebe1f690a0a46fddbf875c1f4408c"
+  },
+  {
+    "file": "thank-you/index.html",
+    "route": "/thank-you",
+    "sha256": "9d8cd89e27e4875c0514f39fa80d656575dbe58a3b917871315ab54f35db1636"
+  },
+  {
+    "file": "tours/ayurveda/index.html",
+    "route": "/tours/ayurveda",
+    "sha256": "66a8994e340b7becacee40408a3eb98b0798f8623f8faebb6d6c024bd668ee55"
+  },
+  {
+    "file": "tours/ayurveda-and-culture-14-days/index.html",
+    "route": "/tours/ayurveda-and-culture-14-days",
+    "sha256": "21ddf67bd6bdab02e79a3d1fd22bab247b6f82f0dd7b470c92f0f19ab1003457"
+  },
+  {
+    "file": "tours/day-tours/index.html",
+    "route": "/tours/day-tours",
+    "sha256": "cd03fa9588e29c9fa30e8c5075d854e82937dc8e08560a8f1ee626df6dcb6a5f"
+  },
+  {
+    "file": "tours/golf/index.html",
+    "route": "/tours/golf",
+    "sha256": "d82652da9265de81453e255ddd305fcbbf107e9f7299800d5c54774911c7e50c"
+  },
+  {
+    "file": "tours/honeymoon/index.html",
+    "route": "/tours/honeymoon",
+    "sha256": "87733725081e5f542c595247b8e6a71046a609a3489a5a1ee8b485016e1b94f5"
+  },
+  {
+    "file": "tours/index.html",
+    "route": "/tours",
+    "sha256": "fc3ee560a47790692b15fc8e840a87bb7e19ac1a5b0b90bd6f1262cadd636589"
+  },
+  {
+    "file": "tours/round-trips/index.html",
+    "route": "/tours/round-trips",
+    "sha256": "fe3961bcdf6ed81ac47a99d0188092c4e15da9f33fa32e68546657f57f33d995"
+  },
+  {
+    "file": "tours/sri-lanka-10-day-tour/index.html",
+    "route": "/tours/sri-lanka-10-day-tour",
+    "sha256": "cf7872917d4432d52d494400d396ba56df04c20196bb7a330f8fc4186e7a26da"
+  },
+  {
+    "file": "tours/sri-lanka-14-day-tour/index.html",
+    "route": "/tours/sri-lanka-14-day-tour",
+    "sha256": "49a5e9aa86edbf729cab8f01a08144770a6b7357cb819e9b85985a2963b4b32d"
+  },
+  {
+    "file": "tours/sri-lanka-3-day-tour/index.html",
+    "route": "/tours/sri-lanka-3-day-tour",
+    "sha256": "8928bef163ff949f98157d948b15f99fecc7980bee9396a1d4461be58a1e05de"
+  },
+  {
+    "file": "tours/sri-lanka-5-day-tour/index.html",
+    "route": "/tours/sri-lanka-5-day-tour",
+    "sha256": "d75045e2d0b18aa9044ce56e4b3af3d99857fa964a12e4b49b4ca08f9c7158b9"
+  },
+  {
+    "file": "tours/sri-lanka-7-day-tour/index.html",
+    "route": "/tours/sri-lanka-7-day-tour",
+    "sha256": "f862b18c598fffaf4cb4cf5abb8f6a8145fd46e99c9d04898c599bace965eb93"
+  },
+  {
+    "file": "tours/sri-lanka-honeymoon-10-days/index.html",
+    "route": "/tours/sri-lanka-honeymoon-10-days",
+    "sha256": "04f3f19ca08db3046a65cdd82cb637628e3dc8cb2dd3e9ad2d6c443c72e939a1"
+  },
+  {
+    "file": "tours/sri-lanka-wildlife-safari-6-days/index.html",
+    "route": "/tours/sri-lanka-wildlife-safari-6-days",
+    "sha256": "8df3f0e358fc31838b1db5d683e4f5062b70f340c516afa4161f8a5ceffceece"
+  },
+  {
+    "file": "tours/tea/index.html",
+    "route": "/tours/tea",
+    "sha256": "c1a1c7552477cd73f3f0d7b138a3d87687a197bd328c3f7ff2dd844236b7e1ce"
+  },
+  {
+    "file": "travel-guide/best-time-to-visit-sri-lanka/index.html",
+    "route": "/travel-guide/best-time-to-visit-sri-lanka",
+    "sha256": "6fbead1903bd97776189aecf8002bd4134828c15fdfd3bfc622828575441b714"
+  },
+  {
+    "file": "travel-guide/category/data/index.html",
+    "route": "/travel-guide/category/data",
+    "sha256": "7a68091a83e4663a8693f20b1416942bc8d4f7ed61ad10b0c9edcf087e1fac82"
+  },
+  {
+    "file": "travel-guide/category/planning/index.html",
+    "route": "/travel-guide/category/planning",
+    "sha256": "618991f2442d51e41a5c495ddaa07fcc36131e43f0bb5e3b06686ac402ffafb9"
+  },
+  {
+    "file": "travel-guide/category/seasons/index.html",
+    "route": "/travel-guide/category/seasons",
+    "sha256": "29d3dcb24a5533fe042b3f4d0c77d835e4e5d64531c6b434b70d837605f681b1"
+  },
+  {
+    "file": "travel-guide/category/transport/index.html",
+    "route": "/travel-guide/category/transport",
+    "sha256": "7a091eb8ee5be365678273f10c2aa4bbe0ddd86652090b3b4eca20624cf91cc9"
+  },
+  {
+    "file": "travel-guide/category/visa/index.html",
+    "route": "/travel-guide/category/visa",
+    "sha256": "6a8759a196ef35e73dbd6996a2316780aaae58675123aa035cd01558196acb4a"
+  },
+  {
+    "file": "travel-guide/how-to-travel-around-sri-lanka/index.html",
+    "route": "/travel-guide/how-to-travel-around-sri-lanka",
+    "sha256": "12e476b2346e2e6935542dbe20c95e463b941d1a1b9110af4aaeaa3414e2fdc2"
+  },
+  {
+    "file": "travel-guide/index.html",
+    "route": "/travel-guide",
+    "sha256": "e4556e407378bfb897c6ec248305620a01f36e161b8ac9f384b4f9c695e2d9c6"
+  },
+  {
+    "file": "travel-guide/sri-lanka-tourism-statistics-2026/index.html",
+    "route": "/travel-guide/sri-lanka-tourism-statistics-2026",
+    "sha256": "ccf597296db0df67af43dda2d6c4d573318abfd9c6ed9b26a0e3c69ca1de6e5b"
+  },
+  {
+    "file": "travel-guide/sri-lanka-travel-tips/index.html",
+    "route": "/travel-guide/sri-lanka-travel-tips",
+    "sha256": "f423ad50644d20b205b38ec9b6107f2b6c5f562ffc8c7eac0c366f04b9f981d9"
+  },
+  {
+    "file": "travel-guide/sri-lanka-visa-eta/index.html",
+    "route": "/travel-guide/sri-lanka-visa-eta",
+    "sha256": "3e426ba3965b4d2eb6e90c74ccced94c6d35bf9dbf5be78cfe74bcc2773007d5"
+  }
+]

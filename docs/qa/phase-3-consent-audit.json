@@ -1,0 +1,20 @@
+{
+  "realNetworkRequests": 0,
+  "simulation": "production-only inline source evaluated against fake DOM and script loader",
+  "scriptRequestsBeforeAccept": [
+    "https://www.googletagmanager.com/gtag/js?id=synthetic-ga",
+    "https://analytics.ahrefs.com/analytics.js"
+  ],
+  "clarityCallsAfterAccept": [
+    [
+      "consent"
+    ]
+  ],
+  "clarityCallsAfterWithdrawal": [
+    [
+      "consent"
+    ]
+  ],
+  "withdrawalForwardedToClarity": false,
+  "storedChoice": "denied"
+}

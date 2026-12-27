@@ -106,8 +106,10 @@ exclusions:
   - Sri Lanka ETA (apply on the official portal)
 priceNote: Price depends on hotel class, season and group size — ask for a quote.
 reviewed: false
-heroImage: ../../assets/images/photos/sigiriya-view.jpg
-heroAlt: Sigiriya rock fortress seen from Pidurangala, with forest and hills to the horizon
+heroImage: ../../assets/images/photos/dambulla-golden-temple.jpg
+heroAlt: The giant golden Buddha above the Golden Temple at Dambulla
 ---
 
-Every tour is private and can be changed: add days, swap hotels, include flights or a visa, or combine it with an Ayurveda stay. Tell us what you like and we will send a tailored plan.
+Leave room for the island to unfold at a comfortable pace. Refine the route, accommodation and experiences with our team before confirming individual arrangements.
+
+[Discuss your travel plans](/plan-your-trip?tour=sri-lanka-14-day-tour). Availability, inclusions and supplier terms are confirmed in your individual proposal.

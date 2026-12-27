@@ -15,6 +15,7 @@ bestMonths:
   - '12'
 summary: 'Sri Lanka is always in season somewhere: the south and west in winter, the east in summer.'
 destinations:
+  - bentota
   - galle
   - mirissa
   - negombo
@@ -32,8 +33,8 @@ seo:
   description: Which Sri Lanka beach when? South and west coasts roughly December to April, east coast roughly May to September. Beach guides from local experts.
   keyword: best beaches sri lanka
 reviewed: false
-heroImage: ../../assets/images/photos/tangalle.jpg
-heroAlt: Palm-fringed Goyambokka Beach near Tangalle on the south coast
+heroImage: ../../assets/images/photos/arugam-bay-aerial.jpg
+heroAlt: Aerial view of the sandy point and turquoise surf at Arugam Bay
 ---
 
 Two monsoons affect Sri Lanka at different times of year, so one coast is usually dry while the other is wet. That makes the island a year-round beach destination — as long as you pick the right side.

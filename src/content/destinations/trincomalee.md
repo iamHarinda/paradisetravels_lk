@@ -31,8 +31,9 @@ seo:
   description: 'Trincomalee and Nilaveli, Sri Lanka: calm east-coast beaches, Pigeon Island snorkelling and whale watching. Best time to visit is roughly May to September.'
   keyword: trincomalee
 reviewed: false
-heroImage: ../../assets/images/photos/trincomalee.jpg
-heroAlt: White sand and clear water at Pigeon Island National Park, Trincomalee
+heroImage: ../../assets/images/photos/trincomalee-boats.jpg
+heroAlt: Fishing boats and palm trees on the beach at Trincomalee in evening light
+gallery: [trincomalee-island, trincomalee-cabanas]
 ---
 
 Trincomalee sits on one of the finest natural harbours in the world. North of town, the beaches of Uppuveli and Nilaveli are calm and clear during the east-coast season, roughly May to September — exactly when the west and south are wet.

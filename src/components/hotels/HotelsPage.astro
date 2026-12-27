@@ -20,7 +20,7 @@ const hotels = (await getEntries('hotels')).sort((a, b) => a.data.order - b.data
 const areas = STAY_IDS.map((id) => ({ ...STAYS[id], hotels: hotels.filter((h) => h.data.stay === id) })).filter(
   (a) => a.hotels.length,
 );
-const hero = photo('kandalama-pool');
+const hero = photo('trincomalee-cabanas');
 const T = ko
   ? {
       title: '스리랑카 투어 숙소',
@@ -107,5 +107,5 @@ const T = ko
     <p class="text-sm text-muted">{T.note}</p>
   </div>
 
-  <CtaBlock title={T.ctaTitle} text={T.ctaText} photoName="kandalama-sunset" />
+  <CtaBlock title={T.ctaTitle} text={T.ctaText} photoName="anuradhapura-dusk" />
 </PageLayout>

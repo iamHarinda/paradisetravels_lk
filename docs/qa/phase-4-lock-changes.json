@@ -1,0 +1,17 @@
+[
+  {
+    "path": "node_modules/undici",
+    "before": "8.11.2",
+    "after": "8.12.2"
+  },
+  {
+    "path": "node_modules/vite",
+    "before": "8.3.2",
+    "after": "8.3.3"
+  },
+  {
+    "path": "node_modules/zod",
+    "before": "4.6.5",
+    "after": "4.6.6"
+  }
+]

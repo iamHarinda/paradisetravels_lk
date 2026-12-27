@@ -1,30 +1,119 @@
 ---
 import PageLayout from '../../layouts/PageLayout.astro';
 import PageHero from '../../components/ui/PageHero.astro';
-import ServicesTrio from '../../components/home/ServicesTrio.astro';
+import Button from '../../components/ui/Button.astro';
 import CtaBlock from '../../components/ui/CtaBlock.astro';
+import { SERVICE_GROUPS, PLANNING_STEPS } from '../../data/travel-offers';
 import { itemListSchema } from '../../lib/schema-org';
-import { SITE } from '../../lib/site';
 ---
 
 <PageLayout
-  title="Sri Lanka Tours, Visa Consultation & Air Tickets"
-  description={`Three services from one Colombo team since ${SITE.foundingYear}: tailor-made Sri Lanka tours, visa consultation and Sri Lanka ETA help, and air tickets on 12 airlines.`}
+  title="Sri Lanka Travel Services & Private Tours | Paradise"
+  description="Plan private Sri Lanka tours, accommodation, transfers and international travel with Paradise Travels. Clear proposals and personal travel coordination."
   breadcrumbs={[{ name: 'Services', href: '/services' }]}
-  jsonLd={[
-    itemListSchema([
-      { name: 'Tours', path: '/tours' },
-      { name: 'Visa Consultation', path: '/services/visa-consultation' },
-      { name: 'Air Ticketing', path: '/services/air-ticketing' },
-    ]),
-  ]}
+  jsonLd={[itemListSchema(SERVICE_GROUPS.map((group) => ({ name: group.title, path: `/services#${group.id}` })))]}
 >
   <PageHero
-    eyebrow="Services"
-    title="Everything for your trip, *one team*"
-    intro="Plan the tour, sort the visa, book the flights — with the same people from first message to flight home."
+    eyebrow="Travel services"
+    title="Your journey. *Thoughtfully connected.*"
+    intro="From your first destination idea to the practical arrangements, choose the support that makes travel simpler for you."
     media={false}
   />
-  <ServicesTrio index="" />
-  <CtaBlock title="Need more than one?" text="Most of our travellers combine all three. Tell us the whole plan." />
+  <nav class="container-site flex flex-wrap gap-2 pb-10" aria-label="Service groups">
+    {SERVICE_GROUPS.map((group) => (
+      <a
+        href={`#${group.id}`}
+        class="inline-flex min-h-11 items-center rounded-pill border border-line px-4 text-sm font-semibold text-primary hover:border-primary"
+      >
+        {group.title}
+      </a>
+    ))}
+  </nav>
+  <div class="container-site divide-y divide-line">
+    {SERVICE_GROUPS.map((group, i) => (
+      <section
+        id={group.id}
+        class="grid scroll-mt-28 gap-6 py-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16"
+        aria-labelledby={`heading-${group.id}`}
+      >
+        <div>
+          <p class="eyebrow">
+            0{i + 1} · {group.audience}
+          </p>
+          <h2 id={`heading-${group.id}`} class="mt-4 text-3xl sm:text-4xl">
+            {group.title}
+          </h2>
+        </div>
+        <div>
+          <p class="text-lg text-muted">{group.text}</p>
+          <ul class="mt-5 space-y-2 text-muted">
+            {group.support.map((item) => (
+              <li class="flex gap-3">
+                <span class="text-gold-700 dark:text-gold-400" aria-hidden="true">
+                  —
+                </span>
+                {item}
+              </li>
+            ))}
+          </ul>
+          <Button href={group.href} variant="secondary" class="mt-6">
+            {group.cta}
+          </Button>
+        </div>
+      </section>
+    ))}
+  </div>
+  <section class="bg-band py-16">
+    <div class="container-site grid gap-8 lg:grid-cols-2 lg:gap-16">
+      <div>
+        <p class="eyebrow">Flights & visa consultation</p>
+        <h2 class="mt-4 text-h2">Support beyond the itinerary.</h2>
+        <p class="mt-5 text-muted">
+          Discuss flight options, fare conditions and changes with our team. For visa enquiries, we help you identify
+          the relevant official requirements and prepare your questions and documents.
+        </p>
+        <div class="mt-6 flex flex-wrap gap-3">
+          <Button href="/services/air-ticketing">Air-ticketing Assistance</Button>
+          <Button href="/services/visa-consultation" variant="secondary">
+            Visa Consultation
+          </Button>
+        </div>
+      </div>
+      <div class="rounded-media bg-surface p-6 ring-1 ring-line sm:p-8">
+        <h3 class="text-2xl">Know what is being arranged.</h3>
+        <p class="mt-4 text-muted">
+          Our established service areas are Sri Lanka tours, visa consultation and air-ticketing assistance. Group,
+          corporate, overseas and referral proposals are assessed individually.
+        </p>
+        <p class="mt-4 text-muted">
+          Hotels, airlines, transport and activities are operated by their respective providers. Availability,
+          inclusions, pricing, cancellation conditions and any third-party requirements are confirmed in your proposal
+          before booking.
+        </p>
+        <p class="mt-4 text-sm text-muted">
+          Visa decisions remain with the relevant authorities. An enquiry or proposed itinerary does not confirm a
+          booking.
+        </p>
+      </div>
+    </div>
+  </section>
+  <section class="container-site py-16" aria-labelledby="process-heading">
+    <p class="eyebrow">From enquiry to proposal</p>
+    <h2 id="process-heading" class="mt-4 text-h2">
+      A clear way to begin.
+    </h2>
+    <ol class="mt-8 grid gap-6 md:grid-cols-3">
+      {PLANNING_STEPS.map((step, i) => (
+        <li class="border-t border-line pt-5">
+          <p class="text-sm font-semibold text-gold-700 dark:text-gold-400">0{i + 1}</p>
+          <h3 class="mt-3 text-2xl">{step.title}</h3>
+          <p class="mt-3 text-muted">{step.text}</p>
+        </li>
+      ))}
+    </ol>
+  </section>
+  <CtaBlock
+    title="Discuss Your Travel Plans"
+    text="Share the journey you have in mind. We will help you understand the options and the next steps."
+  />
 </PageLayout>

@@ -1,0 +1,22 @@
+[
+  {
+    "route": "/contact",
+    "score": 100,
+    "failures": []
+  },
+  {
+    "route": "/plan-your-trip",
+    "score": 100,
+    "failures": []
+  },
+  {
+    "route": "/privacy",
+    "score": 100,
+    "failures": []
+  },
+  {
+    "route": "/thank-you",
+    "score": 100,
+    "failures": []
+  }
+]

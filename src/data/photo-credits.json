@@ -1,386 +1,418 @@
 {
-  "colombo": {
-    "file": "colombo.jpg",
-    "alt": "The Lotus Tower rising over Beira Lake in Colombo",
-    "title": "Blue lotus tower.jpg",
-    "author": "Mohamed Rilwan1210",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Blue_lotus_tower.jpg"
+  "anuradhapura-paddy": {
+    "file": "anuradhapura-paddy.jpg",
+    "alt": "A road running between green paddy fields near Anuradhapura, seen from above",
+    "title": "Anuradhapura/Anuradhapura 2.jpg",
+    "author": "",
+    "license": "Used with permission",
+    "source": ""
   },
-  "negombo": {
-    "file": "negombo.jpg",
-    "alt": "Traditional oruwa sailing boats out on the sea off Negombo",
-    "title": "Boats near Negombo beach, Sri Lanka.jpg",
-    "author": "Indi Samarajiva from Colombo, Sri Lanka",
-    "license": "CC BY 2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Boats_near_Negombo_beach,_Sri_Lanka.jpg"
+  "anuradhapura-dusk": {
+    "file": "anuradhapura-dusk.jpg",
+    "alt": "A white stupa reflected in still tank water at dusk in Anuradhapura, with purple water flowers in front",
+    "title": "Anuradhapura/Anuradhapura.jpg",
+    "author": "",
+    "license": "Used with permission",
+    "source": ""
   },
-  "kandy": {
-    "file": "kandy.jpg",
-    "alt": "The octagonal Paththirippuwa of the Temple of the Sacred Tooth Relic, Kandy, lit at dusk",
-    "title": "Paththirippuwa i el fossat.jpg",
-    "author": "Josep Renalias Lohen11",
-    "license": "CC BY 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Paththirippuwa_i_el_fossat.jpg"
+  "arugam-bay-aerial": {
+    "file": "arugam-bay-aerial.jpg",
+    "alt": "Aerial view of the sandy point and turquoise surf at Arugam Bay",
+    "title": "Argam Bay/Arugam Bay.jpg",
+    "author": "",
+    "license": "Used with permission",
+    "source": ""
   },
-  "sigiriya": {
-    "file": "sigiriya.jpg",
-    "alt": "Sigiriya Lion Rock rising above the royal water gardens",
-    "title": "Sigiriya.jpg",
-    "author": "Bernard Gagnon",
+  "arugam-bay-headland": {
+    "file": "arugam-bay-headland.jpg",
+    "alt": "A rocky headland and a long golden beach on the east coast near Arugam Bay, from above",
+    "title": "Argam Bay/rugm Bay 1.jpg",
+    "author": "",
+    "license": "Used with permission",
+    "source": ""
+  },
+  "dambulla-golden-temple": {
+    "file": "dambulla-golden-temple.jpg",
+    "alt": "The giant golden Buddha above the Golden Temple at Dambulla",
+    "title": "Dambulla/dambulla 1.jpg",
+    "author": "",
+    "license": "Used with permission",
+    "source": ""
+  },
+  "hikkaduwa-beach": {
+    "file": "hikkaduwa-beach.jpg",
+    "alt": "Palm trees above a wide beach and calm blue sea near Hikkaduwa",
+    "title": "Hikkaduwa/Hikkaduwa.jpg",
+    "author": "",
+    "license": "Used with permission",
+    "source": ""
+  },
+  "stilt-fishermen": {
+    "file": "stilt-fishermen.jpg",
+    "alt": "Stilt fishermen perched on their poles at sunset on the south coast",
+    "title": "Hikkaduwa/Hikkduwa 2.jpg",
+    "author": "",
+    "license": "Used with permission",
+    "source": ""
+  },
+  "kandy-colonial": {
+    "file": "kandy-colonial.jpg",
+    "alt": "The white colonial-era Queen’s Hotel on a street corner in Kandy",
+    "title": "Kandy/Kandy 1.jpg",
+    "author": "",
+    "license": "Used with permission",
+    "source": ""
+  },
+  "kandy-temple": {
+    "file": "kandy-temple.jpg",
+    "alt": "The octagonal tower of the Temple of the Sacred Tooth Relic, Kandy, at sunset",
+    "title": "Kandy/Kandy.jpg",
+    "author": "",
+    "license": "Used with permission",
+    "source": ""
+  },
+  "mirissa-whale": {
+    "file": "mirissa-whale.jpg",
+    "alt": "A whale swimming at the surface of the deep blue ocean off the south coast, seen from above",
+    "title": "Mirissa/Mirissa 1.jpg",
+    "author": "",
+    "license": "Used with permission",
+    "source": ""
+  },
+  "mirissa-parrot-rock": {
+    "file": "mirissa-parrot-rock.jpg",
+    "alt": "A small rocky islet joined to the beach by a sandbar at Mirissa, seen from above",
+    "title": "Mirissa/Mirissa.jpg",
+    "author": "",
+    "license": "Used with permission",
+    "source": ""
+  },
+  "mirissa-coast": {
+    "file": "mirissa-coast.jpg",
+    "alt": "Waves breaking over rocks along a palm-fringed shore near Mirissa, from above",
+    "title": "Mirissa/misirrsa 2.jpg",
+    "author": "",
+    "license": "Used with permission",
+    "source": ""
+  },
+  "negombo-boat": {
+    "file": "negombo-boat.jpg",
+    "alt": "A traditional outrigger fishing boat pulled up on the beach at Negombo",
+    "title": "Negombo/Negombo 2.jpg",
+    "author": "",
+    "license": "Used with permission",
+    "source": ""
+  },
+  "negombo-lagoon": {
+    "file": "negombo-lagoon.jpg",
+    "alt": "Fishing boats moored in a channel through the mangroves of Negombo Lagoon, from above",
+    "title": "Negombo/Negombo.jpg",
+    "author": "",
+    "license": "Used with permission",
+    "source": ""
+  },
+  "sigiriya-aerial": {
+    "file": "sigiriya-aerial.jpg",
+    "alt": "Sigiriya Lion Rock rising out of the forest, seen from above",
+    "title": "Sigiriya/Sigiriya 2.jpg",
+    "author": "",
+    "license": "Used with permission",
+    "source": ""
+  },
+  "tangalle-palms": {
+    "file": "tangalle-palms.jpg",
+    "alt": "Palm trees on pale sand at the edge of the sea near Tangalle, from above",
+    "title": "Tangalla/Tangalla 2.jpg",
+    "author": "",
+    "license": "Used with permission",
+    "source": ""
+  },
+  "trincomalee-cabanas": {
+    "file": "trincomalee-cabanas.jpg",
+    "alt": "Beach cabanas between the trees and the turquoise sea near Trincomalee, from above",
+    "title": "Trincomalee/Trinco 1.jpg",
+    "author": "",
+    "license": "Used with permission",
+    "source": ""
+  },
+  "trincomalee-island": {
+    "file": "trincomalee-island.jpg",
+    "alt": "A small rocky island in the deep blue sea off Trincomalee",
+    "title": "Trincomalee/Trinco 2.jpg",
+    "author": "",
+    "license": "Used with permission",
+    "source": ""
+  },
+  "sigiriya-lion-rock": {
+    "file": "sigiriya-lion-rock.jpg",
+    "alt": "Sigiriya Lion Rock in Sri Lanka",
+    "title": "Sigiriya_(141688197).jpeg",
+    "author": "Wrobell",
     "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Sigiriya.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Sigiriya_(141688197).jpeg"
   },
-  "sigiriya-view": {
-    "file": "sigiriya-view.jpg",
-    "alt": "Sigiriya rock fortress seen from Pidurangala, with forest and hills to the horizon",
-    "title": "Sigiriya-Panorama.jpg",
-    "author": "Wimukthi Bandara",
+  "ella-nine-arches": {
+    "file": "ella-nine-arches.jpg",
+    "alt": "A blue train crossing the Nine Arches Bridge in Ella, surrounded by forest",
+    "title": "blue-train-on-nine-arches-bridge-jpTT_SAU034",
+    "author": "Hendrik Cornelissen",
+    "license": "Unsplash License",
+    "source": "https://unsplash.com/photos/blue-train-on-nine-arches-bridge-jpTT_SAU034"
+  },
+  "hill-train": {
+    "file": "hill-train.jpg",
+    "alt": "A blue train crossing a bridge in the green hills of Ella",
+    "title": "blue-train-321569",
+    "author": "Atlantic Ambience",
+    "license": "Pexels License",
+    "source": "https://www.pexels.com/photo/blue-train-321569/"
+  },
+  "nuwara-eliya-mist": {
+    "file": "nuwara-eliya-mist.jpg",
+    "alt": "Morning mist beyond the tea slopes of Nuwara Eliya",
+    "title": "green-tree-on-mountain-under-cloudy-sky-319879",
+    "author": "Atlantic Ambience",
+    "license": "Pexels License",
+    "source": "https://www.pexels.com/photo/green-tree-on-mountain-under-cloudy-sky-319879/"
+  },
+  "nuwara-eliya-tea": {
+    "file": "nuwara-eliya-tea.jpg",
+    "alt": "Rolling green tea estates in Nuwara Eliya",
+    "title": "green-tree-on-mountain-321570",
+    "author": "Atlantic Ambience",
+    "license": "Pexels License",
+    "source": "https://www.pexels.com/photo/green-tree-on-mountain-321570/"
+  },
+  "nuwara-eliya-tea-visitors": {
+    "file": "nuwara-eliya-tea-visitors.jpg",
+    "alt": "Two smiling people picking tea on a green hillside in Nuwara Eliya",
+    "title": "smiling-woman-and-man-working-on-rural-field-23506598",
+    "author": "Sanjeewa Jayarathne",
+    "license": "Pexels License",
+    "source": "https://www.pexels.com/photo/smiling-woman-and-man-working-on-rural-field-23506598/"
+  },
+  "tea-pluckers-sarees": {
+    "file": "tea-pluckers-sarees.jpg",
+    "alt": "Women in colourful sarees picking tea in a line on a Sri Lankan estate",
+    "title": "women-picking-leaves-on-field-8654439",
+    "author": "Chandana Kuruppuarachchi",
+    "license": "Pexels License",
+    "source": "https://www.pexels.com/photo/women-picking-leaves-on-field-8654439/"
+  },
+  "leopard-waterhole": {
+    "file": "leopard-waterhole.jpg",
+    "alt": "A Sri Lankan leopard drinking at the edge of a waterhole",
+    "title": "leopard-in-water-during-daytime-PPGM2ZpCrzc",
+    "author": "Udara Karunarathna",
+    "license": "Unsplash License",
+    "source": "https://unsplash.com/photos/leopard-in-water-during-daytime-PPGM2ZpCrzc"
+  },
+  "leopard-waterhole-hero": {
+    "file": "leopard-waterhole-hero.jpg",
+    "alt": "Close view of a Sri Lankan leopard drinking at the edge of a waterhole",
+    "title": "leopard-in-water-during-daytime-PPGM2ZpCrzc",
+    "author": "Udara Karunarathna",
+    "license": "Unsplash License",
+    "source": "https://unsplash.com/photos/leopard-in-water-during-daytime-PPGM2ZpCrzc"
+  },
+  "elephants-wild": {
+    "file": "elephants-wild.jpg",
+    "alt": "Two wild elephants on a dusty clearing in Uva Province",
+    "title": "wild-elephants-in-uva-province-sri-lanka-32782089",
+    "author": "The Artist",
+    "license": "Pexels License",
+    "source": "https://www.pexels.com/photo/wild-elephants-in-uva-province-sri-lanka-32782089/"
+  },
+  "elephant-herd": {
+    "file": "elephant-herd.jpg",
+    "alt": "A herd of elephants splashing water beside tall grass, with a rocky hill behind",
+    "title": "wild-elephants-enjoying-water-in-sri-lanka-wilderness-31900999",
+    "author": "Sergey Polyakov",
+    "license": "Pexels License",
+    "source": "https://www.pexels.com/photo/wild-elephants-enjoying-water-in-sri-lanka-wilderness-31900999/"
+  },
+  "elephants-grassland": {
+    "file": "elephants-grassland.jpg",
+    "alt": "A herd of Asian elephants grazing on open grassland beside a lake",
+    "title": "herd-of-asian-elephants-grazing-in-grasslands-41253359",
+    "author": "ARTZ RooM",
+    "license": "Pexels License",
+    "source": "https://www.pexels.com/photo/herd-of-asian-elephants-grazing-in-grasslands-41253359/"
+  },
+  "galle-ramparts": {
+    "file": "galle-ramparts.jpg",
+    "alt": "Galle lighthouse among palm trees, above the fort ramparts and the sea",
+    "title": "galle-lighthouse-overlooking-the-indian-ocean-38143956",
+    "author": "Ceylon Frames",
+    "license": "Pexels License",
+    "source": "https://www.pexels.com/photo/galle-lighthouse-overlooking-the-indian-ocean-38143956/"
+  },
+  "galle-fort-aerial": {
+    "file": "galle-fort-aerial.jpg",
+    "alt": "Galle Fort, its lighthouse and the sea from above at dusk",
+    "title": "aerial-view-of-city-near-sea-during-daytime-EBxsNaN0mig",
+    "author": "Oliver Frsh",
+    "license": "Unsplash License",
+    "source": "https://unsplash.com/photos/aerial-view-of-city-near-sea-during-daytime-EBxsNaN0mig"
+  },
+  "colombo-skyline": {
+    "file": "colombo-skyline.jpg",
+    "alt": "The Colombo skyline between Beira Lake and the Indian Ocean, from above",
+    "title": "aerial-view-of-colombo-skyline-sri-lanka-34927539",
+    "author": "Mohamed Ansaf",
+    "license": "Pexels License",
+    "source": "https://www.pexels.com/photo/aerial-view-of-colombo-skyline-sri-lanka-34927539/"
+  },
+  "colombo-sunset": {
+    "file": "colombo-sunset.jpg",
+    "alt": "Colombo’s towers and the Indian Ocean at sunset, from above",
+    "title": "breathtaking-colombo-skyline-at-sunset-40117191",
+    "author": "Thilina Alagiyawanna",
+    "license": "Pexels License",
+    "source": "https://www.pexels.com/photo/breathtaking-colombo-skyline-at-sunset-40117191/"
+  },
+  "bentota-beach": {
+    "file": "bentota-beach.jpg",
+    "alt": "Waves on the wide golden beach at Bentota, with palm trees in the distance",
+    "title": "beach-and-sea-waves-15689753",
+    "author": "Mohan Nannapaneni",
+    "license": "Pexels License",
+    "source": "https://www.pexels.com/photo/beach-and-sea-waves-15689753/"
+  },
+  "coconut-tree-hill": {
+    "file": "coconut-tree-hill.jpg",
+    "alt": "Coconut palms on a red-earth headland above the sea at Mirissa",
+    "title": "scenic-view-of-mirissa-beach-with-palm-trees-35637889",
+    "author": "Shafky Zubair",
+    "license": "Pexels License",
+    "source": "https://www.pexels.com/photo/scenic-view-of-mirissa-beach-with-palm-trees-35637889/"
+  },
+  "kandy-temple-wide": {
+    "file": "kandy-temple-wide.jpg",
+    "alt": "The Temple of the Sacred Tooth Relic in Kandy, with its white wall and octagonal tower",
+    "title": "temple-of-the-sacred-tooth-relic-in-kandy-sri-lanka-40442105",
+    "author": "Thilina Alagiyawanna",
+    "license": "Pexels License",
+    "source": "https://www.pexels.com/photo/temple-of-the-sacred-tooth-relic-in-kandy-sri-lanka-40442105/"
+  },
+  "kandy-lake-city": {
+    "file": "kandy-lake-city.jpg",
+    "alt": "Kandy Lake and the city, seen from the hills",
+    "title": "scenic-view-of-kandy-lake-and-cityscape-32795550",
+    "author": "Shifna Captures",
+    "license": "Pexels License",
+    "source": "https://www.pexels.com/photo/scenic-view-of-kandy-lake-and-cityscape-32795550/"
+  },
+  "anuradhapura-ruwanwelisaya": {
+    "file": "anuradhapura-ruwanwelisaya.jpg",
+    "alt": "The great white dome of the Ruwanwelisaya stupa in Anuradhapura",
+    "title": "Ruwanweli_Maha_Saaya.jpg",
+    "author": "Thisaru Tharuka",
     "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Sigiriya-Panorama.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Ruwanweli_Maha_Saaya.jpg"
   },
-  "sigiriya-gardens": {
-    "file": "sigiriya-gardens.jpg",
-    "alt": "The garden path leading through the water gardens to Sigiriya rock",
-    "title": "Front view of sigiriya Fortress.jpg",
-    "author": "WKMI96",
+  "anuradhapura-ruwanwelisaya-wide": {
+    "file": "anuradhapura-ruwanwelisaya-wide.jpg",
+    "alt": "The white dome and spire of the Ruwanwelisaya stupa in Anuradhapura under a blue sky",
+    "title": "Ruwanweli_Maha_Saaya.jpg",
+    "author": "Thisaru Tharuka",
     "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Front_view_of_sigiriya_Fortress.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Ruwanweli_Maha_Saaya.jpg"
   },
-  "dambulla": {
-    "file": "dambulla.jpg",
+  "polonnaruwa-gal-vihara-seated": {
+    "file": "polonnaruwa-gal-vihara-seated.jpg",
+    "alt": "The seated Buddha carved into the granite at Gal Vihara, Polonnaruwa",
+    "title": "photograph-of-a-meditating-buddha-statue-1259789",
+    "author": "Rajitha Fernando",
+    "license": "Pexels License",
+    "source": "https://www.pexels.com/photo/photograph-of-a-meditating-buddha-statue-1259789/"
+  },
+  "trincomalee-boats": {
+    "file": "trincomalee-boats.jpg",
+    "alt": "Fishing boats and palm trees on the beach at Trincomalee in evening light",
+    "title": "people-walking-on-the-shore-10850855",
+    "author": "Sachith Ravishka Kodikara",
+    "license": "Pexels License",
+    "source": "https://www.pexels.com/photo/people-walking-on-the-shore-10850855/"
+  },
+  "arugam-bay-boats": {
+    "file": "arugam-bay-boats.jpg",
+    "alt": "Colourful fishing boats lined up on the sand at Arugam Bay, from above",
+    "title": "aerial-photography-of-boats-on-shore-1998439",
+    "author": "Tomáš Malík",
+    "license": "Pexels License",
+    "source": "https://www.pexels.com/photo/aerial-photography-of-boats-on-shore-1998439/"
+  },
+  "tangalle-coast": {
+    "file": "tangalle-coast.jpg",
+    "alt": "The coast at Tangalle, with rooftops, palms and turquoise surf, from above",
+    "title": "tangalle-beach-sri-lanka-drone-view-16508229",
+    "author": "Malinda Bandara",
+    "license": "Pexels License",
+    "source": "https://www.pexels.com/photo/tangalle-beach-sri-lanka-drone-view-16508229/"
+  },
+  "couple-beach-sunset": {
+    "file": "couple-beach-sunset.jpg",
+    "alt": "A couple walking hand in hand along a palm-lined beach at sunset",
+    "title": "anonymous-couple-walking-along-sandy-seashore-at-sunset-8003677",
+    "author": "Inna Rabotyagina",
+    "license": "Pexels License",
+    "source": "https://www.pexels.com/photo/anonymous-couple-walking-along-sandy-seashore-at-sunset-8003677/"
+  },
+  "herbal-massage": {
+    "file": "herbal-massage.jpg",
+    "alt": "A therapist giving a massage with warm herbal compresses",
+    "title": "person-holding-white-fabric-ball-heat-packs-6187848",
+    "author": "Tima Miroshnichenko",
+    "license": "Pexels License",
+    "source": "https://www.pexels.com/photo/person-holding-white-fabric-ball-heat-packs-6187848/"
+  },
+  "dambulla-cave-temple": {
+    "file": "dambulla-cave-temple.jpg",
     "alt": "Golden seated Buddha statues beneath the painted rock ceiling of the Dambulla cave temple",
-    "title": "Dambulla Royal Cave Temple 8.jpg",
+    "title": "File:Dambulla_Royal_Cave_Temple_8.jpg",
     "author": "Dulakshi",
     "license": "CC BY-SA 4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Dambulla_Royal_Cave_Temple_8.jpg"
   },
-  "anuradhapura": {
-    "file": "anuradhapura.jpg",
-    "alt": "Ruwanwelisaya stupa in Anuradhapura, ringed by Buddhist flags and its elephant wall",
-    "title": "Ruwanwelisaya side view.jpg",
-    "author": "AKS.9955",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Ruwanwelisaya_side_view.jpg"
-  },
-  "polonnaruwa": {
-    "file": "polonnaruwa.jpg",
-    "alt": "Seated Buddha carved into the granite at Gal Vihara, Polonnaruwa",
-    "title": "Gal Viharaya 02.jpg",
-    "author": "Bernard Gagnon",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Gal_Viharaya_02.jpg"
-  },
-  "nuwara-eliya": {
-    "file": "nuwara-eliya.jpg",
-    "alt": "Terraced tea estates and a waterfall in the green hills of Nuwara Eliya",
-    "title": "Plantations de thé dans la région de Nuwara Eliya.jpg",
-    "author": "Dinkum",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Plantations_de_th%C3%A9_dans_la_r%C3%A9gion_de_Nuwara_Eliya.jpg"
-  },
-  "ella": {
-    "file": "ella.jpg",
-    "alt": "The Nine Arches Bridge curving past tea terraces near Ella",
-    "title": "Nine arch Sri Lanka.jpg",
-    "author": "Janith Pramuditha",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Nine_arch_Sri_Lanka.jpg"
-  },
-  "ella-train": {
-    "file": "ella-train.jpg",
-    "alt": "A blue train crossing the Nine Arches Bridge through misty forest near Ella",
-    "title": "The nine arch.jpg",
-    "author": "Malake100",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:The_nine_arch.jpg"
-  },
-  "yala": {
-    "file": "yala.jpg",
-    "alt": "A leopard walking through the undergrowth in Yala National Park",
-    "title": "Srilankan leopard in Yala National Park.jpg",
-    "author": "AdrianRanasinghe",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Srilankan_leopard_in_Yala_National_Park.jpg"
-  },
-  "udawalawe": {
-    "file": "udawalawe.jpg",
-    "alt": "An elephant and her calf grazing in Udawalawe National Park",
-    "title": "Udawalawe national park.jpg",
-    "author": "Ganiarachchi",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Udawalawe_national_park.jpg"
-  },
-  "minneriya": {
-    "file": "minneriya.jpg",
-    "alt": "A herd of wild elephants gathering on the grasslands of Minneriya National Park",
-    "title": "Minneriya National Park, elephants gathering.jpg",
-    "author": "Walter Gehr",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Minneriya_National_Park,_elephants_gathering.jpg"
-  },
-  "galle": {
-    "file": "galle.jpg",
-    "alt": "Aerial view of Galle Fort, its ramparts and red-roofed old town on a headland in the sea",
-    "title": "Galle Fort.jpg",
-    "author": "Rovin Shanila",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Galle_Fort.jpg"
-  },
-  "mirissa": {
-    "file": "mirissa.jpg",
-    "alt": "Turquoise water and rocks along the bay at Mirissa",
-    "title": "Mirissa beach, Srilanka.jpg",
-    "author": "Abishek Palraj",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Mirissa_beach,_Srilanka.jpg"
-  },
-  "trincomalee": {
-    "file": "trincomalee.jpg",
-    "alt": "White sand and clear water at Pigeon Island National Park, Trincomalee",
-    "title": "Pigeon Island National Park, Trincomalee.jpg",
-    "author": "AntanO",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Pigeon_Island_National_Park,_Trincomalee.jpg"
-  },
-  "arugam-bay": {
-    "file": "arugam-bay.jpg",
-    "alt": "Aerial view of the beach and fishing boats at Arugam Bay",
-    "title": "Beach of Arugam Bay.jpg",
-    "author": "Dennis Sylvester Hurd",
-    "license": "CC0",
-    "source": "https://commons.wikimedia.org/wiki/File:Beach_of_Arugam_Bay.jpg"
-  },
-  "tea-hills": {
-    "file": "tea-hills.jpg",
-    "alt": "A path winding through green tea estates in the Sri Lankan hills",
-    "title": "Tea plantation Haputale.jpg",
-    "author": "Adbar",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Tea_plantation_Haputale.jpg"
-  },
-  "misty-hills": {
-    "file": "misty-hills.jpg",
-    "alt": "Mist drifting over forested mountains in the hill country",
-    "title": "Ella, Sri Lanka, Mountains in clouds 2.jpg",
-    "author": "Vyacheslav Argenberg",
-    "license": "CC BY 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Ella,_Sri_Lanka,_Mountains_in_clouds_2.jpg"
-  },
-  "whale": {
-    "file": "whale.jpg",
-    "alt": "The tail fluke of a blue whale rising from the Indian Ocean off southern Sri Lanka",
-    "title": "Blue Whale Tail Fluke, Indian Ocean.JPG",
-    "author": "Arvindkumarn",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Blue_Whale_Tail_Fluke,_Indian_Ocean.JPG"
-  },
-  "airport": {
-    "file": "airport.jpg",
-    "alt": "Departure corridor at Bandaranaike International Airport",
-    "title": "Bandaranaike International Airport Floor.JPG",
-    "author": "Cherubino",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Bandaranaike_International_Airport_Floor.JPG"
-  },
-  "temple": {
-    "file": "temple.jpg",
-    "alt": "A golden Buddha statue in the shrine room of Gangaramaya Temple, Colombo",
-    "title": "Buddha statue at Gangaramaya Temple, Colombo.jpg",
-    "author": "TheSriLankaLK",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Buddha_statue_at_Gangaramaya_Temple,_Colombo.jpg"
-  },
-  "beach": {
-    "file": "beach.jpg",
-    "alt": "Palm-lined beach and calm bay at Unawatuna",
-    "title": "Unawatuna.jpg",
-    "author": "Bernard Gagnon",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Unawatuna.jpg"
-  },
-  "beach-sunset": {
-    "file": "beach-sunset.jpg",
-    "alt": "Palm trees silhouetted against a pink sunset",
-    "title": "Negombo Beach resort pool (Unsplash).jpg",
-    "author": "Recal Media recalmedia",
-    "license": "CC0",
-    "source": "https://commons.wikimedia.org/wiki/File:Negombo_Beach_resort_pool_(Unsplash).jpg"
-  },
-  "train-view": {
-    "file": "train-view.jpg",
-    "alt": "View along the railway tracks from a train in the hill country at dusk",
-    "title": "Ella travel the hill country 01.jpg",
-    "author": "Nisal Senanayaka",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Ella_travel_the_hill_country_01.jpg"
-  },
-  "colombo-fort": {
-    "file": "colombo-fort.jpg",
-    "alt": "The Colombo skyline seen across the water",
-    "title": "Colombo skyline 2024.jpg",
-    "author": "T Chamika",
-    "license": "CC0",
-    "source": "https://commons.wikimedia.org/wiki/File:Colombo_skyline_2024.jpg"
-  },
-  "yala-elephants": {
-    "file": "yala-elephants.jpg",
-    "alt": "Sri Lankan elephants bathing with their young in Yala National Park",
-    "title": "Sri Lankan elephant (Elephas maximus maximus) female and young 6.jpg",
-    "author": "Charles J. Sharp",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Sri_Lankan_elephant_(Elephas_maximus_maximus)_female_and_young_6.jpg"
-  },
-  "tangalle": {
-    "file": "tangalle.jpg",
-    "alt": "Palm-fringed Goyambokka Beach near Tangalle on the south coast",
-    "title": "Goyambokka Beach, Tangalle, Sri Lanka.jpg",
-    "author": "Satdeep Gill",
-    "license": "CC BY 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Goyambokka_Beach,_Tangalle,_Sri_Lanka.jpg"
-  },
-  "flight": {
-    "file": "flight.jpg",
-    "alt": "A SriLankan Airlines Airbus A330 in flight",
-    "title": "ALK A330 F-WWYF!1689 22dec15 LFBO-1.jpg",
-    "author": "Gyrostat",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:ALK_A330_F-WWYF!1689_22dec15_LFBO-1.jpg"
-  },
-  "golf": {
-    "file": "golf.jpg",
+  "nuwara-eliya-golf": {
+    "file": "nuwara-eliya-golf.jpg",
     "alt": "Fairway lined with tall trees at the Nuwara Eliya golf course",
-    "title": "LK-nuwara-eliya-golf.jpg",
+    "title": "File:LK-nuwara-eliya-golf.jpg",
     "author": "Balou46",
     "license": "CC BY-SA 3.0",
     "source": "https://commons.wikimedia.org/wiki/File:LK-nuwara-eliya-golf.jpg"
   },
-  "tea-pluckers": {
-    "file": "tea-pluckers.jpg",
-    "alt": "Tea pluckers at work among the bushes of a hill-country tea estate",
-    "title": "20160127 Sri Lanka 4060 crop sRGB (25674524341).jpg",
-    "author": "Dan Lundberg",
-    "license": "CC BY-SA 2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:20160127_Sri_Lanka_4060_crop_sRGB_(25674524341).jpg"
+  "negombo-church": {
+    "file": "negombo-church.jpg",
+    "alt": "St Mary’s Church in Negombo, with its twin bell towers",
+    "title": "Negombo/Negombo 1.jpg",
+    "author": "",
+    "license": "Used with permission",
+    "source": ""
   },
-  "tea-picker": {
-    "file": "tea-picker.jpg",
-    "alt": "A tea picker in a bright sari on a green tea estate",
-    "title": "Tea picking lady.jpg",
-    "author": "Peter Addor",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Tea_picking_lady.jpg"
+  "polonnaruwa-vatadage": {
+    "file": "polonnaruwa-vatadage.jpg",
+    "alt": "The carved moonstone and guardstones at the steps of the Vatadage, Polonnaruwa",
+    "title": "Polonnaruwa/Polonnaruwa.jpg",
+    "author": "",
+    "license": "Used with permission",
+    "source": ""
   },
-  "stilt-fishermen": {
-    "file": "stilt-fishermen.jpg",
-    "alt": "Stilt fishermen perched on poles in the surf near Galle",
-    "title": "Fishermen practicing traditional stilt fishing near Galle, southern Sri Lanka, 20260207 1420 9467.jpg",
-    "author": "Jakub Hałun",
-    "license": "CC BY 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Fishermen_practicing_traditional_stilt_fishing_near_Galle,_southern_Sri_Lanka,_20260207_1420_9467.jpg"
+  "polonnaruwa-gal-vihara": {
+    "file": "polonnaruwa-gal-vihara.jpg",
+    "alt": "The standing Buddha carved into the granite at Gal Vihara, Polonnaruwa",
+    "title": "Polonnaruwa/Polonnruwa 3.jpg",
+    "author": "",
+    "license": "Used with permission",
+    "source": ""
   },
-  "colombo-night": {
-    "file": "colombo-night.jpg",
-    "alt": "Colombo's skyline lit up at night, seen from the Lotus Tower",
-    "title": "A view of Colombo's skyline from the Lotus Tower.jpg",
-    "author": "Thilina Alagiyawanna",
-    "license": "CC0",
-    "source": "https://commons.wikimedia.org/wiki/File:A_view_of_Colombo%27s_skyline_from_the_Lotus_Tower.jpg"
-  },
-  "perahera": {
-    "file": "perahera.jpg",
-    "alt": "Elephants in illuminated costumes at the Kandy Esala Perahera",
-    "title": "Elephants of Kandy Esala Perahera.jpg",
-    "author": "Daniel Liabeuf",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Elephants_of_Kandy_Esala_Perahera.jpg"
-  },
-  "galle-lighthouse": {
-    "file": "galle-lighthouse.jpg",
-    "alt": "The ramparts of Galle Fort with the Meeran Mosque and lighthouse beside the sea",
-    "title": "Galle Fort, Sri Lanka.JPG",
-    "author": "Grayswoodsurrey",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Galle_Fort,_Sri_Lanka.JPG"
-  },
-  "hikkaduwa": {
-    "file": "hikkaduwa.jpg",
-    "alt": "Golden sand and palm trees on Hikkaduwa beach",
-    "title": "Hikkaduwa beach beauty.jpg",
-    "author": "Dinusha Chathuranga",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Hikkaduwa_beach_beauty.jpg"
-  },
-  "kandalama-pool": {
-    "file": "kandalama-pool.jpg",
-    "alt": "An infinity pool overlooking Kandalama lake and forest",
-    "title": "Pool-over-Kandalama(js).jpg",
-    "author": "Jerzy Strzelecki",
-    "license": "CC BY 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Pool-over-Kandalama(js).jpg"
-  },
-  "kandalama-sunset": {
-    "file": "kandalama-sunset.jpg",
-    "alt": "The sun setting over Kandalama lake near Dambulla",
-    "title": "Sunset-Kandalama(js).jpg",
-    "author": "Jerzy Strzelecki",
-    "license": "CC BY 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Sunset-Kandalama(js).jpg"
-  },
-  "coconut-hill": {
-    "file": "coconut-hill.jpg",
-    "alt": "Aerial view of Coconut Tree Hill in Mirissa, a palm-covered headland in turquoise sea",
-    "title": "Amazing Coconut Tree Hill.jpg",
-    "author": "Sachin Kaveesha Fernando",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Amazing_Coconut_Tree_Hill.jpg"
-  },
-  "mirissa-palms": {
-    "file": "mirissa-palms.jpg",
-    "alt": "Coconut palms leaning over the ocean at Mirissa",
-    "title": "Breathtaking view of mirissa.jpg",
-    "author": "Swanthika",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Breathtaking_view_of_mirissa.jpg"
-  },
-  "spices": {
-    "file": "spices.jpg",
-    "alt": "Cinnamon, herbs and spices hanging in a Kandy market stall",
-    "title": "Spice shop in Kandy Market, Sri Lanka.jpg",
-    "author": "McKay Savage",
-    "license": "CC BY 2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Spice_shop_in_Kandy_Market,_Sri_Lanka.jpg"
-  },
-  "frangipani": {
-    "file": "frangipani.jpg",
-    "alt": "White frangipani (temple tree) flowers",
-    "title": "Temple Tree (323892060).jpg",
-    "author": "Dinesh Valke from Thane, India",
-    "license": "CC BY-SA 2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Temple_Tree_(323892060).jpg"
-  },
-  "mirissa-aerial": {
-    "file": "mirissa-aerial.jpg",
-    "alt": "Aerial view of the Mirissa coastline and bay",
-    "title": "Mirissa Beach Aerial (175658363).jpeg",
-    "author": "Dronepicr",
-    "license": "CC BY 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Mirissa_Beach_Aerial_(175658363).jpeg"
-  },
-  "arugam-aerial": {
-    "file": "arugam-aerial.jpg",
-    "alt": "Fishing boats on the beach at Arugam Bay seen from above",
-    "title": "Arugam Waves (238816201).jpeg",
-    "author": "Etienne Boulanger",
-    "license": "CC BY 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Arugam_Waves_(238816201).jpeg"
-  },
-  "adams-peak": {
-    "file": "adams-peak.jpg",
-    "alt": "The cone-shaped summit of Adam’s Peak (Sri Pada) against a clear blue sky",
-    "title": "Adam's Peak - January 2020.jpg",
-    "author": "Vital Vidun",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Adam%27s_Peak_-_January_2020.jpg"
+  "arugam-bay-surfer": {
+    "file": "arugam-bay-surfer.jpg",
+    "alt": "A surfer flying above a breaking wave at Arugam Bay",
+    "title": "Argam Bay/Arugam Bay 2.jpg",
+    "author": "",
+    "license": "Used with permission",
+    "source": ""
   }
 }

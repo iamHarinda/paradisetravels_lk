@@ -31,8 +31,8 @@ export const TOUR_TYPES: TourType[] = [
   {
     id: 'round-trips',
     alsoStyles: [],
-    photo: 'sigiriya-view',
-    gallery: ['ella-train', 'kandy', 'galle'],
+    photo: 'ella-nine-arches',
+    gallery: ['sigiriya-lion-rock', 'galle-ramparts', 'stilt-fishermen'],
     en: {
       name: 'Round Trips',
       mood: 'Discover',
@@ -69,8 +69,8 @@ export const TOUR_TYPES: TourType[] = [
   {
     id: 'honeymoon',
     alsoStyles: ['honeymoon'],
-    photo: 'mirissa-palms',
-    gallery: ['beach-sunset', 'kandalama-sunset', 'coconut-hill'],
+    photo: 'couple-beach-sunset',
+    gallery: ['trincomalee-cabanas', 'coconut-tree-hill', 'nuwara-eliya-mist'],
     en: {
       name: 'Honeymoon Tours',
       mood: 'Romance',
@@ -107,8 +107,8 @@ export const TOUR_TYPES: TourType[] = [
   {
     id: 'golf',
     alsoStyles: ['golf'],
-    photo: 'golf',
-    gallery: ['nuwara-eliya', 'colombo-night', 'tea-hills'],
+    photo: 'nuwara-eliya-golf',
+    gallery: ['nuwara-eliya-mist', 'colombo-skyline', 'bentota-beach'],
     en: {
       name: 'Golf Packages',
       mood: 'Play',
@@ -145,8 +145,8 @@ export const TOUR_TYPES: TourType[] = [
   {
     id: 'tea',
     alsoStyles: ['tea'],
-    photo: 'tea-pluckers',
-    gallery: ['tea-picker', 'train-view', 'misty-hills'],
+    photo: 'tea-pluckers-sarees',
+    gallery: ['nuwara-eliya-tea', 'hill-train', 'nuwara-eliya-mist'],
     en: {
       name: 'Tea Tours',
       mood: 'Savour',
@@ -183,8 +183,8 @@ export const TOUR_TYPES: TourType[] = [
   {
     id: 'ayurveda',
     alsoStyles: ['ayurveda'],
-    photo: 'spices',
-    gallery: ['frangipani', 'kandalama-pool', 'beach'],
+    photo: 'herbal-massage',
+    gallery: ['bentota-beach', 'tangalle-palms', 'trincomalee-cabanas'],
     en: {
       name: 'Ayurveda Tours',
       mood: 'Restore',

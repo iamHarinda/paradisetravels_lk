@@ -6,5 +6,8 @@ return [
     'mail_from' => 'hello@paradisetravels.lk',     // must be a mailbox on this domain (Hostinger email)
     'mail_from_name' => 'Paradise Travels',
     'turnstile_secret' => '',                       // Cloudflare Turnstile secret key (site key goes in the build env)
+    // Null uses the published Cloudflare proxy ranges; [] ignores CF visitor headers.
+    // Override only with reviewed proxy CIDRs. No runtime IP-list service is contacted.
+    'trusted_proxy_cidrs' => null,
     'lead_webhook_url' => '',                       // optional: Google Apps Script / Make / Zapier URL that stores leads
 ];

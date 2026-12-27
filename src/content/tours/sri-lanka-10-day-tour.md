@@ -85,8 +85,10 @@ exclusions:
   - Sri Lanka ETA (apply on the official portal)
 priceNote: Price depends on hotel class, season and group size — ask for a quote.
 reviewed: false
-heroImage: ../../assets/images/photos/yala.jpg
-heroAlt: A leopard walking through the undergrowth in Yala National Park
+heroImage: ../../assets/images/photos/nuwara-eliya-tea.jpg
+heroAlt: Rolling green tea estates in Nuwara Eliya
 ---
 
-Every tour is private and can be changed: add days, swap hotels, include flights or a visa, or combine it with an Ayurveda stay. Tell us what you like and we will send a tailored plan.
+Shape a longer journey around the experiences you value most. Discuss how much time to spend exploring, travelling between destinations and simply enjoying your surroundings.
+
+[Discuss your travel plans](/plan-your-trip?tour=sri-lanka-10-day-tour). Availability, inclusions and supplier terms are confirmed in your individual proposal.

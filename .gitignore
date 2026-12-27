@@ -32,3 +32,9 @@ test-results/
 paradisetravels-site.zip
 paradise-config.php
 deploy/.last-deploy.json
+
+# Client sample photos without a licence: never commit or deploy
+assets-src/client-preview/
+
+# Backups of the live site
+backups/

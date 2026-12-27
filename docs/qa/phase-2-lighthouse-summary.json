@@ -1,0 +1,226 @@
+{
+  "before": {
+    "label": "before",
+    "route": "/",
+    "runs": [
+      {
+        "run": 1,
+        "scores": {
+          "performance": 95,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 69
+        },
+        "lcpMs": 2705,
+        "cls": 0,
+        "bytes": 303861,
+        "accessibilityFailures": [],
+        "lcpElement": "div.hero-slides > figure.slide > picture > img.h-full"
+      },
+      {
+        "run": 2,
+        "scores": {
+          "performance": 95,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 69
+        },
+        "lcpMs": 2707,
+        "cls": 0,
+        "bytes": 303861,
+        "accessibilityFailures": [],
+        "lcpElement": "div.hero-slides > figure.slide > picture > img.h-full"
+      },
+      {
+        "run": 3,
+        "scores": {
+          "performance": 95,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 69
+        },
+        "lcpMs": 2707,
+        "cls": 0,
+        "bytes": 303861,
+        "accessibilityFailures": [],
+        "lcpElement": "div.hero-slides > figure.slide > picture > img.h-full"
+      }
+    ],
+    "medianLcpMs": 2707
+  },
+  "after": {
+    "label": "after",
+    "route": "/",
+    "runs": [
+      {
+        "run": 1,
+        "scores": {
+          "performance": 97,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 69
+        },
+        "lcpMs": 2484,
+        "cls": 0.02043137374348145,
+        "bytes": 400539,
+        "accessibilityFailures": [],
+        "lcpElement": "div.hero-slides > figure.slide > picture > img.h-full"
+      },
+      {
+        "run": 2,
+        "scores": {
+          "performance": 96,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 69
+        },
+        "lcpMs": 2480,
+        "cls": 0.02043137374348145,
+        "bytes": 400539,
+        "accessibilityFailures": [],
+        "lcpElement": "div.hero-slides > figure.slide > picture > img.h-full"
+      },
+      {
+        "run": 3,
+        "scores": {
+          "performance": 96,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 69
+        },
+        "lcpMs": 2478,
+        "cls": 0.02043137374348145,
+        "bytes": 400539,
+        "accessibilityFailures": [],
+        "lcpElement": "div.hero-slides > figure.slide > picture > img.h-full"
+      }
+    ],
+    "medianLcpMs": 2480
+  },
+  "about": {
+    "label": "about",
+    "route": "/about",
+    "runs": [
+      {
+        "run": 1,
+        "scores": {
+          "performance": 99,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 69
+        },
+        "lcpMs": 2108,
+        "cls": 0,
+        "bytes": 182155,
+        "accessibilityFailures": [],
+        "lcpElement": "figure.relative > div.aspect-[4/3] > picture > img.h-full"
+      }
+    ],
+    "medianLcpMs": 2108
+  },
+  "leadership": {
+    "label": "leadership",
+    "route": "/leadership/upul-thabrew",
+    "runs": [
+      {
+        "run": 1,
+        "scores": {
+          "performance": 99,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 69
+        },
+        "lcpMs": 2108,
+        "cls": 0,
+        "bytes": 180957,
+        "accessibilityFailures": [],
+        "lcpElement": "figure > div.aspect-[4/5] > picture > img.h-full"
+      }
+    ],
+    "medianLcpMs": 2108
+  },
+  "services": {
+    "label": "services",
+    "route": "/services",
+    "runs": [
+      {
+        "run": 1,
+        "scores": {
+          "performance": 99,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 69
+        },
+        "lcpMs": 1953,
+        "cls": 0,
+        "bytes": 162163,
+        "accessibilityFailures": [],
+        "lcpElement": "section.container-site > div.grid > div.max-w-5xl > h1.mt-4"
+      }
+    ],
+    "medianLcpMs": 1953
+  },
+  "partners": {
+    "label": "partners",
+    "route": "/partnerships/south-korea",
+    "runs": [
+      {
+        "run": 1,
+        "scores": {
+          "performance": 97,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 69
+        },
+        "lcpMs": 2405,
+        "cls": 0.01690119211133389,
+        "bytes": 239853,
+        "accessibilityFailures": [],
+        "lcpElement": "section.container-site > div.grid > div.max-w-5xl > h1.mt-4"
+      }
+    ],
+    "medianLcpMs": 2405
+  },
+  "bentota": {
+    "label": "bentota",
+    "route": "/destinations/bentota",
+    "runs": [
+      {
+        "run": 1,
+        "scores": {
+          "performance": 98,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 69
+        },
+        "lcpMs": 2255,
+        "cls": 0,
+        "bytes": 183583,
+        "accessibilityFailures": [],
+        "lcpElement": "figure.relative > div.aspect-[4/3] > picture > img.h-full"
+      }
+    ],
+    "medianLcpMs": 2255
+  },
+  "contact": {
+    "label": "contact",
+    "route": "/contact",
+    "runs": [
+      {
+        "run": 1,
+        "scores": {
+          "performance": 99,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 69
+        },
+        "lcpMs": 1880,
+        "cls": 0,
+        "bytes": 148809,
+        "accessibilityFailures": [],
+        "lcpElement": "main#main > section.container-site > div > p.mt-5"
+      }
+    ],
+    "medianLcpMs": 1880
+  }
+}

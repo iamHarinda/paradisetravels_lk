@@ -1,0 +1,139 @@
+{
+  "pages": [
+    {
+      "route": "/ko/",
+      "status": 200,
+      "lang": "ko",
+      "overflow": 0
+    },
+    {
+      "route": "/ko/about",
+      "status": 200,
+      "lang": "ko",
+      "overflow": 0
+    },
+    {
+      "route": "/ko/air-tickets",
+      "status": 200,
+      "lang": "ko",
+      "overflow": 0
+    },
+    {
+      "route": "/ko/contact",
+      "status": 200,
+      "lang": "ko",
+      "overflow": 0
+    },
+    {
+      "route": "/ko/destinations",
+      "status": 200,
+      "lang": "ko",
+      "overflow": 0
+    },
+    {
+      "route": "/ko/hotels",
+      "status": 200,
+      "lang": "ko",
+      "overflow": 0
+    },
+    {
+      "route": "/ko/private-driver",
+      "status": 200,
+      "lang": "ko",
+      "overflow": 0
+    },
+    {
+      "route": "/ko/thank-you",
+      "status": 200,
+      "lang": "ko",
+      "overflow": 0
+    },
+    {
+      "route": "/ko/tours",
+      "status": 200,
+      "lang": "ko",
+      "overflow": 0
+    },
+    {
+      "route": "/ko/visa",
+      "status": 200,
+      "lang": "ko",
+      "overflow": 0
+    },
+    {
+      "route": "/ko/destinations/ella",
+      "status": 200,
+      "lang": "ko",
+      "overflow": 0
+    },
+    {
+      "route": "/ko/destinations/galle",
+      "status": 200,
+      "lang": "ko",
+      "overflow": 0
+    },
+    {
+      "route": "/ko/destinations/kandy",
+      "status": 200,
+      "lang": "ko",
+      "overflow": 0
+    },
+    {
+      "route": "/ko/destinations/mirissa",
+      "status": 200,
+      "lang": "ko",
+      "overflow": 0
+    },
+    {
+      "route": "/ko/destinations/nuwara-eliya",
+      "status": 200,
+      "lang": "ko",
+      "overflow": 0
+    },
+    {
+      "route": "/ko/destinations/sigiriya",
+      "status": 200,
+      "lang": "ko",
+      "overflow": 0
+    },
+    {
+      "route": "/ko/itinerary/7-days",
+      "status": 200,
+      "lang": "ko",
+      "overflow": 0
+    },
+    {
+      "route": "/ko/tours/ayurveda",
+      "status": 200,
+      "lang": "ko",
+      "overflow": 0
+    },
+    {
+      "route": "/ko/tours/golf",
+      "status": 200,
+      "lang": "ko",
+      "overflow": 0
+    },
+    {
+      "route": "/ko/tours/honeymoon",
+      "status": 200,
+      "lang": "ko",
+      "overflow": 0
+    },
+    {
+      "route": "/ko/tours/round-trips",
+      "status": 200,
+      "lang": "ko",
+      "overflow": 0
+    },
+    {
+      "route": "/ko/tours/tea",
+      "status": 200,
+      "lang": "ko",
+      "overflow": 0
+    }
+  ],
+  "internalTargets": 55,
+  "broken": [],
+  "pageErrors": []
+}

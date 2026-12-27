@@ -1,0 +1,194 @@
+---
+import type { ImageMetadata } from 'astro';
+import { Picture, getImage } from 'astro:assets';
+import Icon from './Icon.astro';
+import { LICENCES } from '../../data/licences';
+
+// "Licenses & Official Registrations" — the owner's original certificate scans, shown unaltered (only re-encoded for
+// delivery). Thumbnail in each card; "View certificate" opens a native <dialog> with a high-resolution copy
+// (no-JS fallback: the link opens that copy directly). A certificate whose scan is not in the repo yet shows its
+// details only.
+interface Props {
+  class?: string;
+}
+const { class: className } = Astro.props;
+
+const files = import.meta.glob<{ default: ImageMetadata }>(
+  '/src/assets/images/certificates/*.{jpg,jpeg,png,webp,JPG,JPEG,PNG,WEBP}',
+  { eager: true },
+);
+const findImage = (base: string) =>
+  Object.entries(files).find(
+    ([path]) =>
+      path
+        .split('/')
+        .pop()
+        ?.replace(/\.[^.]+$/, '') === base,
+  )?.[1].default;
+
+const items = await Promise.all(
+  LICENCES.map(async (l) => {
+    const image = findImage(l.image);
+    // High-resolution copy for the enlarged view: original pixel size (capped), high quality so small print stays legible.
+    const full = image
+      ? await getImage({ src: image, format: 'webp', quality: 85, width: Math.min(image.width, 2600) })
+      : null;
+    return { ...l, image, full };
+  }),
+);
+---
+
+<section class:list={['bg-band py-16', className]} aria-labelledby="licences-heading" id="licences">
+  <div class="container-site">
+    <div class="max-w-3xl">
+      <p class="eyebrow">Licensing & compliance</p>
+      <h2 id="licences-heading" class="mt-4 text-h2">
+        Licenses & Official Registrations
+      </h2>
+    </div>
+
+    <ul class="mt-10 grid gap-6 lg:grid-cols-2" role="list">
+      {items.map((c) => (
+        <li class="flex flex-col overflow-hidden rounded-card bg-surface shadow-card ring-1 ring-line">
+          {c.image && c.full && (
+            <div class="flex justify-center border-b border-line bg-bg p-5 sm:p-6">
+              <a
+                href={c.full.src}
+                class="cert-thumb group relative block w-full max-w-sm overflow-hidden rounded-sm ring-1 ring-line focus-visible:outline-offset-4"
+                data-cert-open={c.id}
+                target="_blank"
+                rel="noopener"
+              >
+                <Picture
+                  src={c.image}
+                  alt={c.alt}
+                  formats={['avif', 'webp']}
+                  fallbackFormat="webp"
+                  quality={70}
+                  widths={[400, 640, 800].filter((w) => w <= (c.image?.width ?? 0))}
+                  sizes="(min-width: 1024px) 24rem, (min-width: 640px) 24rem, 86vw"
+                  loading="lazy"
+                  decoding="async"
+                  class="h-auto w-full"
+                />
+                <span class="sr-only">— view full-size certificate</span>
+              </a>
+            </div>
+          )}
+
+          <div class="flex flex-1 flex-col p-6 sm:p-8">
+            <p class="detail text-gold-700 dark:text-gold-400">{c.authority}</p>
+            <h3 class="mt-2 font-display text-2xl leading-tight">{c.title}</h3>
+            <p class="mt-3 text-lg">
+              <span class="text-muted">{c.numberLabel}</span> <span class="font-semibold tabular-nums">{c.number}</span>
+            </p>
+
+            <dl class="mt-5 grid gap-x-6 gap-y-3 text-sm sm:grid-cols-2">
+              {c.details.map((d) => (
+                <div class="border-t border-line pt-3">
+                  <dt class="text-muted">{d.label}</dt>
+                  <dd class="mt-0.5 font-medium">{d.value}</dd>
+                </div>
+              ))}
+            </dl>
+
+            {c.note && (
+              <p class="mt-5 flex gap-2 rounded-sm p-3 text-sm text-muted">
+                <Icon name="doc" class="mt-0.5 size-4 shrink-0" />
+                <span>{c.note}</span>
+              </p>
+            )}
+
+            {c.image && c.full && (
+              <a
+                href={c.full.src}
+                class="mt-6 inline-flex min-h-11 items-center gap-2 self-start font-semibold text-primary underline underline-offset-4"
+                data-cert-open={c.id}
+                target="_blank"
+                rel="noopener"
+              >
+                <Icon name="external" class="size-4" /> View certificate
+              </a>
+            )}
+          </div>
+
+          {c.image && c.full && (
+            <dialog
+              id={`cert-${c.id}`}
+              class="cert-dialog m-auto max-h-[94dvh] w-[min(64rem,96vw)] max-w-none overflow-hidden rounded-card bg-bg p-0 text-text shadow-card backdrop:bg-ocean-900/80"
+              aria-labelledby={`cert-${c.id}-title`}
+            >
+              <div class="flex items-center justify-between gap-4 border-b border-line px-5 py-3">
+                <p id={`cert-${c.id}-title`} class="min-w-0 font-semibold">
+                  {c.title} <span class="font-normal text-muted">· {c.number}</span>
+                </p>
+                <div class="flex shrink-0 items-center gap-1">
+                  <a
+                    href={c.full.src}
+                    target="_blank"
+                    rel="noopener"
+                    class="inline-flex min-h-11 items-center px-2 text-sm font-semibold text-primary underline underline-offset-4 sm:px-3"
+                  >
+                    Open full size
+                  </a>
+                  <button type="button" class="grid size-11 place-items-center rounded-pill" data-cert-close autofocus>
+                    <Icon name="close" class="size-6" />
+                    <span class="sr-only">Close certificate</span>
+                  </button>
+                </div>
+              </div>
+              <div class="max-h-[calc(94dvh-4.25rem)] overflow-auto bg-band p-3 sm:p-5">
+                <img
+                  src={c.full.src}
+                  width={c.full.attributes.width}
+                  height={c.full.attributes.height}
+                  alt={c.alt}
+                  loading="lazy"
+                  decoding="async"
+                  class="mx-auto h-auto w-full max-w-none bg-white"
+                />
+              </div>
+            </dialog>
+          )}
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>
+
+<style>
+  .cert-thumb :global(img) {
+    transition: transform 300ms var(--ease-travel);
+  }
+  .cert-thumb:hover :global(img) {
+    transform: scale(1.02);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .cert-thumb :global(img) {
+      transition: none;
+    }
+    .cert-thumb:hover :global(img) {
+      transform: none;
+    }
+  }
+</style>
+
+<script>
+  // Progressive enhancement: links open the full image without JS; with JS they open the modal <dialog>
+  // (native focus trap + Escape). Click on the backdrop closes it.
+  document.querySelectorAll<HTMLAnchorElement>('[data-cert-open]').forEach((link) => {
+    const dialog = document.getElementById(`cert-${link.dataset.certOpen}`) as HTMLDialogElement | null;
+    if (!dialog) return;
+    link.addEventListener('click', (e) => {
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
+      e.preventDefault();
+      dialog.showModal();
+    });
+  });
+  document.querySelectorAll<HTMLDialogElement>('.cert-dialog').forEach((dialog) => {
+    dialog.querySelector('[data-cert-close]')?.addEventListener('click', () => dialog.close());
+    dialog.addEventListener('click', (e) => {
+      if (e.target === dialog) dialog.close();
+    });
+  });
+</script>

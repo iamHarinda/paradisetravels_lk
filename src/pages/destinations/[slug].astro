@@ -11,6 +11,8 @@ import Icon from '../../components/ui/Icon.astro';
 import FaqSection from '../../components/ui/FaqSection.astro';
 import CtaBlock from '../../components/ui/CtaBlock.astro';
 import { REGIONS } from '../../lib/seasons';
+import Media from '../../components/ui/Media.astro';
+import { photo, photoCredit, type PhotoName } from '../../lib/photos';
 import { faqSchema, touristDestinationSchema } from '../../lib/schema-org';
 
 export const getStaticPaths = (async () => {
@@ -22,10 +24,11 @@ const { entry } = Astro.props;
 const d = entry.data;
 const { Content } = await render(entry);
 
-const [tours, experiences, hotels] = await Promise.all([
+const [tours, experiences, hotels, destinations] = await Promise.all([
   getEntries('tours'),
   getEntries('experiences'),
   getEntries('hotels'),
+  getEntries('destinations'),
 ]);
 const relatedTours = tours
   .filter((t) => t.data.destinations.some((r) => r.id === entry.id))
@@ -36,7 +39,16 @@ const stay = STAY_IDS.find((id) => STAYS[id].destination === entry.id);
 const relatedHotels = stay
   ? hotels.filter((h) => h.data.stay === stay).sort((a, b) => a.data.order - b.data.order)
   : [];
+// Geographic proximity is used only to suggest places, never as a road-time estimate.
+const proximity = (coords: [number, number]) =>
+  (coords[0] - d.coords[0]) ** 2 + ((coords[1] - d.coords[1]) * Math.cos((d.coords[0] * Math.PI) / 180)) ** 2;
+const nearby = destinations
+  .filter((place) => place.id !== entry.id)
+  .sort((a, b) => proximity(a.data.coords) - proximity(b.data.coords))
+  .slice(0, 3);
 const path = `/destinations/${entry.id}`;
+// Optional gallery (the owner's photos, December 2026), shown uncropped at each photo's own ratio.
+const gallery = d.gallery.map((name) => ({ ...photo(name as PhotoName), credit: photoCredit(name as PhotoName) }));
 ---
 
 <PageLayout
@@ -67,6 +79,35 @@ const path = `/destinations/${entry.id}`;
         <Content />
       </div>
 
+      {gallery.length > 0 && (
+        <section class="mt-14" aria-labelledby="gallery-heading">
+          <h2 id="gallery-heading" class="text-h2">
+            {d.title} in pictures
+          </h2>
+          <div class:list={['mt-6 grid items-start gap-4', gallery.length > 1 && 'sm:grid-cols-2']}>
+            {gallery.map((g) => (
+              <figure>
+                <div
+                  class="overflow-hidden rounded-media bg-band"
+                  style={`aspect-ratio: ${g.image.width} / ${g.image.height}`}
+                >
+                  <Media
+                    image={g.image}
+                    alt={g.alt}
+                    sizes={
+                      gallery.length > 1
+                        ? '(min-width: 1024px) 30vw, (min-width: 640px) 45vw, 92vw'
+                        : '(min-width: 1024px) 60vw, 92vw'
+                    }
+                  />
+                </div>
+                {g.credit && <figcaption class="mt-2 text-xs text-muted">{g.credit}</figcaption>}
+              </figure>
+            ))}
+          </div>
+        </section>
+      )}
+
       {d.thingsToDo.length > 0 && (
         <section class="mt-14" aria-labelledby="todo-heading">
           <h2 id="todo-heading" class="text-h2">
@@ -84,11 +125,30 @@ const path = `/destinations/${entry.id}`;
         </section>
       )}
 
+      <section class="mt-10 rounded-card bg-band p-6" aria-labelledby="planning-heading">
+        <h2 id="planning-heading" class="text-2xl">
+          Make {d.title} part of your journey.
+        </h2>
+        <p class="mt-3 text-muted">
+          Use the highlights here to decide what you would like to experience, then discuss the pace, accommodation and
+          onward travel that suit your plans.
+        </p>
+        <a
+          href="/services#arrangements"
+          class="mt-3 inline-flex min-h-11 items-center font-semibold text-primary underline underline-offset-4"
+        >
+          Explore Travel Coordination
+        </a>
+      </section>
       <section class="mt-14" aria-labelledby="when-heading">
         <h2 id="when-heading" class="text-h2">
           When to visit
         </h2>
         <MonthBar bestMonths={d.bestMonths} class="mt-6" />
+        <p class="mt-3 text-sm text-muted">
+          Seasonal guidance is approximate. Weather, activity availability and local conditions should be checked for
+          your dates.
+        </p>
       </section>
 
       {d.tips.length > 0 && (
@@ -182,6 +242,23 @@ const path = `/destinations/${entry.id}`;
     </section>
   )}
 
+  <section class="container-site pb-16" aria-labelledby="nearby-heading">
+    <h2 id="nearby-heading" class="text-3xl">
+      Explore the surrounding region
+    </h2>
+    <p class="mt-4 max-w-[65ch] text-muted">
+      Consider these destinations as you shape a wider route. The right combination depends on your travel dates and
+      preferred pace.
+    </p>
+    <div class="mt-6 grid gap-5 sm:grid-cols-3">
+      {nearby.map((place) => (
+        <a href={`/destinations/${place.id}`} class="rounded-card bg-surface p-5 ring-1 ring-line hover:ring-primary">
+          <h3 class="text-xl">{place.data.title}</h3>
+          <p class="mt-2 text-sm text-muted">{place.data.summary}</p>
+        </a>
+      ))}
+    </div>
+  </section>
   <FaqSection faqs={d.faqs} title={`${d.title} FAQs`} />
   <CtaBlock tone={d.tone === 'sand' ? 'ocean' : d.tone} />
 </PageLayout>

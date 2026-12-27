@@ -9,6 +9,7 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
+    "preview:client": "node scripts/client-preview.mjs",
     "build:production": "SITE_ENV=production astro build && node scripts/package-site.mjs",
     "deploy": "SITE_ENV=production astro build && node scripts/deploy-ftp.mjs",
     "check": "astro check",
@@ -56,5 +57,15 @@
     "prettier-plugin-astro": "^1.1.0",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.71.0"
+  },
+  "overrides": {
+    "vite": "8.3.3",
+    "undici": "8.12.2",
+    "astro": {
+      "zod": "4.6.6"
+    },
+    "@astrojs/sitemap": {
+      "zod": "4.6.6"
+    }
   }
 }

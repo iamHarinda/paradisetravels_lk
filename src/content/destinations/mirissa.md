@@ -30,8 +30,9 @@ seo:
   description: 'Mirissa, Sri Lanka: whale watching season, beaches, Coconut Tree Hill and where to stay on the south coast. Plan your Mirissa trip with local experts.'
   keyword: mirissa whale watching
 reviewed: false
-heroImage: ../../assets/images/photos/whale.jpg
-heroAlt: The tail fluke of a blue whale rising from the Indian Ocean off southern Sri Lanka
+heroImage: ../../assets/images/photos/coconut-tree-hill.jpg
+heroAlt: Coconut palms on a red-earth headland above the sea at Mirissa
+gallery: [mirissa-parrot-rock, mirissa-coast]
 ---
 
 Mirissa is a small beach town on Sri Lanka’s southern tip. Between roughly November and April, boats head out to look for blue whales and other cetaceans offshore; the rest of the time it is a relaxed place for swimming and sunsets.

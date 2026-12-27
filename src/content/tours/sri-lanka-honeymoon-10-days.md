@@ -80,8 +80,10 @@ exclusions:
   - Sri Lanka ETA (apply on the official portal)
 priceNote: Price depends on hotel class, season and group size — ask for a quote.
 reviewed: false
-heroImage: ../../assets/images/photos/beach-sunset.jpg
-heroAlt: Palm trees silhouetted against a pink sunset
+heroImage: ../../assets/images/photos/couple-beach-sunset.jpg
+heroAlt: A couple walking hand in hand along a palm-lined beach at sunset
 ---
 
-Every tour is private and can be changed: add days, swap hotels, include flights or a visa, or combine it with an Ayurveda stay. Tell us what you like and we will send a tailored plan.
+Plan time together in the places that appeal to you. Discuss your preferred accommodation, the balance of exploration and relaxation, and any special arrangements you would like considered.
+
+[Discuss your travel plans](/plan-your-trip?tour=sri-lanka-honeymoon-10-days). Availability, inclusions and supplier terms are confirmed in your individual proposal.

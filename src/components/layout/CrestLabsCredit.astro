@@ -20,13 +20,7 @@ const href = `https://crestlabs.dev/?utm_source=${encodeURIComponent(source)}&ut
 const classes = ['cl-credit', theme === 'dark' && 'cl-credit--dark', plain && 'cl-credit--plain'];
 ---
 
-<a
-  class:list={classes}
-  href={href}
-  target="_blank"
-  rel={nofollow ? 'noopener nofollow' : 'noopener'}
-  aria-label={`${label.replace('&', 'and')} CrestLabs (opens in a new tab)`}
->
+<a class:list={classes} href={href} target="_blank" rel={nofollow ? 'noopener nofollow' : 'noopener'}>
   <svg class="cl-credit__mark" viewBox="0 0 100 100" width="18" height="18" aria-hidden="true" focusable="false">
     <path d="M21 86 L40 60 L50 70 L60 54 L79 86 Z" fill="#2F5BFF"></path>
     <path
@@ -35,10 +29,12 @@ const classes = ['cl-credit', theme === 'dark' && 'cl-credit--dark', plain && 'c
       stroke="currentColor"
       stroke-width="7"
       stroke-linecap="round"
-      stroke-linejoin="round"></path>
+      stroke-linejoin="round"
+    ></path>
   </svg>
   <span class="cl-credit__label">{label}</span>
   <span class="cl-credit__name">CrestLabs</span>
+  <span class="sr-only"> (opens in a new tab)</span>
 </a>
 
 <style is:global>

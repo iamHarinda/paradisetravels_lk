@@ -17,8 +17,19 @@ export interface Airline {
 const SI = { source: 'Simple Icons', license: 'CC0 1.0 (icon); trademark of the airline' } as const;
 const WC = { source: 'Wikimedia Commons', license: 'Public domain (logo); trademark of the airline' } as const;
 
+// Not free-licence files: the airlines' own artwork, used only to identify airlines we ticket. Replace with the official
+// brand files if the airlines supply them.
+const TM = { source: 'Wikipedia', license: 'Trademark of the airline; shown to identify it' } as const;
+
 export const AIRLINES: Airline[] = [
-  { name: 'SriLankan Airlines', iata: 'UL' },
+  {
+    name: 'SriLankan Airlines',
+    iata: 'UL',
+    scale: 1.05,
+    logo: '/logos/airlines/srilankan-airlines.svg',
+    ...TM,
+    url: 'https://en.wikipedia.org/wiki/File:SriLankan_Airlines_Logo.svg',
+  },
   {
     name: 'Singapore Airlines',
     iata: 'SQ',
@@ -59,7 +70,13 @@ export const AIRLINES: Airline[] = [
     ...SI,
     url: 'https://simpleicons.org/?q=emirates',
   },
-  { name: 'Malaysia Airlines', iata: 'MH' },
+  {
+    name: 'Malaysia Airlines',
+    iata: 'MH',
+    logo: '/logos/airlines/malaysia-airlines.svg',
+    ...TM,
+    url: 'https://en.wikipedia.org/wiki/File:Malaysia_Airlines_Logo.svg',
+  },
   {
     name: 'Air India',
     iata: 'AI',

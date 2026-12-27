@@ -1,13 +1,15 @@
 // Business facts — single source of truth (CLAUDE.md "Business facts"). Do not add unverified data here.
 export const SITE = {
   name: 'Paradise Travels',
-  legalName: 'Paradise Travels (Pvt) Ltd',
+  legalName: 'Paradise Travels Private Limited',
   url: 'https://paradisetravels.lk',
   foundingYear: 2007,
   email: 'hello@paradisetravels.lk',
   phone: '+94 77 393 9989',
   phoneE164: '+94773939989',
   whatsapp: 'https://wa.me/94773939989',
+  /** KakaoTalk friend invite of Upul Thabrew, from the QR code supplied by the owner. Opens the app on phones only. */
+  kakao: 'https://qr.kakao.com/talk/Qoxw9UqyqbPajDhUObmKUw72LCo-',
   address: {
     streetAddress: 'No. 08, Old Kottawa Road, Mirihana',
     addressLocality: 'Nugegoda',

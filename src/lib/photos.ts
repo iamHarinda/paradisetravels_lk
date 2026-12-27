@@ -1,8 +1,8 @@
 import type { ImageMetadata } from 'astro';
 import credits from '../data/photo-credits.json';
 
-// Licensed photos (Wikimedia Commons — see src/data/photo-credits.json and /photo-credits).
-// Replace with the owner's own photography over time (docs/04 §8).
+// Site photos: the owner's own set plus Pexels, Unsplash and Wikimedia Commons photos.
+// Sources and licences: src/data/photo-credits.json and /photo-credits.
 const files = import.meta.glob<{ default: ImageMetadata }>('../assets/images/photos/*.jpg', { eager: true });
 
 export type PhotoName = keyof typeof credits;
@@ -14,3 +14,9 @@ export function photo(name: PhotoName) {
 }
 
 export const PHOTO_CREDITS = credits;
+
+/** Short visible credit ("Photo: Name"), or an empty string when no photographer is named. */
+export function photoCredit(name: PhotoName) {
+  const author = credits[name].author;
+  return author ? `Photo: ${author}` : '';
+}

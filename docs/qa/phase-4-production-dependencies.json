@@ -1,0 +1,44 @@
+{
+  "metadata": {
+    "vulnerabilities": {
+      "info": 0,
+      "low": 0,
+      "moderate": 2,
+      "high": 0,
+      "critical": 0,
+      "total": 2
+    },
+    "dependencies": {
+      "prod": 395,
+      "dev": 502,
+      "optional": 142,
+      "peer": 0,
+      "peerOptional": 0,
+      "total": 1026
+    }
+  },
+  "findings": [
+    {
+      "name": "@keystatic/core",
+      "severity": "moderate",
+      "isDirect": true,
+      "range": "<=0.0.0-test-20260724041727 || >=0.0.47",
+      "fixAvailable": {
+        "name": "@keystatic/core",
+        "version": "0.0.46",
+        "isSemVerMajor": true
+      }
+    },
+    {
+      "name": "minimatch",
+      "severity": "moderate",
+      "isDirect": false,
+      "range": "7.0.0 - 11.0.0",
+      "fixAvailable": {
+        "name": "@keystatic/core",
+        "version": "0.0.46",
+        "isSemVerMajor": true
+      }
+    }
+  ]
+}

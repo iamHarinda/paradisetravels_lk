@@ -1,32 +1,54 @@
 ---
 import { Picture } from 'astro:assets';
-import WhereSearch from '../forms/WhereSearch.astro';
 import Icon from '../ui/Icon.astro';
-import { SITE, whatsappLink } from '../../lib/site';
+import { SITE } from '../../lib/site';
 import { photo, type PhotoName } from '../../lib/photos';
 import { MARKETS, flagSrc } from '../../data/markets';
+import { ISTOCK_HERO_SLIDES } from '../../data/hero-slides';
+import type { ImageMetadata } from 'astro';
 import type { Lang } from '../../lib/i18n';
 
 // Signature hero: full-bleed cinematic photography (the owner's #1 request — "beautiful images, like Jetwing").
 // Slide 1 is the LCP image (eager, high priority); slides 2–5 sit in a <template> and are only added after the
 // page has loaded and the browser is idle, so they never compete with first paint (docs/09). Slow cross-fade +
-// Ken Burns drift; with reduced motion the first photo simply stays put.
+// Ken Burns drift remains on the Korean hero; the English hero keeps its initial paint still.
+// Reduced-motion visitors see the first photograph without automatic changes.
 interface Props {
   lang?: Lang;
 }
 const { lang = 'en' } = Astro.props;
 const ko = lang === 'ko';
 
-const SLIDES: { name: PhotoName; en: string; ko: string }[] = [
-  { name: 'coconut-hill', en: 'Coconut Tree Hill, Mirissa', ko: '미리사, 코코넛 트리 힐' },
-  { name: 'sigiriya-view', en: 'Sigiriya, the Lion Rock', ko: '시기리야, 사자 바위' },
-  { name: 'ella-train', en: 'Nine Arches Bridge, Ella', ko: '엘라, 나인 아치 브리지' },
-  { name: 'tea-pluckers', en: 'Tea country, Central Highlands', ko: '중부 고원의 차밭' },
-  { name: 'stilt-fishermen', en: 'Stilt fishermen, south coast', ko: '남부 해안의 장대 낚시' },
+// Slides: free-licence photos chosen for the owner's review (December 2026 — sources in src/data/photo-credits.json).
+// An iStock slide (src/data/hero-slides.ts) is used only once its licensed download is in
+// src/assets/images/licensed/; until then its place is held by one of these photos.
+const licensedFiles = import.meta.glob<{ default: ImageMetadata }>('/src/assets/images/licensed/istock-*.jpg', {
+  eager: true,
+});
+const istock = (id: string) => {
+  const s = ISTOCK_HERO_SLIDES.find((x) => x.id === id);
+  const file = licensedFiles[`/src/assets/images/licensed/istock-${id}.jpg`];
+  return s && file ? { en: s.en, ko: s.ko, alt: s.alt, focus: undefined, image: file.default } : undefined;
+};
+// `focus` keeps an off-centre subject in view when phones crop the sides.
+const interim = (name: PhotoName, en: string, ko: string, focus?: string) => ({ en, ko, focus, ...photo(name) });
+const PLAN = [
+  istock('2134950757') ?? interim('sigiriya-lion-rock', 'Sigiriya, the Lion Rock', '시기리야, 사자 바위'),
+  istock('2276217232') ?? interim('ella-nine-arches', 'Nine Arches Bridge, Ella', '엘라, 나인 아치 브리지'),
+  istock('1216028682') ?? interim('nuwara-eliya-mist', 'Tea country, Nuwara Eliya', '누와라엘리야, 홍차 산지'),
+  istock('1489566726') ?? interim('leopard-waterhole-hero', 'Sri Lankan leopard', '스리랑카 표범', '72% 50%'),
+  istock('1131933581') ?? interim('galle-fort-aerial', 'Galle Fort, south coast', '갈레 요새, 남부 해안'),
+  interim('coconut-tree-hill', 'Mirissa, south coast', '미리사, 남부 해안'),
+  istock('2085799249'),
+  istock('2217921977'),
 ];
-const slides = SLIDES.map((s) => ({ ...s, ...photo(s.name) }));
+const slides = PLAN.filter((s) => s !== undefined);
 const [lead, ...rest] = slides;
-const sizes = '100vw';
+// The photo covers the full-height hero: on screens taller than the photo's ratio (phones) it is scaled to the
+// viewport height, so it is wider than 100vw. Telling the browser that keeps the hero sharp on mobile; every
+// candidate stays under the 150 KB hero budget (docs/09).
+const sizesFor = (img: ImageMetadata) =>
+  `(max-aspect-ratio: ${img.width}/${img.height}) ${Math.ceil((img.width / img.height) * 100)}vh, 100vw`;
 const widths = [640, 800, 960, 1280, 1600, 2000];
 
 const T = ko
@@ -46,12 +68,12 @@ const T = ko
       cta: '카카오톡 · 왓츠앱 상담',
     }
   : {
-      eyebrow: `Colombo travel agency · Since ${SITE.foundingYear}`,
-      line1: 'Sri Lanka,',
-      line2: 'beautifully',
-      line3: 'planned.',
+      eyebrow: 'Discover Sri Lanka with Paradise Travels',
+      line1: 'Extraordinary Journeys.',
+      line2: 'Meaningful Connections.',
+      line3: '',
       intro:
-        'Tailor-made tours, visa consultation and air tickets on 12 airlines — arranged end-to-end by one Colombo team.',
+        'From Sri Lanka’s ancient heritage and breathtaking landscapes to personalised journeys and international travel partnerships, Paradise Travels helps bring memorable travel experiences to life.',
       links: [
         { href: '/tours', label: 'Tours', icon: 'compass' },
         { href: '/services/visa-consultation', label: 'Visa consultation', icon: 'doc' },
@@ -63,7 +85,12 @@ const T = ko
     };
 ---
 
-<section class="hero relative isolate -mt-20 flex min-h-[100svh] flex-col overflow-hidden bg-ocean-950 text-white">
+<section
+  class:list={[
+    'hero relative isolate -mt-20 flex min-h-[100svh] flex-col overflow-hidden bg-ocean-950 text-white',
+    !ko && 'hero-editorial',
+  ]}
+>
   <div class="hero-slides absolute inset-0 -z-10" data-hero-slides>
     {lead && (
       <figure class="slide is-active" data-caption={lead[lang]}>
@@ -76,7 +103,7 @@ const T = ko
           height={Math.round((1280 * lead.image.height) / lead.image.width)}
           quality={42}
           widths={widths.filter((w) => w <= lead.image.width)}
-          sizes={sizes}
+          sizes={sizesFor(lead.image)}
           loading="eager"
           decoding="sync"
           fetchpriority="high"
@@ -96,7 +123,8 @@ const T = ko
             height={Math.round((1280 * s.image.height) / s.image.width)}
             quality={42}
             widths={widths.filter((w) => w <= s.image.width)}
-            sizes={sizes}
+            sizes={sizesFor(s.image)}
+            style={s.focus && `object-position: ${s.focus}`}
             class="h-full w-full object-cover"
           />
         </figure>
@@ -106,28 +134,31 @@ const T = ko
   </div>
 
   <div class="container-site relative flex flex-1 flex-col justify-end pt-36 pb-28 sm:pb-14">
-    <div class="max-w-4xl">
+    <div class="max-w-6xl">
       <p class="fade-up detail flex items-center gap-3 text-gold-300" style="--i:0">
         <span class="h-px w-10 bg-gold-400" aria-hidden="true"></span>
         {T.eyebrow}
       </p>
       <h1
         class:list={[
-          'kinetic mt-6 leading-[0.95] tracking-[-0.03em] drop-shadow-[0_2px_24px_rgb(0_0_0/0.35)]',
-          ko ? 'text-[clamp(2.75rem,6vw+1rem,6rem)] font-bold' : 'text-[clamp(3.25rem,7.5vw+1rem,8.5rem)]',
+          'mt-6 leading-[0.98] tracking-[-0.03em]',
+          ko ? 'kinetic' : 'hero-title',
+          ko ? 'text-[clamp(2.75rem,6vw+1rem,6rem)] font-bold' : 'text-[clamp(2.25rem,4.8vw+0.5rem,5.75rem)]',
         ]}
       >
         <span class="line">
           <span style="--i:1">{T.line1}</span>
         </span>
         <span class="line">
-          <em class:list={['gold-text shimmer', ko && 'not-italic']} style="--i:2">
+          <em class:list={['gold-text', ko && 'shimmer not-italic']} style="--i:2">
             {T.line2}
           </em>
         </span>
-        <span class="line">
-          <span style="--i:3">{T.line3}</span>
-        </span>
+        {ko && (
+          <span class="line">
+            <span style="--i:3">{T.line3}</span>
+          </span>
+        )}
       </h1>
       <p class="fade-up mt-6 max-w-[54ch] text-lg text-white/90 sm:text-xl" style="--i:4">
         {T.intro}
@@ -136,10 +167,8 @@ const T = ko
       {ko ? (
         <div class="fade-up mt-8 flex flex-wrap gap-3" style="--i:5">
           <a
-            href={whatsappLink('안녕하세요, 스리랑카 여행 상담을 받고 싶습니다.')}
+            href="#kakao"
             class="inline-flex min-h-14 items-center gap-2 rounded-pill bg-gold-500 px-7 font-semibold text-ocean-900 hover:bg-gold-400"
-            rel="noopener"
-            data-track="whatsapp"
           >
             <Icon name="kakao" class="size-5" /> {T.cta}
           </a>
@@ -151,46 +180,71 @@ const T = ko
           </a>
         </div>
       ) : (
-        <WhereSearch id="hero-where" class="fade-up mt-8" style="--i:5" />
+        <div>
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a
+              href="/plan-your-trip"
+              class="inline-flex min-h-12 items-center rounded-pill bg-gold-500 px-6 font-semibold text-ocean-900 hover:bg-gold-400"
+            >
+              Plan Your Journey
+            </a>
+            <a
+              href="/destinations"
+              class="inline-flex min-h-12 items-center rounded-pill border border-white/60 px-6 font-semibold hover:bg-white/10"
+            >
+              Explore Sri Lanka
+            </a>
+          </div>
+          <a
+            href="/partnerships/south-korea"
+            class="mt-4 inline-flex min-h-11 items-center text-sm text-white underline underline-offset-4"
+          >
+            For Travel Partners
+          </a>
+        </div>
       )}
 
-      <ul class="fade-up mt-6 flex flex-wrap gap-2" style="--i:6">
-        {T.links.map((l) => (
-          <li>
-            <a
-              href={l.href}
-              class="inline-flex min-h-11 items-center gap-2 rounded-pill bg-white/12 px-4 text-sm font-semibold ring-1 ring-white/25 backdrop-blur-md transition-colors hover:bg-white/20"
-            >
-              <Icon name={l.icon as 'compass'} class="size-4 text-gold-300" />
-              {l.label}
-            </a>
-          </li>
-        ))}
-      </ul>
+      {ko && (
+        <ul class="fade-up mt-6 flex flex-wrap gap-2" style="--i:6">
+          {T.links.map((l) => (
+            <li>
+              <a
+                href={l.href}
+                class="inline-flex min-h-11 items-center gap-2 rounded-pill bg-white/12 px-4 text-sm font-semibold ring-1 ring-white/25 backdrop-blur-md transition-colors hover:bg-white/20"
+              >
+                <Icon name={l.icon as 'compass'} class="size-4 text-gold-300" />
+                {l.label}
+              </a>
+            </li>
+          ))}
+        </ul>
+      )}
     </div>
 
     <div
       class="fade-up mt-12 flex flex-col gap-6 border-t border-white/20 pt-6 lg:flex-row lg:items-end lg:justify-between"
       style="--i:7"
     >
-      <div>
-        <p class="detail text-white/70">{T.markets}</p>
-        <ul class="mt-3 flex flex-wrap items-center gap-2.5">
-          {MARKETS.map((m) => (
-            <li>
-              <img
-                src={flagSrc(m.code)}
-                alt={ko ? m.nameKo : m.name}
-                title={ko ? m.nameKo : m.name}
-                width="28"
-                height="21"
-                class="h-[21px] w-7 rounded-[3px] object-cover shadow-[0_0_0_1px_rgb(255_255_255/0.35)]"
-              />
-            </li>
-          ))}
-        </ul>
-      </div>
-      <div class="flex items-center gap-4" data-hero-controls hidden>
+      {ko && (
+        <div>
+          <p class="detail text-white/70">{T.markets}</p>
+          <ul class="mt-3 flex flex-wrap items-center gap-2.5">
+            {MARKETS.map((m) => (
+              <li>
+                <img
+                  src={flagSrc(m.code)}
+                  alt={ko ? m.nameKo : m.name}
+                  title={ko ? m.nameKo : m.name}
+                  width="28"
+                  height="21"
+                  class="h-[21px] w-7 rounded-[3px] object-cover shadow-[0_0_0_1px_rgb(255_255_255/0.35)]"
+                />
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+      <div class="flex flex-wrap items-center gap-4" data-hero-controls hidden>
         <p class="text-sm text-white/80" aria-live="polite" data-hero-caption>
           {lead?.[lang]}
         </p>
@@ -213,6 +267,21 @@ const T = ko
 </section>
 
 <style>
+  /* English hero content is visible at first paint. Keep slideshow controls and soft crossfades,
+     but avoid continuous image transforms and staggered entrances in the critical viewport. */
+  .hero-editorial .fade-up {
+    animation: none;
+  }
+  .hero-editorial .slide.is-active :global(img) {
+    animation: none;
+    transform: none;
+  }
+  .hero-title .line {
+    display: block;
+  }
+  .hero-title .line > * {
+    display: block;
+  }
   .slide {
     position: absolute;
     inset: 0;
@@ -244,20 +313,20 @@ const T = ko
   }
   .kinetic .line > * {
     display: block;
-    animation: rise 1s cubic-bezier(0.2, 0.75, 0.15, 1) both;
-    animation-delay: calc(var(--i) * 110ms + 80ms);
+    animation: rise 600ms cubic-bezier(0.2, 0.75, 0.15, 1) both;
+    animation-delay: calc(var(--i) * 60ms + 40ms);
   }
   .kinetic .shimmer {
     font-weight: 400;
     padding-right: 0.08em;
     animation:
-      rise 1s cubic-bezier(0.2, 0.75, 0.15, 1) both,
+      rise 600ms cubic-bezier(0.2, 0.75, 0.15, 1) both,
       shimmer 7s ease-in-out 1.4s infinite;
-    animation-delay: calc(var(--i) * 110ms + 80ms), 1.4s;
+    animation-delay: calc(var(--i) * 60ms + 40ms), 1.4s;
   }
   .fade-up {
-    animation: fade-up 900ms cubic-bezier(0.2, 0.75, 0.15, 1) both;
-    animation-delay: calc(var(--i) * 110ms + 80ms);
+    animation: fade-up 600ms cubic-bezier(0.2, 0.75, 0.15, 1) both;
+    animation-delay: calc(var(--i) * 60ms + 40ms);
   }
 
   .dot {
@@ -317,6 +386,9 @@ const T = ko
     }
   }
   @media (prefers-reduced-motion: reduce) {
+    .slide {
+      transition: none;
+    }
     .kinetic .line > *,
     .kinetic .shimmer,
     .fade-up,
@@ -331,7 +403,8 @@ const T = ko
   const tpl = root?.querySelector<HTMLTemplateElement>('template[data-hero-rest]');
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  if (root && tpl && !reduced) {
+  // A single slide needs no slideshow: no timer, no controls.
+  if (root && tpl && !reduced && tpl.content.childElementCount > 0) {
     const hero = root.closest<HTMLElement>('.hero')!;
     const controls = hero.querySelector<HTMLElement>('[data-hero-controls]')!;
     const caption = hero.querySelector<HTMLElement>('[data-hero-caption]')!;

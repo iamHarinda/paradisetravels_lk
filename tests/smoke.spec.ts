@@ -75,8 +75,9 @@ test('skip link moves focus to main content', async ({ page, isMobile }) => {
   await expect(page.locator('#main')).toBeFocused();
 });
 
-test('mobile menu opens and closes', async ({ page, isMobile }) => {
-  test.skip(!isMobile, 'drawer is the mobile navigation');
+test('mobile menu opens and closes', async ({ page }) => {
+  // Explicitly select the mobile layout, so this case also runs in the desktop-only QA configuration.
+  await page.setViewportSize({ width: 375, height: 812 });
   await page.goto('/about');
   await page.getByRole('button', { name: 'Open menu' }).click();
   const drawer = page.getByRole('dialog', { name: 'Menu' });
@@ -123,7 +124,7 @@ test('unknown URLs return a real 404', async ({ page }) => {
 test('robots, sitemap and llms.txt are served', async ({ request }) => {
   expect((await request.get('/robots.txt')).status()).toBe(200);
   expect(await (await request.get('/sitemap.xml')).text()).toContain('/tours/sri-lanka-7-day-tour');
-  expect(await (await request.get('/llms.txt')).text()).toContain('Paradise Travels (Pvt) Ltd');
+  expect(await (await request.get('/llms.txt')).text()).toContain('Paradise Travels Private Limited');
   expect((await request.get('/api/health.php')).status()).toBe(200);
   expect(await (await request.get('/sitemap.xml')).text()).toContain('/ko/tours/golf');
 });

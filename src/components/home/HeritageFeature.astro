@@ -1,0 +1,60 @@
+---
+import Media from '../ui/Media.astro';
+import SectionHeading from '../ui/SectionHeading.astro';
+import { photo } from '../../lib/photos';
+
+// Homepage heritage feature — the owner's Kandy photos (docs/Paradise Travel images).
+const temple = photo('kandy-temple');
+const colonial = photo('kandy-colonial');
+---
+
+<section class="bg-band py-16 sm:py-20" aria-labelledby="heritage-heading">
+  <div class="container-site grid items-center gap-10 lg:grid-cols-[1.25fr_1fr] lg:gap-16">
+    <div class="grid grid-cols-[1.35fr_1fr] items-end gap-4 sm:gap-5">
+      <figure>
+        <div class="aspect-[2/3] overflow-hidden rounded-media bg-ocean-900">
+          <Media image={temple.image} alt={temple.alt} sizes="(min-width: 1024px) 31vw, 54vw" />
+        </div>
+      </figure>
+      <figure class="pb-10 sm:pb-16">
+        <div class="aspect-[2/3] overflow-hidden rounded-media bg-ocean-900">
+          <Media image={colonial.image} alt={colonial.alt} sizes="(min-width: 1024px) 23vw, 40vw" />
+        </div>
+      </figure>
+    </div>
+    <div>
+      <SectionHeading
+        eyebrow="Living heritage"
+        title="Sacred temples. *Storied streets.*"
+        intro="Kandy, the hill capital, is home to the Temple of the Sacred Tooth Relic and streets lined with colonial-era buildings. Pair it with the Golden Temple at Dambulla and the ancient cities of the Cultural Triangle."
+        id="heritage-heading"
+      />
+      <ul class="mt-8 grid gap-3 text-sm font-semibold sm:grid-cols-2">
+        <li>
+          <a
+            href="/destinations/kandy"
+            class="inline-flex min-h-11 items-center text-primary underline underline-offset-4"
+          >
+            Explore Kandy
+          </a>
+        </li>
+        <li>
+          <a
+            href="/destinations/dambulla"
+            class="inline-flex min-h-11 items-center text-primary underline underline-offset-4"
+          >
+            Explore Dambulla
+          </a>
+        </li>
+        <li class="sm:col-span-2">
+          <a
+            href="/experiences/culture-heritage"
+            class="inline-flex min-h-11 items-center text-primary underline underline-offset-4"
+          >
+            Culture &amp; heritage experiences
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>

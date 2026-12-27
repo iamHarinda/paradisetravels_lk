@@ -392,6 +392,12 @@ const steps = ['When?', 'Who?', 'What?', 'How?', 'You'];
       },
       true,
     );
+    form.addEventListener('pt:form-error', (event) => {
+      const field = (event as CustomEvent<{ field: HTMLElement }>).detail.field;
+      const step = field.closest<HTMLElement>('[data-step]');
+      const index = step ? Number(step.dataset.step) : current;
+      if (Number.isInteger(index) && index >= 0 && index < steps.length) show(index, false);
+    });
     form.addEventListener('change', save);
     form.dataset.ready = '';
     form.addEventListener('input', () => current === steps.length - 1 && renderReview());

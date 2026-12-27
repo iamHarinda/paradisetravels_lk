@@ -34,8 +34,9 @@ seo:
   description: 'Anuradhapura, Sri Lanka’s ancient capital and UNESCO site: Sri Maha Bodhi, great stupas and reservoirs. How to visit, and tours that include it.'
   keyword: anuradhapura
 reviewed: false
-heroImage: ../../assets/images/photos/anuradhapura.jpg
-heroAlt: Ruwanwelisaya stupa in Anuradhapura, ringed by Buddhist flags and its elephant wall
+heroImage: ../../assets/images/photos/anuradhapura-ruwanwelisaya-wide.jpg
+heroAlt: The white dome and spire of the Ruwanwelisaya stupa in Anuradhapura under a blue sky
+gallery: [anuradhapura-dusk, anuradhapura-paddy]
 ---
 
 For more than a thousand years Anuradhapura was the capital of Sri Lanka. Today its sacred city — a UNESCO World Heritage Site — is still an active place of pilgrimage, with enormous stupas, monastery ruins and the Sri Maha Bodhi, a fig tree grown from a cutting of the tree under which the Buddha is said to have attained enlightenment.

@@ -5,11 +5,11 @@ category: visa
 pillar: true
 tone: ocean
 published: 2026-10-05
-lastChecked: 2026-10-22
+lastChecked: 2026-11-09
 reviewed: false
 sources:
   - title: Department of Immigration & Emigration — ETA notice
-    url: https://www.immigration.gov.lk/pages_e.php?id=60
+    url: https://eta.gov.lk/slvisa/
   - title: Newswire — free tourist ETA for 40 countries (country list, 25 May 2026)
     url: https://www.newswire.lk/2026/05/25/sri-lanka-to-offer-free-tourist-eta-for-40-countries-from-may-25/
   - title: Official ETA portal
@@ -30,8 +30,8 @@ seo:
   title: 'Sri Lanka ETA 2026: Free for 40 Countries — Guide'
   description: Sri Lanka’s tourist ETA is free for 40 countries from 25 May 2026 but still mandatory. Eligibility, validity, how to apply officially and scams to avoid.
   keyword: sri lanka eta 2026
-heroImage: ../../assets/images/photos/airport.jpg
-heroAlt: Departure corridor at Bandaranaike International Airport
+heroImage: ../../assets/images/photos/negombo-lagoon.jpg
+heroAlt: Fishing boats moored in a channel through the mangroves of Negombo Lagoon, from above
 ---
 
 **The short answer:** from **25 May 2026**, nationals of **40 countries** can get a Sri Lanka tourist ETA **free of charge**. But an ETA is still **mandatory** for every foreign visitor — free does not mean "no ETA needed".
@@ -74,4 +74,4 @@ Several commercial websites look official and charge a "service fee" for an ETA 
 
 ## Need help?
 
-Our team can check what applies to your passport and help if anything goes wrong. See [visa consultation](/services/visa-consultation) or [ask us on WhatsApp](https://wa.me/94773939989).
+Discuss the official guidance and document preparation with our team. Approval and entry decisions remain with the relevant authorities. See [visa consultation](/services/visa-consultation) or [ask us on WhatsApp](https://wa.me/94773939989).

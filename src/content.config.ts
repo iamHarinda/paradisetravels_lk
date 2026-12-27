@@ -43,6 +43,8 @@ const destinations = defineCollection({
       tone,
       heroImage: image().nullish(),
       heroAlt: z.string().nullish(),
+      /** Extra photos (names in src/data/photo-credits.json) shown in a gallery, at their own aspect ratio. */
+      gallery: z.array(z.string()).default([]),
       featured: z.boolean().default(false),
       order: z.number().default(100),
       seo,

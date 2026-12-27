@@ -54,8 +54,10 @@ exclusions:
   - Sri Lanka ETA (apply on the official portal)
 priceNote: Price depends on hotel class, season and group size — ask for a quote.
 reviewed: false
-heroImage: ../../assets/images/photos/kandy.jpg
-heroAlt: The octagonal Paththirippuwa of the Temple of the Sacred Tooth Relic, Kandy, lit at dusk
+heroImage: ../../assets/images/photos/kandy-temple-wide.jpg
+heroAlt: The Temple of the Sacred Tooth Relic in Kandy, with its white wall and octagonal tower
 ---
 
-Every tour is private and can be changed: add days, swap hotels, include flights or a visa, or combine it with an Ayurveda stay. Tell us what you like and we will send a tailored plan.
+Make a shorter visit feel considered. Discuss which stops matter most, your arrival and departure plans, and the pace that suits your time in Sri Lanka.
+
+[Discuss your travel plans](/plan-your-trip?tour=sri-lanka-3-day-tour). Availability, inclusions and supplier terms are confirmed in your individual proposal.

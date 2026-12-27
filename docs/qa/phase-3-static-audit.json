@@ -1,0 +1,47 @@
+{
+  "htmlFiles": 107,
+  "contentPages": 89,
+  "verificationFiles": [
+    "/naverebac4e6bfa964fbfa515b36ab8e02b8b.html"
+  ],
+  "redirectPages": 17,
+  "koreanPages": [
+    "/ko/about",
+    "/ko/air-tickets",
+    "/ko/contact",
+    "/ko/destinations/ella",
+    "/ko/destinations/galle",
+    "/ko/destinations",
+    "/ko/destinations/kandy",
+    "/ko/destinations/mirissa",
+    "/ko/destinations/nuwara-eliya",
+    "/ko/destinations/sigiriya",
+    "/ko/hotels",
+    "/ko",
+    "/ko/itinerary/7-days",
+    "/ko/private-driver",
+    "/ko/thank-you",
+    "/ko/tours/ayurveda",
+    "/ko/tours/golf",
+    "/ko/tours/honeymoon",
+    "/ko/tours",
+    "/ko/tours/round-trips",
+    "/ko/tours/tea",
+    "/ko/visa"
+  ],
+  "internalTargetsAndAnchors": 282,
+  "assetPaths": 769,
+  "publicEmails": [
+    "hello@paradisetravels.lk"
+  ],
+  "issues": [],
+  "approvedSourceFilesChanged": [
+    "tests/upgrade.spec.ts"
+  ],
+  "auditOnlyChanges": [
+    "tests/upgrade.spec.ts"
+  ],
+  "approvedRuntimeFilesChanged": [],
+  "builtHtmlFilesChanged": [],
+  "robotsBlockAll": true
+}

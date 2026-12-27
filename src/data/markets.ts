@@ -20,4 +20,11 @@ export const MARKETS: Market[] = [
   { code: 'in', name: 'India', nameKo: '인도', hub: { code: 'DEL', coords: [28.56, 77.1] } },
 ];
 
+/** Footer "Welcoming travellers from" row: the main markets plus Germany and France (owner's request, 22 December 2026). */
+export const FOOTER_COUNTRIES: Pick<Market, 'code' | 'name' | 'nameKo'>[] = [
+  ...MARKETS,
+  { code: 'de', name: 'Germany', nameKo: '독일' },
+  { code: 'fr', name: 'France', nameKo: '프랑스' },
+];
+
 export const flagSrc = (code: string) => `/flags/${code}.svg`;

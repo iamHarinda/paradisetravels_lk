@@ -9,7 +9,7 @@ import { itemListSchema } from '../../lib/schema-org';
 import { STYLE_LABELS } from '../../lib/labels';
 import { photo } from '../../lib/photos';
 
-const hero = photo('ella-train');
+const hero = photo('ella-nine-arches');
 
 const tours = (await getEntries('tours')).sort((a, b) => a.data.durationDays - b.data.durationDays || byOrder(a, b));
 const styles = [...new Set(tours.flatMap((t) => t.data.styles))];
@@ -30,7 +30,7 @@ const durationOf = (n: number) => durations.find((d) => d.test(n))!.id;
   <PhotoHero
     eyebrow="Tours"
     title="Sri Lanka tours, *built around you.*"
-    intro="Five ways to see the island — every one private, with your own car and driver, and shaped around you."
+    intro="Explore private itineraries through Sri Lanka’s heritage, landscapes and coast. Discuss your preferred pace, accommodation and transport arrangements with our team."
     image={hero.image}
     imageAlt={hero.alt}
   />
@@ -42,7 +42,8 @@ const durationOf = (n: number) => durations.find((d) => d.test(n))!.id;
       Sample <em class="accent">itineraries</em>
     </h2>
     <p class="reveal mt-4 max-w-[60ch] text-lg text-muted">
-      Starting points, not fixed packages — change the days, the hotels or the pace. Filter by length and style.
+      Use these itineraries as a starting point for a personal proposal. Filter by length and style, then discuss the
+      changes that would make the journey yours.
     </p>
   </section>
 

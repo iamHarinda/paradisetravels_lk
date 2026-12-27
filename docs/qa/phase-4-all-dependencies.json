@@ -1,0 +1,358 @@
+{
+  "metadata": {
+    "vulnerabilities": {
+      "info": 0,
+      "low": 2,
+      "moderate": 16,
+      "high": 14,
+      "critical": 0,
+      "total": 32
+    },
+    "dependencies": {
+      "prod": 395,
+      "dev": 502,
+      "optional": 142,
+      "peer": 0,
+      "peerOptional": 0,
+      "total": 1026
+    }
+  },
+  "findings": [
+    {
+      "name": "@eslint/config-array",
+      "severity": "moderate",
+      "isDirect": false,
+      "range": ">=0.23.0",
+      "fixAvailable": {
+        "name": "eslint",
+        "version": "9.39.5",
+        "isSemVerMajor": true
+      }
+    },
+    {
+      "name": "@eslint/js",
+      "severity": "moderate",
+      "isDirect": true,
+      "range": ">=10.0.1",
+      "fixAvailable": {
+        "name": "@eslint/js",
+        "version": "9.39.5",
+        "isSemVerMajor": true
+      }
+    },
+    {
+      "name": "@keystatic/core",
+      "severity": "moderate",
+      "isDirect": true,
+      "range": "<=0.0.0-test-20260724041727 || >=0.0.47",
+      "fixAvailable": {
+        "name": "@keystatic/core",
+        "version": "0.0.46",
+        "isSemVerMajor": true
+      }
+    },
+    {
+      "name": "@lhci/cli",
+      "severity": "high",
+      "isDirect": true,
+      "range": "*",
+      "fixAvailable": {
+        "name": "@lhci/cli",
+        "version": "0.16.0",
+        "isSemVerMajor": true
+      }
+    },
+    {
+      "name": "@lhci/utils",
+      "severity": "high",
+      "isDirect": false,
+      "range": "0.14.0 - 0.15.1",
+      "fixAvailable": {
+        "name": "@lhci/cli",
+        "version": "0.16.0",
+        "isSemVerMajor": true
+      }
+    },
+    {
+      "name": "@puppeteer/browsers",
+      "severity": "high",
+      "isDirect": false,
+      "range": "*",
+      "fixAvailable": {
+        "name": "@lhci/cli",
+        "version": "0.16.0",
+        "isSemVerMajor": true
+      }
+    },
+    {
+      "name": "@typescript-eslint/eslint-plugin",
+      "severity": "moderate",
+      "isDirect": false,
+      "range": ">=6.16.0",
+      "fixAvailable": {
+        "name": "typescript-eslint",
+        "version": "8.36.0",
+        "isSemVerMajor": true
+      }
+    },
+    {
+      "name": "@typescript-eslint/parser",
+      "severity": "moderate",
+      "isDirect": false,
+      "range": ">=6.16.0",
+      "fixAvailable": {
+        "name": "eslint-plugin-astro",
+        "version": "1.7.0",
+        "isSemVerMajor": true
+      }
+    },
+    {
+      "name": "@typescript-eslint/type-utils",
+      "severity": "moderate",
+      "isDirect": false,
+      "range": ">=6.16.0",
+      "fixAvailable": {
+        "name": "typescript-eslint",
+        "version": "8.36.0",
+        "isSemVerMajor": true
+      }
+    },
+    {
+      "name": "@typescript-eslint/typescript-estree",
+      "severity": "moderate",
+      "isDirect": false,
+      "range": ">=6.16.0",
+      "fixAvailable": {
+        "name": "eslint-plugin-astro",
+        "version": "1.7.0",
+        "isSemVerMajor": true
+      }
+    },
+    {
+      "name": "@typescript-eslint/utils",
+      "severity": "moderate",
+      "isDirect": false,
+      "range": ">=6.16.0",
+      "fixAvailable": {
+        "name": "typescript-eslint",
+        "version": "8.36.0",
+        "isSemVerMajor": true
+      }
+    },
+    {
+      "name": "basic-ftp",
+      "severity": "high",
+      "isDirect": false,
+      "range": "<=6.2.0",
+      "fixAvailable": {
+        "name": "@lhci/cli",
+        "version": "0.16.0",
+        "isSemVerMajor": true
+      }
+    },
+    {
+      "name": "body-parser",
+      "severity": "high",
+      "isDirect": false,
+      "range": "<1.20.9",
+      "fixAvailable": true
+    },
+    {
+      "name": "chromium-bidi",
+      "severity": "high",
+      "isDirect": false,
+      "range": "0.5.13 - 157.0.8081-0",
+      "fixAvailable": {
+        "name": "@lhci/cli",
+        "version": "0.16.0",
+        "isSemVerMajor": true
+      }
+    },
+    {
+      "name": "eslint",
+      "severity": "moderate",
+      "isDirect": true,
+      "range": ">=10.0.0-alpha.0",
+      "fixAvailable": {
+        "name": "eslint",
+        "version": "9.39.5",
+        "isSemVerMajor": true
+      }
+    },
+    {
+      "name": "eslint-plugin-astro",
+      "severity": "moderate",
+      "isDirect": true,
+      "range": ">=2.0.0",
+      "fixAvailable": {
+        "name": "eslint-plugin-astro",
+        "version": "1.7.0",
+        "isSemVerMajor": true
+      }
+    },
+    {
+      "name": "external-editor",
+      "severity": "low",
+      "isDirect": false,
+      "range": ">=1.1.1",
+      "fixAvailable": {
+        "name": "@lhci/cli",
+        "version": "0.16.0",
+        "isSemVerMajor": true
+      }
+    },
+    {
+      "name": "extract-zip",
+      "severity": "high",
+      "isDirect": false,
+      "range": "*",
+      "fixAvailable": {
+        "name": "@lhci/cli",
+        "version": "0.16.0",
+        "isSemVerMajor": true
+      }
+    },
+    {
+      "name": "fast-uri",
+      "severity": "moderate",
+      "isDirect": false,
+      "range": "3.0.0 - 3.1.8",
+      "fixAvailable": true
+    },
+    {
+      "name": "get-uri",
+      "severity": "high",
+      "isDirect": false,
+      "range": ">=5.0.0",
+      "fixAvailable": {
+        "name": "@lhci/cli",
+        "version": "0.16.0",
+        "isSemVerMajor": true
+      }
+    },
+    {
+      "name": "inquirer",
+      "severity": "low",
+      "isDirect": false,
+      "range": "3.0.0 - 8.2.6 || 9.0.0 - 9.3.7",
+      "fixAvailable": {
+        "name": "@lhci/cli",
+        "version": "0.16.0",
+        "isSemVerMajor": true
+      }
+    },
+    {
+      "name": "ip-address",
+      "severity": "moderate",
+      "isDirect": false,
+      "range": "<=10.7.3",
+      "fixAvailable": true
+    },
+    {
+      "name": "lighthouse",
+      "severity": "high",
+      "isDirect": false,
+      "range": "11.7.0-dev.20240320 - 13.3.0",
+      "fixAvailable": {
+        "name": "@lhci/cli",
+        "version": "0.16.0",
+        "isSemVerMajor": true
+      }
+    },
+    {
+      "name": "minimatch",
+      "severity": "moderate",
+      "isDirect": false,
+      "range": "7.0.0 - 11.0.0",
+      "fixAvailable": {
+        "name": "eslint",
+        "version": "9.39.5",
+        "isSemVerMajor": true
+      }
+    },
+    {
+      "name": "pac-proxy-agent",
+      "severity": "high",
+      "isDirect": false,
+      "range": ">=6.0.0",
+      "fixAvailable": {
+        "name": "@lhci/cli",
+        "version": "0.16.0",
+        "isSemVerMajor": true
+      }
+    },
+    {
+      "name": "proxy-agent",
+      "severity": "high",
+      "isDirect": false,
+      "range": ">=6.0.0",
+      "fixAvailable": {
+        "name": "@lhci/cli",
+        "version": "0.16.0",
+        "isSemVerMajor": true
+      }
+    },
+    {
+      "name": "puppeteer-core",
+      "severity": "high",
+      "isDirect": false,
+      "range": "19.8.4 - 25.12.0",
+      "fixAvailable": {
+        "name": "@lhci/cli",
+        "version": "0.16.0",
+        "isSemVerMajor": true
+      }
+    },
+    {
+      "name": "qs",
+      "severity": "moderate",
+      "isDirect": false,
+      "range": "6.7.0 - 6.16.0",
+      "fixAvailable": true
+    },
+    {
+      "name": "tmp",
+      "severity": "high",
+      "isDirect": false,
+      "range": "<=0.2.5",
+      "fixAvailable": {
+        "name": "@lhci/cli",
+        "version": "0.16.0",
+        "isSemVerMajor": true
+      }
+    },
+    {
+      "name": "typescript-eslint",
+      "severity": "moderate",
+      "isDirect": true,
+      "range": "*",
+      "fixAvailable": {
+        "name": "typescript-eslint",
+        "version": "8.36.0",
+        "isSemVerMajor": true
+      }
+    },
+    {
+      "name": "uuid",
+      "severity": "moderate",
+      "isDirect": false,
+      "range": "<11.1.1",
+      "fixAvailable": {
+        "name": "@lhci/cli",
+        "version": "0.16.0",
+        "isSemVerMajor": true
+      }
+    },
+    {
+      "name": "zod",
+      "severity": "high",
+      "isDirect": false,
+      "range": "<4.6.6",
+      "fixAvailable": {
+        "name": "@lhci/cli",
+        "version": "0.16.0",
+        "isSemVerMajor": true
+      }
+    }
+  ]
+}

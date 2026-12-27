@@ -91,6 +91,7 @@ const simple: Link[] = ko
       { href: '/services/visa-consultation', label: 'Visa' },
       { href: '/services/air-ticketing', label: 'Air Tickets' },
       { href: '/about', label: 'About' },
+      { href: '/partnerships/south-korea', label: 'Partners' },
     ];
 
 const path = cleanPath(Astro.url.pathname);
@@ -101,7 +102,7 @@ const switchTo = ko
   ? { href: alt.en ?? '/', label: 'English', short: 'EN', lang: 'en' }
   : { href: alt.ko ?? '/ko', label: '한국어', short: '한국어', lang: 'ko' };
 const planHref = ko ? '/ko/contact' : '/plan-your-trip';
-const planLabel = ko ? '여행 상담' : 'Plan My Trip';
+const planLabel = ko ? '여행 상담' : 'Plan Your Journey';
 ---
 
 <header
@@ -189,7 +190,9 @@ const planLabel = ko ? '여행 상담' : 'Plan My Trip';
     >
       {!ko && <img src="/flags/kr.svg" alt="" width="20" height="15" class="h-[15px] w-5 rounded-[2px] object-cover" />}
       <span>{switchTo.short}</span>
-      <span class="sr-only">— {ko ? 'English version' : 'Korean version'}</span>
+      <span class="sr-only">
+        — {ko ? (alt.en ? 'English version' : 'English home') : alt.ko ? 'Korean version' : 'Korean travel home'}
+      </span>
     </a>
     <div class="hidden sm:block">
       <Button href={planHref}>{planLabel}</Button>
@@ -301,6 +304,14 @@ const planLabel = ko ? '여행 상담' : 'Plan My Trip';
     border-color: transparent;
     color: #fff;
     backdrop-filter: none;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .site-header {
+      transition: none;
+    }
+    dialog[open] {
+      animation: none;
+    }
   }
   @keyframes drawer-in {
     from {

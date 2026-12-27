@@ -1,0 +1,164 @@
+[
+  {
+    "route": "/about",
+    "scores": {
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 69
+    },
+    "failures": []
+  },
+  {
+    "route": "/leadership/upul-thabrew",
+    "scores": {
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 69
+    },
+    "failures": []
+  },
+  {
+    "route": "/services",
+    "scores": {
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 69
+    },
+    "failures": []
+  },
+  {
+    "route": "/partnerships/south-korea",
+    "scores": {
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 69
+    },
+    "failures": []
+  },
+  {
+    "route": "/contact",
+    "scores": {
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 69
+    },
+    "failures": []
+  },
+  {
+    "route": "/destinations/bentota",
+    "scores": {
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 69
+    },
+    "failures": []
+  },
+  {
+    "route": "/services/air-ticketing",
+    "scores": {
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 69
+    },
+    "failures": []
+  },
+  {
+    "route": "/services/visa-consultation",
+    "scores": {
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 69
+    },
+    "failures": []
+  },
+  {
+    "route": "/tours",
+    "scores": {
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 69
+    },
+    "failures": []
+  },
+  {
+    "route": "/tours/sri-lanka-7-day-tour",
+    "scores": {
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 69
+    },
+    "failures": []
+  },
+  {
+    "route": "/experiences",
+    "scores": {
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 69
+    },
+    "failures": []
+  },
+  {
+    "route": "/experiences/beaches",
+    "scores": {
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 69
+    },
+    "failures": []
+  },
+  {
+    "route": "/plan-your-trip",
+    "scores": {
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 69
+    },
+    "failures": []
+  },
+  {
+    "route": "/ko",
+    "scores": {
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 61
+    },
+    "failures": []
+  },
+  {
+    "route": "/ko/about",
+    "scores": {
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 69
+    },
+    "failures": []
+  },
+  {
+    "route": "/ko/contact",
+    "scores": {
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 69
+    },
+    "failures": []
+  },
+  {
+    "route": "/ko/visa",
+    "scores": {
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 69
+    },
+    "failures": []
+  },
+  {
+    "route": "/ko/air-tickets",
+    "scores": {
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 69
+    },
+    "failures": []
+  }
+]

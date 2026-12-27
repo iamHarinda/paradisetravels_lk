@@ -68,8 +68,10 @@ exclusions:
   - Sri Lanka ETA (apply on the official portal)
 priceNote: Price depends on hotel class, season and group size — ask for a quote.
 reviewed: false
-heroImage: ../../assets/images/photos/misty-hills.jpg
-heroAlt: Mist drifting over forested mountains in the hill country
+heroImage: ../../assets/images/photos/herbal-massage.jpg
+heroAlt: A therapist giving a massage with warm herbal compresses
 ---
 
-Every tour is private and can be changed: add days, swap hotels, include flights or a visa, or combine it with an Ayurveda stay. Tell us what you like and we will send a tailored plan.
+Discuss a stay that combines cultural discovery with time at a suitable Ayurveda provider. Treatments and suitability must be assessed by the relevant qualified practitioners, with accommodation and programme details confirmed separately.
+
+[Discuss your travel plans](/plan-your-trip?tour=ayurveda-and-culture-14-days). Availability, inclusions and supplier terms are confirmed in your individual proposal.

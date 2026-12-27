@@ -28,8 +28,8 @@ seo:
   description: 'Wildlife safaris in Sri Lanka: leopards in Yala, elephants in Udawalawe and Minneriya. Compare the parks and the best times to go, with local experts.'
   keyword: sri lanka safari
 reviewed: false
-heroImage: ../../assets/images/photos/yala-elephants.jpg
-heroAlt: Sri Lankan elephants bathing with their young in Yala National Park
+heroImage: ../../assets/images/photos/elephant-herd.jpg
+heroAlt: A herd of elephants splashing water beside tall grass, with a rocky hill behind
 ---
 
 For a small island, Sri Lanka has remarkable wildlife: leopards, Asian elephants, sloth bears, crocodiles and hundreds of bird species. Jeep safaris in the national parks are the way to see them, ideally early in the morning or late in the afternoon.

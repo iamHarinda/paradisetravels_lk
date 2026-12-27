@@ -6,8 +6,10 @@ import { langFromPath } from '../../lib/i18n';
 
 interface Props {
   subject?: string;
+  messageLabel?: string;
+  messageHelp?: string;
 }
-const { subject } = Astro.props;
+const { subject, messageLabel, messageHelp } = Astro.props;
 const ko = langFromPath(Astro.url.pathname) === 'ko';
 ---
 
@@ -17,12 +19,18 @@ const ko = langFromPath(Astro.url.pathname) === 'ko';
   <ContactFields idPrefix="enq" />
   <div class="mt-5">
     <label class="field-label" for="enq-message">
-      {ko ? '문의 내용 (여행 시기, 인원, 원하시는 일정 등)' : 'How can we help?'}
+      {messageLabel ?? (ko ? '문의 내용 (여행 시기, 인원, 원하시는 일정 등)' : 'How can we help?')}
     </label>
+    {messageHelp && (
+      <p id="enq-message-help" class="mb-3 text-sm text-muted">
+        {messageHelp}
+      </p>
+    )}
     <textarea
       class="field-input min-h-36"
       id="enq-message"
       name="message"
+      aria-describedby={messageHelp ? 'enq-message-help' : undefined}
       required
       minlength="5"
       maxlength="5000"

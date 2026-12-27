@@ -1,0 +1,49 @@
+{
+  "label": "phase4-home",
+  "route": "/",
+  "runs": [
+    {
+      "run": 1,
+      "scores": {
+        "performance": 97,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 69
+      },
+      "lcpMs": 2479,
+      "cls": 0.02043137374348145,
+      "bytes": 401694,
+      "accessibilityFailures": [],
+      "lcpElement": "div.hero-slides > figure.slide > picture > img.h-full"
+    },
+    {
+      "run": 2,
+      "scores": {
+        "performance": 96,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 69
+      },
+      "lcpMs": 2483,
+      "cls": 0.02043137374348145,
+      "bytes": 401694,
+      "accessibilityFailures": [],
+      "lcpElement": "div.hero-slides > figure.slide > picture > img.h-full"
+    },
+    {
+      "run": 3,
+      "scores": {
+        "performance": 96,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 69
+      },
+      "lcpMs": 2480,
+      "cls": 0.02043137374348145,
+      "bytes": 401694,
+      "accessibilityFailures": [],
+      "lcpElement": "div.hero-slides > figure.slide > picture > img.h-full"
+    }
+  ],
+  "medianLcpMs": 2480
+}

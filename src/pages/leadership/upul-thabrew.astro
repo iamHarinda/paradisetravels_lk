@@ -1,0 +1,457 @@
+---
+import { getImage } from 'astro:assets';
+import PageLayout from '../../layouts/PageLayout.astro';
+import Media from '../../components/ui/Media.astro';
+import Button from '../../components/ui/Button.astro';
+import Icon from '../../components/ui/Icon.astro';
+import portrait from '../../assets/team/upul.jpg';
+import share from '../../assets/team/upul-share.jpg';
+import { SITE } from '../../lib/site';
+import type { IconName } from '../../lib/icons';
+
+// Chairman's profile. All copy comes from the two biographies supplied by the owner (December 2026): the full
+// professional profile and the tourism-focused biography, merged without duplication. Organisation names and
+// positions are kept exactly as supplied. No awards, qualifications, official/diplomatic roles or corporate
+// relationships between the companies are claimed (CLAUDE.md hard rule 1).
+
+const path = '/leadership/upul-thabrew';
+const portraitAlt = 'Mr. Upul Thabrew, Chairman of Paradise Travels, in a navy suit and blue patterned tie';
+// Share image: a separate 1200×630 cut of the same portrait, so the whole head stays in view.
+const og = await getImage({
+  src: share,
+  width: 1200,
+  height: 630,
+  format: 'jpg',
+  quality: 75,
+});
+
+const designations = [
+  'International Business Leader',
+  'Corporate Chairman',
+  'Real Estate & Investment Promoter',
+  'Tourism Development Advocate',
+  'Sustainable Energy & Engineering Development',
+  'Humanitarian Leader',
+];
+
+const positions = [
+  {
+    role: 'Chairman',
+    company: 'Paradise Travels (Pvt) Ltd',
+    href: '/about',
+    points: [
+      'International tourism and travel management',
+      'Promoting Sri Lanka as an international tourism destination',
+      'Developing tourism partnerships, particularly in South Korea',
+    ],
+  },
+  {
+    role: 'Chairman',
+    company: 'Paradise Holdings (Pvt) Ltd',
+    points: ['Real estate and property development', 'Investment opportunities', 'Strategic corporate expansion'],
+  },
+  {
+    role: 'Managing Director',
+    company: 'Kingdom of Solution Guarantee Ltd',
+    points: [
+      'Corporate management and business development',
+      'Strategic planning and organisational growth',
+      'Charitable initiatives and humanitarian assistance',
+      'Community development and social welfare',
+    ],
+  },
+  {
+    role: 'Director',
+    company: 'Hevensa Global (Pvt) Ltd',
+    points: ['Corporate strategy', 'Business expansion', 'Professional management', 'New business opportunities'],
+  },
+];
+
+const relations: [IconName, string][] = [
+  ['globe', 'Sri Lanka–South Korea business cooperation'],
+  ['compass', 'International investment opportunities'],
+  ['plane', 'Tourism and travel partnerships'],
+  ['users', 'Joint ventures'],
+  ['chat', 'International networking'],
+  ['flag', 'Promoting Sri Lanka to global markets'],
+];
+
+const interestCompanies = ['Paradise Holdings (Pvt) Ltd', 'JO PARADISE HOLDINGS (PVT) LTD', 'Venus Kota'];
+const industries: [IconName, string][] = [
+  ['building', 'Real Estate and Property Development'],
+  ['bolt', 'Sustainable and Renewable Energy'],
+  ['snowflake', 'Air Conditioning and Climate Control'],
+  ['wind', 'Ventilation Systems'],
+  ['wrench', 'Engineering and Technical Services'],
+  ['grid', 'Infrastructure and Industrial Development'],
+  ['globe', 'International Investments and Strategic Partnerships'],
+];
+
+const future = [
+  'International investment',
+  'Tourism promotion',
+  'Sustainable development',
+  'Global business cooperation',
+  'Engineering and industrial development',
+  'Humanitarian initiatives',
+  'Community empowerment',
+];
+---
+
+<PageLayout
+  title="Mr. Upul Thabrew | Chairman of Paradise Travels Sri Lanka"
+  description="The leadership and international business vision of Mr. Upul Thabrew, Chairman of Paradise Travels, with 30+ years of Korea-related business experience."
+  image={og.src}
+  imageAlt={portraitAlt}
+  breadcrumbs={[
+    { name: 'About', href: '/about' },
+    { name: 'Upul Thabrew', href: path },
+  ]}
+  jsonLd={[
+    {
+      '@context': 'https://schema.org',
+      '@type': 'Person',
+      '@id': `${SITE.url}${path}#person`,
+      name: 'Upul Thabrew',
+      honorificPrefix: 'Mr.',
+      jobTitle: 'Chairman',
+      description:
+        'Sri Lankan entrepreneur, international business leader and Chairman of Paradise Travels (Pvt) Ltd, with more than 30 years of Korea-related business experience.',
+      image: new URL(og.src, SITE.url).href,
+      url: `${SITE.url}${path}`,
+      nationality: { '@type': 'Country', name: 'Sri Lanka' },
+      worksFor: [
+        { '@id': `${SITE.url}/#organization` },
+        ...positions.slice(1).map((p) => ({ '@type': 'Organization', name: p.company })),
+      ],
+      memberOf: [
+        { '@type': 'Organization', name: 'Lions Club Alvitigala Colombo' },
+        { '@type': 'Organization', name: 'International Human Rights Organization' },
+      ],
+      knowsAbout: [
+        'International tourism',
+        'Sri Lanka–South Korea business cooperation',
+        'Foreign investment promotion',
+        'Real estate and property development',
+        'Sustainable and renewable energy',
+        'Engineering and technical services',
+      ],
+    },
+  ]}
+>
+  <!-- 1 · Chairman hero -->
+  <section class="container-site grid items-center gap-10 pt-8 pb-14 sm:pt-12 lg:grid-cols-[1.15fr_0.85fr] lg:gap-16">
+    <div>
+      <p class="chapter">
+        <span class="chapter-rule" aria-hidden="true"></span>
+        <span>Chairman · Paradise Travels</span>
+      </p>
+      <h1 class="mt-4 text-[clamp(2.75rem,5vw+1rem,5.5rem)] leading-[0.98] tracking-[-0.03em]">
+        Mr. <em class="accent">Upul Thabrew</em>
+      </h1>
+      <p class="detail mt-5 text-gold-700 dark:text-gold-400">International Business Leader</p>
+      <p class="mt-5 max-w-[24ch] font-display text-3xl leading-tight sm:text-4xl">
+        A Visionary Leader in Tourism and International Relations
+      </p>
+      <p class="mt-6 max-w-[60ch] text-lg text-muted">
+        A Sri Lankan entrepreneur and corporate chairman whose work spans international tourism, foreign investment,
+        real estate, engineering, sustainable energy and humanitarian service, shaped by more than 30 years of
+        Korea-related business experience.
+      </p>
+      <p class="mt-8 border-l-2 border-gold-500 pl-5 font-display text-xl leading-snug text-primary sm:text-2xl">
+        Connecting Nations. Building Partnerships. Creating Opportunities.
+      </p>
+    </div>
+    <figure class="relative mx-auto w-full max-w-md lg:max-w-none">
+      <div class="aspect-[4/5] overflow-hidden rounded-media bg-ocean-900 shadow-card">
+        <Media
+          image={portrait}
+          alt={portraitAlt}
+          priority
+          sizes="(min-width: 1024px) 38vw, (min-width: 640px) 28rem, 92vw"
+          class="object-[50%_20%]"
+        />
+      </div>
+      <figcaption class="absolute -bottom-6 left-4 rounded-card bg-surface px-5 py-4 shadow-card ring-1 ring-line sm:-left-4">
+        <span class="block font-display text-4xl leading-none text-primary">30+</span>
+        <span class="mt-1 block max-w-[17ch] text-sm text-muted">years of Korea-related business experience</span>
+      </figcaption>
+    </figure>
+  </section>
+
+  <div class="border-y border-line bg-band">
+    <ul
+      class="container-site flex flex-wrap gap-x-6 gap-y-2 py-5 text-sm font-semibold"
+      aria-label="Professional designations"
+    >
+      {designations.map((d) => (
+        <li class="flex items-center gap-3">
+          <span class="size-1 rounded-full bg-gold-500" aria-hidden="true"></span>
+          {d}
+        </li>
+      ))}
+    </ul>
+  </div>
+
+  <!-- 2 · Professional profile (both biographies merged) -->
+  <section
+    class="container-site grid gap-10 py-16 sm:py-20 lg:grid-cols-[0.75fr_1.25fr] lg:gap-16"
+    aria-labelledby="profile-heading"
+  >
+    <div>
+      <p class="eyebrow">Professional profile</p>
+      <h2 id="profile-heading" class="reveal mt-4 text-h2">
+        Business leadership with an international outlook.
+      </h2>
+      <div class="mt-8 hidden rounded-card bg-ocean-900 p-6 text-white lg:block">
+        <p class="font-display text-5xl leading-none text-gold-300">30+</p>
+        <p class="mt-3 text-white/85">
+          years of Korea-related business experience, with professional relationships and business networks built
+          particularly with South Korea.
+        </p>
+      </div>
+    </div>
+    <div class="prose">
+      <p>
+        Mr. Upul Thabrew is a Sri Lankan entrepreneur, international business leader and corporate chairman. His work
+        brings together international business cooperation, foreign investment promotion, tourism and destination
+        development, real estate, engineering and sustainable energy, alongside a long-standing commitment to
+        humanitarian and community development initiatives.
+      </p>
+      <p>
+        Over more than 30 years of Korea-related business experience, he has built professional relationships and
+        business networks, particularly with South Korea. That experience informs his approach to international
+        cooperation: understanding both markets, building trust over time and identifying opportunities that benefit
+        partners on each side.
+      </p>
+      <p>
+        In tourism, he brings industry experience and an international perspective to the leadership of Paradise Travels
+        (Pvt) Ltd. As Chairman, he guides the company’s work in international tourism and travel management, with a
+        focus on promoting Sri Lanka internationally and developing Sri Lanka–South Korea tourism partnerships.
+      </p>
+      <p>
+        Beyond tourism, his business interests extend to real estate and property development, sustainable and renewable
+        energy, engineering and technical services, and infrastructure and industrial development, together with
+        international investment and strategic partnerships.
+      </p>
+    </div>
+  </section>
+
+  <!-- 3 · Corporate leadership -->
+  <section class="bg-band py-16 sm:py-20" aria-labelledby="leadership-heading">
+    <div class="container-site">
+      <div class="max-w-3xl">
+        <p class="eyebrow">Corporate leadership</p>
+        <h2 id="leadership-heading" class="reveal mt-4 text-h2">
+          Business activities and positions.
+        </h2>
+      </div>
+      <ul class="mt-10 grid gap-6 md:grid-cols-2" role="list">
+        {positions.map((p, i) => (
+          <li class="flex flex-col rounded-card bg-surface p-6 shadow-card ring-1 ring-line sm:p-8">
+            <div class="flex items-start justify-between gap-4">
+              <p class="detail text-gold-700 dark:text-gold-400">{p.role}</p>
+              <span class="font-display text-2xl leading-none text-line" aria-hidden="true">
+                0{i + 1}
+              </span>
+            </div>
+            <h3 class="mt-3 font-display text-2xl leading-tight">
+              {p.href ? (
+                <a href={p.href} class="underline decoration-line underline-offset-4 hover:decoration-current">
+                  {p.company}
+                </a>
+              ) : (
+                p.company
+              )}
+            </h3>
+            <ul class="mt-5 grid gap-2.5 border-t border-line pt-5 text-sm text-muted">
+              {p.points.map((pt) => (
+                <li class="flex gap-2.5">
+                  <Icon name="check" class="mt-0.5 size-4 shrink-0 text-gold-700 dark:text-gold-400" />
+                  <span>{pt}</span>
+                </li>
+              ))}
+            </ul>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <!-- 4 · International business relations -->
+  <section class="bg-ocean-900 py-16 text-white sm:py-20" aria-labelledby="relations-heading">
+    <div class="container-site grid gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16">
+      <div>
+        <p class="detail text-gold-300">International business relations</p>
+        <h2 id="relations-heading" class="reveal mt-4 text-h2 text-white">
+          Sri Lanka and South Korea: more than three decades of connection.
+        </h2>
+        <p class="mt-5 text-lg text-white/85">
+          More than 30 years of Korea-related business experience underpin his focus on cooperation between Sri Lanka
+          and South Korea, and on presenting Sri Lanka to global markets.
+        </p>
+        <a
+          href="/partnerships/south-korea"
+          class="mt-8 inline-flex min-h-11 items-center gap-2 font-semibold text-gold-300 underline underline-offset-4 hover:text-white"
+        >
+          Sri Lanka–South Korea partnerships <Icon name="arrow" class="size-4" />
+        </a>
+      </div>
+      <ul class="grid gap-px overflow-hidden rounded-card bg-white/15 sm:grid-cols-2" role="list">
+        {relations.map(([icon, label]) => (
+          <li class="flex items-center gap-4 bg-ocean-900 p-5">
+            <span class="grid size-11 shrink-0 place-items-center rounded-pill ring-1 ring-gold-300/50">
+              <Icon name={icon} class="size-5 text-gold-300" />
+            </span>
+            <span class="font-medium">{label}</span>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <!-- 5 · Additional business interests -->
+  <section class="container-site py-16 sm:py-20" aria-labelledby="interests-heading">
+    <div class="grid gap-6 lg:grid-cols-[0.9fr_1.1fr] lg:items-end lg:gap-16">
+      <div>
+        <p class="eyebrow">Additional business interests</p>
+        <h2 id="interests-heading" class="reveal mt-4 text-h2">
+          A wider portfolio of interests.
+        </h2>
+      </div>
+      <div>
+        <p class="text-lg text-muted">His wider business interests are pursued through:</p>
+        <ul class="mt-4 flex flex-wrap gap-2" role="list">
+          {interestCompanies.map((c) => (
+            <li class="rounded-pill px-4 py-2 text-sm font-semibold ring-1 ring-line">{c}</li>
+          ))}
+        </ul>
+      </div>
+    </div>
+    <ul class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4" role="list">
+      {industries.map(([icon, label]) => (
+        <li class="flex flex-col gap-4 rounded-card bg-surface p-6 ring-1 ring-line">
+          <span class="grid size-12 place-items-center rounded-pill bg-band text-primary">
+            <Icon name={icon} class="size-6" />
+          </span>
+          <span class="font-semibold leading-snug">{label}</span>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <!-- 6 · Humanitarian & social service -->
+  <section class="bg-band py-16 sm:py-20" aria-labelledby="service-heading">
+    <div class="container-site">
+      <div class="max-w-3xl">
+        <p class="eyebrow">Humanitarian & social service</p>
+        <h2 id="service-heading" class="reveal mt-4 text-h2">
+          Service beyond business.
+        </h2>
+        <p class="mt-5 text-lg text-muted">
+          Alongside his business activities, he supports humanitarian assistance, social welfare and community
+          development.
+        </p>
+      </div>
+      <ul class="mt-10 grid gap-6 lg:grid-cols-3" role="list">
+        <li class="flex flex-col rounded-card bg-surface p-6 ring-1 ring-line sm:p-8">
+          <p class="detail text-gold-700 dark:text-gold-400">International Director</p>
+          <h3 class="mt-3 font-display text-2xl leading-tight">International Human Rights Organization</h3>
+          <p class="mt-auto pt-5 text-sm text-muted">Position: International Director</p>
+        </li>
+        <li class="flex flex-col rounded-card bg-surface p-6 ring-1 ring-line sm:p-8">
+          <p class="detail text-gold-700 dark:text-gold-400">Lion Member</p>
+          <h3 class="mt-3 font-display text-2xl leading-tight">Lions Club Alvitigala Colombo</h3>
+          <p class="mt-auto pt-5 font-display text-2xl text-primary">“We Serve.”</p>
+          <p class="text-sm text-muted">The Lions motto</p>
+        </li>
+        <li class="flex flex-col rounded-card bg-surface p-6 ring-1 ring-line sm:p-8">
+          <p class="detail text-gold-700 dark:text-gold-400">Charity & Community Development</p>
+          <h3 class="mt-3 font-display text-2xl leading-tight">Kingdom of Solution</h3>
+          <p class="mt-auto pt-5 text-sm text-muted">
+            Charitable projects, humanitarian assistance, social welfare and community development.
+          </p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 7 · Vision, mission & leadership philosophy -->
+  <section class="container-site py-16 sm:py-20" aria-labelledby="vision-heading">
+    <div class="grid gap-12 lg:grid-cols-2 lg:gap-16">
+      <div>
+        <p class="eyebrow">Vision</p>
+        <h2 id="vision-heading" class="sr-only">
+          Vision and mission
+        </h2>
+        <p class="reveal mt-4 font-display text-2xl leading-snug sm:text-3xl">
+          “To strengthen Sri Lanka’s international presence through global business partnerships, foreign investment,
+          real estate development, sustainable energy, engineering innovation, tourism promotion, and humanitarian
+          cooperation.”
+        </p>
+      </div>
+      <div class="border-t border-line pt-12 lg:border-t-0 lg:border-l lg:pt-0 lg:pl-16">
+        <p class="eyebrow">Mission</p>
+        <p class="reveal mt-4 text-lg leading-relaxed text-muted">
+          “To create valuable business opportunities, establish trusted international relationships, promote Sri Lanka
+          to global markets, develop sustainable business ventures, encourage modern engineering and energy solutions,
+          and contribute to charitable and community development initiatives.”
+        </p>
+      </div>
+    </div>
+
+    <figure class="mt-16 rounded-media bg-band px-6 py-12 sm:px-12 sm:py-16">
+      <p class="eyebrow">Leadership philosophy</p>
+      <h2 class="sr-only">Leadership philosophy</h2>
+      <blockquote class="mt-5 max-w-4xl font-display text-2xl leading-relaxed sm:text-3xl lg:text-4xl">
+        “True leadership is measured not only by business success, but also by the opportunities created for others, the
+        trust established through meaningful partnerships, and the positive impact made on society.”
+      </blockquote>
+      <figcaption class="mt-6 text-sm font-semibold">Mr. Upul Thabrew</figcaption>
+    </figure>
+  </section>
+
+  <!-- I · A vision for the future -->
+  <section class="container-site pb-16 sm:pb-20" aria-labelledby="future-heading">
+    <div class="grid gap-8 lg:grid-cols-[0.75fr_1.25fr] lg:gap-16">
+      <div>
+        <p class="eyebrow">Looking ahead</p>
+        <h2 id="future-heading" class="reveal mt-4 text-h2">
+          A vision for the future.
+        </h2>
+        <p class="mt-5 text-muted">He remains committed to:</p>
+      </div>
+      <ul class="grid gap-x-8 sm:grid-cols-2" role="list">
+        {future.map((f) => (
+          <li class="flex items-center gap-3 border-b border-line py-4 font-medium">
+            <Icon name="check" class="size-5 shrink-0 text-gold-700 dark:text-gold-400" />
+            {f}
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <!-- 8 · Closing statement -->
+  <section class="bg-ocean-900 py-20 text-center text-white sm:py-24" aria-labelledby="closing-heading">
+    <div class="container-site">
+      <h2 id="closing-heading" class="reveal mx-auto max-w-4xl text-h2 text-white">
+        Connecting Nations. Building Partnerships. <em class="text-gold-300">Creating Opportunities.</em>
+      </h2>
+      <p class="mx-auto mt-6 max-w-2xl text-lg text-white/85">
+        Building International Connections. Creating Global Opportunities. Promoting Sri Lanka to the World.
+      </p>
+      <div class="mt-10 flex flex-wrap justify-center gap-4">
+        <Button href="/partnerships/south-korea#partner-enquiry">Discuss a Professional Enquiry</Button>
+        <Button href="/contact" variant="light">
+          Contact Paradise Travels
+        </Button>
+      </div>
+      <p class="mt-8 text-sm">
+        <a href="/about" class="text-white/85 underline underline-offset-4 hover:text-white">
+          About Paradise Travels
+        </a>
+      </p>
+    </div>
+  </section>
+</PageLayout>

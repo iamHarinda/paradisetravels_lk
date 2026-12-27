@@ -2,29 +2,37 @@
 import LegalLayout from '../layouts/LegalLayout.astro';
 import { PHOTO_CREDITS } from '../lib/photos';
 import { AIRLINES } from '../data/airlines';
+import { ISTOCK_HERO_SLIDES } from '../data/hero-slides';
 
-// Attribution required by the CC BY / CC BY-SA licences of the photos we use (docs: src/data/photo-credits.json).
+// Owner's photos plus Pexels, Unsplash and Wikimedia Commons photos (src/data/photo-credits.json).
 const LICENSE_URL: Record<string, string> = {
   CC0: 'https://creativecommons.org/publicdomain/zero/1.0/',
+  'CC BY 3.0': 'https://creativecommons.org/licenses/by/3.0/',
   'CC BY 2.0': 'https://creativecommons.org/licenses/by/2.0/',
   'CC BY 4.0': 'https://creativecommons.org/licenses/by/4.0/',
   'CC BY-SA 2.0': 'https://creativecommons.org/licenses/by-sa/2.0/',
   'CC BY-SA 3.0': 'https://creativecommons.org/licenses/by-sa/3.0/',
   'CC BY-SA 4.0': 'https://creativecommons.org/licenses/by-sa/4.0/',
+  'Unsplash License': 'https://unsplash.com/license',
+  'Pexels License': 'https://www.pexels.com/license/',
 };
+// iStock photos are listed only once their licensed file is on the site (see src/data/hero-slides.ts).
+const istockFiles = import.meta.glob('/src/assets/images/licensed/istock-*.jpg');
+const istock = ISTOCK_HERO_SLIDES.filter((s) => `/src/assets/images/licensed/istock-${s.id}.jpg` in istockFiles);
 const credits = Object.values(PHOTO_CREDITS).sort((a, b) => a.alt.localeCompare(b.alt));
 ---
 
 <LegalLayout
   title="Photo credits"
   seoTitle="Photo Credits | Paradise Travels"
-  description="Credits and licences for the photographs on the Paradise Travels website, sourced from Wikimedia Commons under Creative Commons and public-domain licences."
+  description="Credits for the photographs on the Paradise Travels website, used with permission or under free licences."
   path="/photo-credits"
-  updated={new Date('2026-10-05')}
+  updated={new Date('2026-12-22')}
 >
   <p>
-    Many photographs on this site come from Wikimedia Commons and are used under the licences below. Images have been
-    resized and cropped for the web. We are grateful to the photographers.
+    The photographs on this site are used with permission or under the licences listed below. Where a photographer is
+    named, the credit is shown below. Images have been resized and cropped for the web. We are grateful to the
+    photographers.
   </p>
   <table>
     <thead>
@@ -38,11 +46,15 @@ const credits = Object.values(PHOTO_CREDITS).sort((a, b) => a.alt.localeCompare(
       {credits.map((c) => (
         <tr>
           <td>
-            <a href={c.source} rel="noopener">
-              {c.alt}
-            </a>
+            {c.source ? (
+              <a href={c.source} rel="noopener">
+                {c.alt}
+              </a>
+            ) : (
+              c.alt
+            )}
           </td>
-          <td>{c.author}</td>
+          <td>{c.author || '—'}</td>
           <td>
             {LICENSE_URL[c.license] ? (
               <a href={LICENSE_URL[c.license]} rel="noopener license">
@@ -56,6 +68,28 @@ const credits = Object.values(PHOTO_CREDITS).sort((a, b) => a.alt.localeCompare(
       ))}
     </tbody>
   </table>
+  {istock.length > 0 && (
+    <>
+      <h2>iStock</h2>
+      <p>
+        The following photographs are licensed from iStock under the{' '}
+        <a href="https://www.istockphoto.com/legal/license-agreement" rel="noopener license">
+          iStock content licence agreement
+        </a>
+        .
+      </p>
+      <ul>
+        {istock.map((s) => (
+          <li>
+            <a href={s.source} rel="noopener">
+              {s.en}
+            </a>{' '}
+            — iStock.com/{s.artist}
+          </li>
+        ))}
+      </ul>
+    </>
+  )}
   <h2>Airline logos</h2>
   <p>
     Airline logos are trademarks of their respective airlines and are shown to indicate airlines we issue tickets for;

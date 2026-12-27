@@ -1,0 +1,100 @@
+{
+  "phase3": {
+    "label": "phase3",
+    "route": "/",
+    "runs": [
+      {
+        "run": 1,
+        "scores": {
+          "performance": 96,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 69
+        },
+        "lcpMs": 2568,
+        "cls": 0.02043137374348145,
+        "bytes": 400552,
+        "accessibilityFailures": [],
+        "lcpElement": "div.hero-slides > figure.slide > picture > img.h-full"
+      },
+      {
+        "run": 2,
+        "scores": {
+          "performance": 96,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 69
+        },
+        "lcpMs": 2496,
+        "cls": 0.02043137374348145,
+        "bytes": 400552,
+        "accessibilityFailures": [],
+        "lcpElement": "div.hero-slides > figure.slide > picture > img.h-full"
+      },
+      {
+        "run": 3,
+        "scores": {
+          "performance": 97,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 69
+        },
+        "lcpMs": 2481,
+        "cls": 0.02043137374348145,
+        "bytes": 400552,
+        "accessibilityFailures": [],
+        "lcpElement": "div.hero-slides > figure.slide > picture > img.h-full"
+      }
+    ],
+    "medianLcpMs": 2496
+  },
+  "phase3-isolated": {
+    "label": "phase3-isolated",
+    "route": "/",
+    "runs": [
+      {
+        "run": 1,
+        "scores": {
+          "performance": 97,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 69
+        },
+        "lcpMs": 2479,
+        "cls": 0.02043137374348145,
+        "bytes": 400552,
+        "accessibilityFailures": [],
+        "lcpElement": "div.hero-slides > figure.slide > picture > img.h-full"
+      },
+      {
+        "run": 2,
+        "scores": {
+          "performance": 96,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 69
+        },
+        "lcpMs": 2479,
+        "cls": 0.02043137374348145,
+        "bytes": 400552,
+        "accessibilityFailures": [],
+        "lcpElement": "div.hero-slides > figure.slide > picture > img.h-full"
+      },
+      {
+        "run": 3,
+        "scores": {
+          "performance": 96,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 69
+        },
+        "lcpMs": 2482,
+        "cls": 0.02043137374348145,
+        "bytes": 400552,
+        "accessibilityFailures": [],
+        "lcpElement": "div.hero-slides > figure.slide > picture > img.h-full"
+      }
+    ],
+    "medianLcpMs": 2479
+  }
+}

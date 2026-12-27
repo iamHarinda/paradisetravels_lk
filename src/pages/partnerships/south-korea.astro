@@ -1,0 +1,203 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import PageHero from '../../components/ui/PageHero.astro';
+import Button from '../../components/ui/Button.astro';
+import EnquiryForm from '../../components/forms/EnquiryForm.astro';
+import Media from '../../components/ui/Media.astro';
+import { SIGNATURE_EXPERIENCES } from '../../data/travel-offers';
+import { photo } from '../../lib/photos';
+const hero = photo('sigiriya-lion-rock');
+const opportunities = [
+  [
+    'Itinerary development',
+    'Build a proposed Sri Lanka route around your client profile, preferred pace and destination interests.',
+  ],
+  [
+    'Local travel arrangements',
+    'Discuss ground transportation and accommodation coordination with the relevant service providers.',
+  ],
+  [
+    'Private & group travel',
+    'Explore visitor experiences for independent clients, private groups and organised travel programmes.',
+  ],
+  [
+    'Two-way connections',
+    'Discuss travel referrals and Sri Lanka–South Korea planning opportunities, subject to agreed scope and suitable providers.',
+  ],
+];
+const process = [
+  ['Introduce your business', 'Share your market, traveller profile and the cooperation you are considering.'],
+  ['Develop a proposal', 'Discuss routes, service scope, communication needs and supplier arrangements.'],
+  [
+    'Agree how to work together',
+    'Clarify responsibilities, availability, commercial terms and the next steps before making commitments.',
+  ],
+];
+---
+
+<PageLayout
+  title="Sri Lanka Tour Operator Partnerships | South Korea"
+  description="Discuss Sri Lanka itinerary development, local travel coordination and tourism cooperation with Paradise Travels, for Korean and international travel agencies."
+  breadcrumbs={[{ name: 'South Korea partnerships', href: '/partnerships/south-korea' }]}
+>
+  <PageHero
+    eyebrow="For South Korean & international travel professionals"
+    title="Your Sri Lankan Connection for *Meaningful Travel Partnerships.*"
+    intro="Paradise Travels welcomes conversations with South Korean travel professionals seeking a Sri Lanka-based point of contact for destination planning, travel coordination and tailored visitor experiences."
+    image={hero.image}
+    imageAlt={hero.alt}
+  >
+    <div class="mt-6 flex flex-wrap gap-3">
+      <Button href="#partner-enquiry">Become a Travel Partner</Button>
+      <a
+        href="/ko"
+        lang="ko"
+        class="inline-flex min-h-12 items-center px-3 font-semibold text-primary underline underline-offset-4"
+      >
+        한국어 여행 안내
+      </a>
+    </div>
+  </PageHero>
+  <section class="container-site grid gap-10 pb-16 lg:grid-cols-2 lg:gap-16" aria-labelledby="why-island-heading">
+    <div>
+      <p class="eyebrow">Why Sri Lanka</p>
+      <h2 id="why-island-heading" class="mt-4 text-h2">
+        Different journeys. One distinctive island.
+      </h2>
+      <p class="mt-5 text-lg text-muted">
+        Ancient heritage, tea-covered hills, wildlife and coast give travel professionals a varied starting point for
+        itinerary design. Combine cultural discovery with time in nature, or build a private journey around a particular
+        interest.
+      </p>
+      <p class="mt-4 text-muted">
+        The right route depends on season, travel pace and your clients’ expectations. We can discuss how those choices
+        fit together.
+      </p>
+      <a
+        href="/destinations"
+        class="mt-5 inline-flex min-h-11 items-center font-semibold text-primary underline underline-offset-4"
+      >
+        Explore Destinations
+      </a>
+    </div>
+    <div class="rounded-media bg-ocean-900 p-6 text-white sm:p-8">
+      <p class="text-sm font-semibold text-gold-300">Why work with Paradise Travels</p>
+      <h2 class="mt-4 text-3xl">One local conversation. A clearer proposal.</h2>
+      <ul class="mt-6 space-y-5">
+        <li>
+          <strong class="block">Destination perspective</strong>
+          <span class="mt-1 block text-white/85">
+            Discuss Sri Lankan routes, experiences and practical travel considerations.
+          </span>
+        </li>
+        <li>
+          <strong class="block">Defined coordination</strong>
+          <span class="mt-1 block text-white/85">
+            Set out the arrangements needed and confirm the scope with relevant providers.
+          </span>
+        </li>
+        <li>
+          <strong class="block">A professional relationship</strong>
+          <span class="mt-1 block text-white/85">
+            Agree communication, responsibilities and commercial terms before proceeding.
+          </span>
+        </li>
+      </ul>
+    </div>
+  </section>
+  <section class="bg-band py-16" aria-labelledby="opportunities-heading">
+    <div class="container-site">
+      <p class="eyebrow">Partnership opportunities</p>
+      <h2 id="opportunities-heading" class="mt-4 text-h2">
+        Where we can explore cooperation.
+      </h2>
+      <div class="mt-8 grid gap-6 md:grid-cols-2">
+        {opportunities.map(([title, text]) => (
+          <article class="rounded-card bg-surface p-6 ring-1 ring-line">
+            <h3 class="text-2xl">{title}</h3>
+            <p class="mt-3 text-muted">{text}</p>
+          </article>
+        ))}
+      </div>
+      <p class="mt-5 max-w-[75ch] text-sm text-muted">
+        Each discussion is exploratory until scope and terms are agreed. Overseas arrangements and referrals depend on
+        appropriate service providers; no exclusive representation or official endorsement is implied.
+      </p>
+    </div>
+  </section>
+  <section class="container-site py-16" aria-labelledby="experience-heading">
+    <p class="eyebrow">Travel experience categories</p>
+    <h2 id="experience-heading" class="mt-4 text-h2">
+      Start with what your clients value.
+    </h2>
+    <div class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+      {SIGNATURE_EXPERIENCES.slice(0, 4).map((experience) => {
+        const image = photo(experience.photo);
+        return (
+          <article class="group relative overflow-hidden rounded-media bg-surface ring-1 ring-line">
+            <div class="aspect-[4/3]">
+              <Media
+                image={image.image}
+                alt={image.alt}
+                sizes="(min-width: 1024px) 23vw, (min-width: 640px) 45vw, 92vw"
+              />
+            </div>
+            <div class="p-5">
+              <h3 class="text-xl">
+                <a
+                  href={experience.href}
+                  class="after:absolute after:inset-0 after:rounded-media after:focus-visible:outline-3 after:focus-visible:outline-focus"
+                >
+                  {experience.title}
+                </a>
+              </h3>
+              <p class="mt-3 text-sm text-muted">{experience.text}</p>
+            </div>
+          </article>
+        );
+      })}
+    </div>
+  </section>
+  <section class="container-site pb-16" aria-labelledby="collaboration-heading">
+    <p class="eyebrow">How we can collaborate</p>
+    <h2 id="collaboration-heading" class="mt-4 text-h2">
+      A practical starting point.
+    </h2>
+    <ol class="mt-8 grid gap-6 md:grid-cols-3">
+      {process.map(([title, text], i) => (
+        <li class="border-t border-line pt-5">
+          <p class="text-sm font-semibold text-gold-700 dark:text-gold-400">0{i + 1}</p>
+          <h3 class="mt-3 text-2xl">{title}</h3>
+          <p class="mt-3 text-muted">{text}</p>
+        </li>
+      ))}
+    </ol>
+  </section>
+  <section id="partner-enquiry" class="container-site grid scroll-mt-28 gap-10 pb-20 lg:grid-cols-2 lg:gap-16">
+    <div>
+      <p class="eyebrow">International Travel Partnership</p>
+      <h2 class="mt-4 text-h2">Let’s discuss the possibilities.</h2>
+      <p class="mt-5 text-lg text-muted">
+        For Korean travel agencies, tour operators, travel wholesalers, destination management companies, corporate
+        travel organisers and overseas tourism partners.
+      </p>
+      <p class="mt-4 text-muted">
+        Tell us about your organisation, your clients and the support you are looking for. Your enquiry starts a
+        discussion; it does not create a booking or partnership commitment.
+      </p>
+      <Button href="/leadership/upul-thabrew" variant="secondary" class="mt-6">
+        Meet Our Chairman
+      </Button>
+    </div>
+    <div class="rounded-media bg-surface p-6 ring-1 ring-line sm:p-8">
+      <h3 class="text-2xl">Partnership enquiry</h3>
+      <div class="mt-6">
+        <EnquiryForm
+          subject="International Travel Partnership"
+          messageLabel="Tell us about your organisation and proposed cooperation"
+          messageHelp="Include your agency name, source market, typical group size and the local coordination you would like to discuss."
+        />
+      </div>
+    </div>
+  </section>
+</PageLayout>

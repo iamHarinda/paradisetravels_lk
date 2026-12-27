@@ -19,7 +19,7 @@ import type { IconName } from '../../lib/icons';
 // Korean home page (/ko) — the owner's leading market. Korean copy is a first draft for native review
 // (docs/CONTENT-TODO.md); keywords from docs/13-korea-naver-plan.md (스리랑카 여행, 스리랑카 패키지, 시기리야 …).
 const years = new Date().getFullYear() - SITE.foundingYear;
-const why = photo('tea-picker');
+const why = photo('nuwara-eliya-tea-visitors');
 const reasons: { icon: IconName; title: string; text: string }[] = [
   {
     icon: 'kakao',
@@ -52,7 +52,12 @@ const reasons: { icon: IconName; title: string; text: string }[] = [
   <section class="py-24" aria-labelledby="why-heading">
     <div class="container-site grid items-center gap-12 lg:grid-cols-[5fr_7fr] lg:gap-20">
       <div class="reveal relative aspect-[4/5] overflow-hidden rounded-media shadow-card sm:aspect-[4/3] lg:aspect-[4/5]">
-        <Media image={why.image} alt={why.alt} sizes="(min-width: 1024px) 38vw, calc(100vw - 2rem)" />
+        <Media
+          image={why.image}
+          alt={why.alt}
+          class="object-[42%_50%]"
+          sizes="(min-width: 1024px) 38vw, calc(100vw - 2rem)"
+        />
         <div class="absolute inset-x-4 bottom-4 flex items-center gap-4 rounded-card bg-ocean-900/90 p-4 text-white ring-1 ring-gold-500/40 backdrop-blur-md sm:inset-x-6 sm:bottom-6 sm:p-5">
           <span class="font-display text-5xl leading-none text-gold-400">{years}</span>
           <span class="text-sm leading-snug">
@@ -94,5 +99,5 @@ const reasons: { icon: IconName; title: string; text: string }[] = [
     <LeaderCard lang="ko" class="reveal mx-auto max-w-4xl" />
   </section>
   <KoContactBand />
-  <CtaBlock photoName="kandalama-pool" />
+  <CtaBlock photoName="tangalle-coast" />
 </PageLayout>

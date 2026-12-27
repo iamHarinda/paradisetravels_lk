@@ -2,29 +2,31 @@
 title: Visa Consultation
 icon: doc
 order: 2
-short: Sri Lanka ETA guidance for visitors and visa consultation for your next destination — done right the first time.
-audience: Visitors coming to Sri Lanka and Sri Lankans travelling overseas
+short: Understand the relevant visa or travel-authorisation requirements, prepare your documents and use the appropriate official application channel.
+audience: Visitors planning Sri Lanka travel and Sri Lankans considering an overseas journey
 seo:
   title: Visa Consultation & Sri Lanka ETA | Paradise Travels
-  description: Help with the Sri Lanka ETA (free for 40 countries from May 2026) and visa applications for Sri Lankans travelling abroad. Done right the first time.
+  description: 'Prepare for travel with visa consultation from Paradise Travels: official-channel guidance, document preparation and support for your travel questions.'
   keyword: sri lanka eta help
 steps:
-  - title: Check what you need
-    body: We confirm which ETA or visa applies to your passport and trip.
-  - title: Prepare the documents
-    body: We give you a clear checklist and review your documents before submission.
-  - title: Apply through the official channel
-    body: Applications go through the official portal or embassy — never an unofficial site.
-  - title: Travel with confidence
-    body: We keep you updated until the approval arrives.
+  - title: Explain your journey
+    body: Share your nationality, destination, travel purpose and intended dates.
+  - title: Check official requirements
+    body: Identify the relevant authority and current application guidance for your circumstances.
+  - title: Prepare your documents
+    body: Discuss the documentation needed and questions to resolve before applying.
+  - title: Follow the application process
+    body: Use the appropriate official channel. Decisions and processing times remain with the relevant authority.
 faqs:
-  - q: Do I still need an ETA if it is free for my country?
-    a: Yes. Under the scheme that started on 25 May 2026, nationals of 40 countries get a free tourist ETA, but every foreign visitor still needs an approved ETA before arrival. Apply only at the official portal, eta.gov.lk.
-  - q: Can you help Sri Lankans with visas for other countries?
-    a: Yes. Tell us the destination and purpose of travel and we will explain the requirements and help prepare the application.
+  - q: Where should I check Sri Lanka entry requirements?
+    a: Check the Sri Lankan Department of Immigration and Emigration and the official ETA portal for the rules that apply to your nationality and purpose of travel. Requirements and fees can change.
+  - q: Can you guarantee visa approval?
+    a: No. Visa and travel-authorisation decisions are made by the relevant authorities. Consultation helps you understand the process and prepare; it does not guarantee approval or a processing time.
 reviewed: false
 ---
 
-**Coming to Sri Lanka?** Every foreign visitor needs an Electronic Travel Authorisation (ETA) before arrival. From 25 May 2026, the tourist ETA is free for nationals of 40 countries — but it is still mandatory, and unofficial websites still charge for it. We point you to the official portal and help if anything is unclear. Read our full [Sri Lanka ETA guide](/travel-guide/sri-lanka-visa-eta).
+**Travelling to Sri Lanka?** Begin with the current guidance from the [Department of Immigration and Emigration](https://www.immigration.gov.lk/) and the [official ETA portal](https://eta.gov.lk/). Requirements depend on your circumstances and may change, so check the official instructions before applying or travelling.
 
-**Travelling from Sri Lanka?** Visa rules differ by country and change often. We help you understand the requirements, prepare documents and avoid the mistakes that cause delays.
+**Travelling from Sri Lanka?** Tell us your destination and purpose of travel. We can discuss the relevant official guidance, document preparation and questions to clarify before you apply.
+
+Keep personal and application information within the appropriate secure channels. Please do not send passport copies or payment details through the general enquiry form. Consultation does not replace an authority’s decision or guarantee entry.

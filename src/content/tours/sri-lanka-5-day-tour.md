@@ -58,8 +58,10 @@ exclusions:
   - Sri Lanka ETA (apply on the official portal)
 priceNote: Price depends on hotel class, season and group size — ask for a quote.
 reviewed: false
-heroImage: ../../assets/images/photos/nuwara-eliya.jpg
-heroAlt: Terraced tea estates and a waterfall in the green hills of Nuwara Eliya
+heroImage: ../../assets/images/photos/nuwara-eliya-mist.jpg
+heroAlt: Morning mist beyond the tea slopes of Nuwara Eliya
 ---
 
-Every tour is private and can be changed: add days, swap hotels, include flights or a visa, or combine it with an Ayurveda stay. Tell us what you like and we will send a tailored plan.
+Balance discovery with time to enjoy each stop. Share your interests and accommodation preferences so the proposed route can be refined around your visit.
+
+[Discuss your travel plans](/plan-your-trip?tour=sri-lanka-5-day-tour). Availability, inclusions and supplier terms are confirmed in your individual proposal.

@@ -71,7 +71,7 @@ const path = `/services/${entry.id}`;
     </div>
     <aside class="lg:sticky lg:top-28 lg:self-start">
       <div class="rounded-media bg-surface p-6 ring-1 ring-line shadow-card sm:p-8">
-        <h2 class="text-2xl font-semibold">Ask about {inSentence(s.title)}</h2>
+        <h2 class="text-2xl font-semibold">Discuss {inSentence(s.title)}</h2>
         <a
           href={whatsappLink(`Hello Paradise Travels, I have a question about ${s.title}.`, new URL(path, Astro.site))}
           class="mt-4 flex min-h-12 items-center justify-center gap-2 rounded-pill border border-line font-semibold text-tea-600 dark:text-lagoon-300"
@@ -80,7 +80,7 @@ const path = `/services/${entry.id}`;
         >
           <Icon name="whatsapp" /> WhatsApp us
         </a>
-        <p class="my-5 text-center text-sm text-muted">or send a message</p>
+        <p class="my-5 text-center text-sm text-muted">or share your travel requirements</p>
         <EnquiryForm subject={s.title} />
       </div>
     </aside>
@@ -96,8 +96,8 @@ const path = `/services/${entry.id}`;
         Airlines we <em class="accent">book</em>
       </h2>
       <p class="mt-4 max-w-[60ch] text-muted">
-        Tickets on these {AIRLINES.length} airlines — ask us for any route. Logos are trademarks of their respective
-        airlines.
+        Discuss suitable routes with these {AIRLINES.length} airlines. Availability and ticket conditions vary by route
+        and fare. Logos belong to their respective airlines and do not imply endorsement.
       </p>
       <AirlineLogos class="mt-8" />
     </section>
@@ -107,7 +107,7 @@ const path = `/services/${entry.id}`;
 
   <section class="container-site pb-24" aria-labelledby="more-heading">
     <h2 id="more-heading" class="text-3xl font-semibold">
-      Combine with
+      Continue planning your journey
     </h2>
     <ul class="mt-6 flex flex-wrap gap-2">
       <li>

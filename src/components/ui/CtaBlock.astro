@@ -14,19 +14,21 @@ interface Props {
 }
 const ko = langFromPath(Astro.url.pathname) === 'ko';
 const {
-  title = ko ? '꿈꾸던 스리랑카 여행을 들려주세요.' : 'Tell us your dream trip.',
-  text = ko ? '영업이 아닌, 실제 여행 계획으로 답변 드립니다.' : 'We reply with a plan — not a sales pitch.',
+  title = ko ? '꿈꾸던 스리랑카 여행을 들려주세요.' : 'Plan a journey around what matters to you.',
+  text = ko
+    ? '영업이 아닌, 실제 여행 계획으로 답변 드립니다.'
+    : 'Share your travel dates, interests and preferred pace. Discuss the possibilities with our Sri Lanka team.',
   tone = 'heritage',
   photoName,
 } = Astro.props;
 // Background photo follows the page's tone unless one is given.
 const TONE_PHOTO: Record<string, PhotoName> = {
-  ocean: 'mirissa',
-  tea: 'misty-hills',
-  heritage: 'sigiriya-gardens',
-  wild: 'minneriya',
+  ocean: 'coconut-tree-hill',
+  tea: 'nuwara-eliya-tea',
+  heritage: 'sigiriya-lion-rock',
+  wild: 'elephants-grassland',
 };
-const bg = photo(photoName ?? TONE_PHOTO[tone] ?? 'misty-hills');
+const bg = photo(photoName ?? TONE_PHOTO[tone] ?? 'nuwara-eliya-mist');
 const page = new URL(Astro.url.pathname.replace(/\.html$/, ''), Astro.site);
 ---
 
@@ -40,7 +42,7 @@ const page = new URL(Astro.url.pathname.replace(/\.html$/, ''), Astro.site);
     <p class="reveal mt-4 text-lg text-white/90">{text}</p>
     <div class="reveal mt-8 flex flex-wrap justify-center gap-3">
       <Button href={ko ? '/ko/contact' : '/plan-your-trip'} size="lg">
-        {ko ? '여행 상담' : 'Plan My Trip'}
+        {ko ? '여행 상담' : 'Plan Your Journey'}
       </Button>
       <Button
         href={whatsappLink(ko ? '안녕하세요, 스리랑카 여행 상담을 받고 싶습니다.' : undefined, page)}

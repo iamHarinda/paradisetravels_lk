@@ -1,0 +1,33 @@
+{
+  "baseline": "phase-4-before.json",
+  "trackedInventoryFiles": 305,
+  "changedFiles": [
+    "package-lock.json",
+    "package.json",
+    "public/api/_lead.php",
+    "public/api/trip-builder.php",
+    "src/components/analytics/Analytics.astro",
+    "src/components/analytics/ConsentBanner.astro",
+    "src/components/forms/TripBuilder.astro",
+    "src/lib/analytics.ts",
+    "src/pages/ko/thank-you.astro",
+    "src/pages/privacy.astro",
+    "src/pages/thank-you.astro",
+    "src/scripts/forms.ts"
+  ],
+  "unexpectedChanges": [],
+  "astroStyleBlocksUnchanged": [
+    "src/components/analytics/Analytics.astro",
+    "src/components/analytics/ConsentBanner.astro",
+    "src/components/forms/TripBuilder.astro",
+    "src/pages/ko/thank-you.astro",
+    "src/pages/privacy.astro",
+    "src/pages/thank-you.astro"
+  ],
+  "assetsStylesBrandingDeploymentUnchanged": true,
+  "headUnchanged": "b1dfac8211bb7afb38dc6b48a783800b239fdd06",
+  "exactPixelComparisons": 9,
+  "browserRegressionTestsPassed": 69,
+  "isolatedPhpChecksPassed": 75,
+  "productionConsentChecksPassed": 8
+}

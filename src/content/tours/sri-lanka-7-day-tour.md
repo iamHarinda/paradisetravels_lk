@@ -70,8 +70,10 @@ exclusions:
   - Sri Lanka ETA (apply on the official portal)
 priceNote: Price depends on hotel class, season and group size — ask for a quote.
 reviewed: false
-heroImage: ../../assets/images/photos/ella-train.jpg
-heroAlt: A blue train crossing the Nine Arches Bridge through misty forest near Ella
+heroImage: ../../assets/images/photos/ella-nine-arches.jpg
+heroAlt: A blue train crossing the Nine Arches Bridge in Ella, surrounded by forest
 ---
 
-Every tour is private and can be changed: add days, swap hotels, include flights or a visa, or combine it with an Ayurveda stay. Tell us what you like and we will send a tailored plan.
+Use a week in Sri Lanka to find your own balance of heritage, scenery and relaxation. Discuss the stops you would like to prioritise and the arrangements that suit your group.
+
+[Discuss your travel plans](/plan-your-trip?tour=sri-lanka-7-day-tour). Availability, inclusions and supplier terms are confirmed in your individual proposal.

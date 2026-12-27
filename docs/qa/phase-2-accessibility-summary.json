@@ -1,0 +1,65 @@
+{
+  "accessibility-tour": {
+    "url": "http://127.0.0.1:4322/tours/sri-lanka-7-day-tour",
+    "scores": {
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 69
+    },
+    "failedAccessibilityAudits": []
+  },
+  "accessibility-tours": {
+    "url": "http://127.0.0.1:4322/tours",
+    "scores": {
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 69
+    },
+    "failedAccessibilityAudits": []
+  },
+  "accessibility-visa": {
+    "url": "http://127.0.0.1:4322/services/visa-consultation",
+    "scores": {
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 69
+    },
+    "failedAccessibilityAudits": []
+  },
+  "accessibility-experiences": {
+    "url": "http://127.0.0.1:4322/experiences",
+    "scores": {
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 69
+    },
+    "failedAccessibilityAudits": []
+  },
+  "accessibility-planner": {
+    "url": "http://127.0.0.1:4322/plan-your-trip",
+    "scores": {
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 69
+    },
+    "failedAccessibilityAudits": []
+  },
+  "accessibility-air-ticketing": {
+    "url": "http://127.0.0.1:4322/services/air-ticketing",
+    "scores": {
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 69
+    },
+    "failedAccessibilityAudits": []
+  },
+  "accessibility-experience": {
+    "url": "http://127.0.0.1:4322/experiences/beaches",
+    "scores": {
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 69
+    },
+    "failedAccessibilityAudits": []
+  }
+}

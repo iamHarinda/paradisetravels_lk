@@ -1,0 +1,63 @@
+---
+import BrandBadge from './BrandBadge.astro';
+import { SITE } from '../../lib/site';
+
+// KakaoTalk friend invite supplied by the owner (December 2026). The link opens the KakaoTalk app on phones only, so
+// phones get a button and larger screens get the same link as a QR code to scan (public/kakao-qr.svg).
+interface Props {
+  lang?: 'en' | 'ko';
+  /** "dark" = the panel sits on a navy section. */
+  tone?: 'light' | 'dark';
+  class?: string;
+}
+const { lang = 'en', tone = 'light', class: className } = Astro.props;
+const T =
+  lang === 'ko'
+    ? {
+        title: '카카오톡 친구 추가',
+        scan: '카카오톡 앱으로 QR 코드를 스캔하면 대표 Upul Thabrew를 친구로 추가할 수 있습니다.',
+        tap: '버튼을 누르면 카카오톡에서 대표 Upul Thabrew를 친구로 추가할 수 있습니다.',
+        button: '카카오톡 열기',
+        alt: '카카오톡 친구 추가 QR 코드',
+      }
+    : {
+        title: 'Chat on KakaoTalk',
+        scan: 'Scan the code with the KakaoTalk app to add our Chairman, Upul Thabrew.',
+        tap: 'Tap the button to add our Chairman, Upul Thabrew, in the KakaoTalk app.',
+        button: 'Open KakaoTalk',
+        alt: 'QR code to add Upul Thabrew on KakaoTalk',
+      };
+---
+
+<div
+  id="kakao"
+  class:list={[
+    'flex scroll-mt-28 items-center gap-6 rounded-card p-5 ring-1',
+    tone === 'dark' ? 'bg-gold-500/15 ring-gold-400/50' : 'bg-surface shadow-card ring-line',
+    className,
+  ]}
+>
+  <img
+    src="/kakao-qr.svg"
+    alt={T.alt}
+    width="136"
+    height="136"
+    loading="lazy"
+    class="hidden size-34 shrink-0 rounded-lg bg-white md:block"
+  />
+  <div>
+    <p class="flex items-center gap-2 font-semibold">
+      <BrandBadge name="kakao" class="size-7" /> {T.title}
+    </p>
+    <p class:list={['mt-2 hidden text-sm md:block', tone === 'dark' ? 'text-white/75' : 'text-muted']}>{T.scan}</p>
+    <p class:list={['mt-2 text-sm md:hidden', tone === 'dark' ? 'text-white/75' : 'text-muted']}>{T.tap}</p>
+    <a
+      href={SITE.kakao}
+      rel="noopener"
+      data-track="kakao"
+      class="mt-4 inline-flex min-h-12 items-center rounded-pill bg-[#FEE500] px-6 font-semibold text-[#191919] md:hidden"
+    >
+      {T.button}
+    </a>
+  </div>
+</div>

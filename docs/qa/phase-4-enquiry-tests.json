@@ -1,0 +1,594 @@
+{
+  "php": "8.5.12",
+  "passed": 75,
+  "nativeMailAndCurlDisabled": true,
+  "realSubmissions": 0,
+  "receiptWindowSeconds": 600,
+  "cases": [
+    {
+      "case": "POST success",
+      "status": 200,
+      "mailStubCalls": 2,
+      "curlStubCalls": 1,
+      "fieldErrors": []
+    },
+    {
+      "case": "GET rejected",
+      "status": 405,
+      "mailStubCalls": 0,
+      "curlStubCalls": 0,
+      "fieldErrors": []
+    },
+    {
+      "case": "cross-origin rejected",
+      "status": 403,
+      "mailStubCalls": 0,
+      "curlStubCalls": 0,
+      "fieldErrors": []
+    },
+    {
+      "case": "null origin rejected",
+      "status": 403,
+      "mailStubCalls": 0,
+      "curlStubCalls": 0,
+      "fieldErrors": []
+    },
+    {
+      "case": "hostname suffix spoof rejected",
+      "status": 403,
+      "mailStubCalls": 0,
+      "curlStubCalls": 0,
+      "fieldErrors": []
+    },
+    {
+      "case": "origin credentials rejected",
+      "status": 403,
+      "mailStubCalls": 0,
+      "curlStubCalls": 0,
+      "fieldErrors": []
+    },
+    {
+      "case": "cross-site fetch rejected",
+      "status": 403,
+      "mailStubCalls": 0,
+      "curlStubCalls": 0,
+      "fieldErrors": []
+    },
+    {
+      "case": "cross-origin referer rejected",
+      "status": 403,
+      "mailStubCalls": 0,
+      "curlStubCalls": 0,
+      "fieldErrors": []
+    },
+    {
+      "case": "same origin accepted",
+      "status": 200,
+      "mailStubCalls": 2,
+      "curlStubCalls": 1,
+      "fieldErrors": []
+    },
+    {
+      "case": "www origin accepted",
+      "status": 200,
+      "mailStubCalls": 2,
+      "curlStubCalls": 1,
+      "fieldErrors": []
+    },
+    {
+      "case": "missing origin supported for no-JS",
+      "status": 200,
+      "mailStubCalls": 2,
+      "curlStubCalls": 1,
+      "fieldErrors": []
+    },
+    {
+      "case": "local development origin supported",
+      "status": 200,
+      "mailStubCalls": 2,
+      "curlStubCalls": 0,
+      "fieldErrors": []
+    },
+    {
+      "case": "JSON content type rejected",
+      "status": 415,
+      "mailStubCalls": 0,
+      "curlStubCalls": 0,
+      "fieldErrors": []
+    },
+    {
+      "case": "oversized request rejected",
+      "status": 413,
+      "mailStubCalls": 0,
+      "curlStubCalls": 0,
+      "fieldErrors": []
+    },
+    {
+      "case": "honeypot ignored",
+      "status": 200,
+      "mailStubCalls": 0,
+      "curlStubCalls": 0,
+      "fieldErrors": []
+    },
+    {
+      "case": "missing fields rejected",
+      "status": 422,
+      "mailStubCalls": 0,
+      "curlStubCalls": 1,
+      "fieldErrors": [
+        "name",
+        "email",
+        "message"
+      ]
+    },
+    {
+      "case": "array name rejected",
+      "status": 422,
+      "mailStubCalls": 0,
+      "curlStubCalls": 1,
+      "fieldErrors": [
+        "name"
+      ]
+    },
+    {
+      "case": "overlong name rejected without truncation",
+      "status": 422,
+      "mailStubCalls": 0,
+      "curlStubCalls": 1,
+      "fieldErrors": [
+        "name"
+      ]
+    },
+    {
+      "case": "control character rejected",
+      "status": 422,
+      "mailStubCalls": 0,
+      "curlStubCalls": 1,
+      "fieldErrors": [
+        "name"
+      ]
+    },
+    {
+      "case": "invalid email rejected",
+      "status": 422,
+      "mailStubCalls": 0,
+      "curlStubCalls": 1,
+      "fieldErrors": [
+        "email"
+      ]
+    },
+    {
+      "case": "header injection rejected",
+      "status": 422,
+      "mailStubCalls": 0,
+      "curlStubCalls": 1,
+      "fieldErrors": [
+        "email"
+      ]
+    },
+    {
+      "case": "short message rejected",
+      "status": 422,
+      "mailStubCalls": 0,
+      "curlStubCalls": 1,
+      "fieldErrors": [
+        "message"
+      ]
+    },
+    {
+      "case": "overlong message rejected",
+      "status": 422,
+      "mailStubCalls": 0,
+      "curlStubCalls": 1,
+      "fieldErrors": [
+        "message"
+      ]
+    },
+    {
+      "case": "invalid preferred contact rejected",
+      "status": 422,
+      "mailStubCalls": 0,
+      "curlStubCalls": 1,
+      "fieldErrors": [
+        "preferredContact"
+      ]
+    },
+    {
+      "case": "HTML escaped",
+      "status": 200,
+      "mailStubCalls": 2,
+      "curlStubCalls": 1,
+      "fieldErrors": []
+    },
+    {
+      "case": "missing CAPTCHA token rejected",
+      "status": 400,
+      "mailStubCalls": 0,
+      "curlStubCalls": 0,
+      "fieldErrors": []
+    },
+    {
+      "case": "array CAPTCHA token rejected",
+      "status": 422,
+      "mailStubCalls": 0,
+      "curlStubCalls": 0,
+      "fieldErrors": [
+        "cf-turnstile-response"
+      ]
+    },
+    {
+      "case": "CAPTCHA invalid rejected",
+      "status": 400,
+      "mailStubCalls": 0,
+      "curlStubCalls": 1,
+      "fieldErrors": []
+    },
+    {
+      "case": "CAPTCHA network rejected",
+      "status": 400,
+      "mailStubCalls": 0,
+      "curlStubCalls": 1,
+      "fieldErrors": []
+    },
+    {
+      "case": "CAPTCHA malformed rejected",
+      "status": 400,
+      "mailStubCalls": 0,
+      "curlStubCalls": 1,
+      "fieldErrors": []
+    },
+    {
+      "case": "CAPTCHA wrong-host rejected",
+      "status": 400,
+      "mailStubCalls": 0,
+      "curlStubCalls": 1,
+      "fieldErrors": []
+    },
+    {
+      "case": "CAPTCHA http-error rejected",
+      "status": 400,
+      "mailStubCalls": 0,
+      "curlStubCalls": 1,
+      "fieldErrors": []
+    },
+    {
+      "case": "public missing secret fails closed",
+      "status": 503,
+      "mailStubCalls": 0,
+      "curlStubCalls": 0,
+      "fieldErrors": []
+    },
+    {
+      "case": "broken storage fails safely",
+      "status": 503,
+      "mailStubCalls": 0,
+      "curlStubCalls": 0,
+      "fieldErrors": []
+    },
+    {
+      "case": "staff mail failure",
+      "status": 502,
+      "mailStubCalls": 1,
+      "curlStubCalls": 1,
+      "fieldErrors": []
+    },
+    {
+      "case": "confirmation failure does not fail accepted enquiry",
+      "status": 200,
+      "mailStubCalls": 2,
+      "curlStubCalls": 1,
+      "fieldErrors": []
+    },
+    {
+      "case": "webhook failure remains best effort",
+      "status": 200,
+      "mailStubCalls": 2,
+      "curlStubCalls": 2,
+      "fieldErrors": []
+    },
+    {
+      "case": "Korean redirect",
+      "status": 200,
+      "mailStubCalls": 2,
+      "curlStubCalls": 1,
+      "fieldErrors": []
+    },
+    {
+      "case": "trip minimum supported",
+      "status": 200,
+      "mailStubCalls": 2,
+      "curlStubCalls": 1,
+      "fieldErrors": []
+    },
+    {
+      "case": "trip upper UI limits supported",
+      "status": 200,
+      "mailStubCalls": 2,
+      "curlStubCalls": 1,
+      "fieldErrors": []
+    },
+    {
+      "case": "trip days 0",
+      "status": 422,
+      "mailStubCalls": 0,
+      "curlStubCalls": 1,
+      "fieldErrors": [
+        "days"
+      ]
+    },
+    {
+      "case": "trip days 91",
+      "status": 422,
+      "mailStubCalls": 0,
+      "curlStubCalls": 1,
+      "fieldErrors": [
+        "days"
+      ]
+    },
+    {
+      "case": "trip days 1.5",
+      "status": 422,
+      "mailStubCalls": 0,
+      "curlStubCalls": 1,
+      "fieldErrors": [
+        "days"
+      ]
+    },
+    {
+      "case": "trip adults 0",
+      "status": 422,
+      "mailStubCalls": 0,
+      "curlStubCalls": 1,
+      "fieldErrors": [
+        "adults"
+      ]
+    },
+    {
+      "case": "trip adults 101",
+      "status": 422,
+      "mailStubCalls": 0,
+      "curlStubCalls": 1,
+      "fieldErrors": [
+        "adults"
+      ]
+    },
+    {
+      "case": "trip children -1",
+      "status": 422,
+      "mailStubCalls": 0,
+      "curlStubCalls": 1,
+      "fieldErrors": [
+        "children"
+      ]
+    },
+    {
+      "case": "trip children 51",
+      "status": 422,
+      "mailStubCalls": 0,
+      "curlStubCalls": 1,
+      "fieldErrors": [
+        "children"
+      ]
+    },
+    {
+      "case": "trip startDate 2026-02-30",
+      "status": 422,
+      "mailStubCalls": 0,
+      "curlStubCalls": 1,
+      "fieldErrors": [
+        "startDate"
+      ]
+    },
+    {
+      "case": "trip month Invalid",
+      "status": 422,
+      "mailStubCalls": 0,
+      "curlStubCalls": 1,
+      "fieldErrors": [
+        "month"
+      ]
+    },
+    {
+      "case": "trip occasion Invalid",
+      "status": 422,
+      "mailStubCalls": 0,
+      "curlStubCalls": 1,
+      "fieldErrors": [
+        "occasion"
+      ]
+    },
+    {
+      "case": "trip style Invalid",
+      "status": 422,
+      "mailStubCalls": 0,
+      "curlStubCalls": 1,
+      "fieldErrors": [
+        "style"
+      ]
+    },
+    {
+      "case": "trip hotelClass Invalid",
+      "status": 422,
+      "mailStubCalls": 0,
+      "curlStubCalls": 1,
+      "fieldErrors": [
+        "hotelClass"
+      ]
+    },
+    {
+      "case": "trip transport Invalid",
+      "status": 422,
+      "mailStubCalls": 0,
+      "curlStubCalls": 1,
+      "fieldErrors": [
+        "transport"
+      ]
+    },
+    {
+      "case": "trip needFlights no",
+      "status": 422,
+      "mailStubCalls": 0,
+      "curlStubCalls": 1,
+      "fieldErrors": [
+        "needFlights"
+      ]
+    },
+    {
+      "case": "trip flexible maybe",
+      "status": 422,
+      "mailStubCalls": 0,
+      "curlStubCalls": 1,
+      "fieldErrors": [
+        "flexible"
+      ]
+    },
+    {
+      "case": "nested interests rejected",
+      "status": 422,
+      "mailStubCalls": 0,
+      "curlStubCalls": 1,
+      "fieldErrors": [
+        "interests"
+      ]
+    },
+    {
+      "case": "scalar interests rejected",
+      "status": 422,
+      "mailStubCalls": 0,
+      "curlStubCalls": 1,
+      "fieldErrors": [
+        "interests"
+      ]
+    },
+    {
+      "case": "unknown interest rejected",
+      "status": 422,
+      "mailStubCalls": 0,
+      "curlStubCalls": 1,
+      "fieldErrors": [
+        "interests"
+      ]
+    },
+    {
+      "case": "too many interests rejected",
+      "status": 422,
+      "mailStubCalls": 0,
+      "curlStubCalls": 1,
+      "fieldErrors": [
+        "interests"
+      ]
+    },
+    {
+      "case": "valid calendar and choices",
+      "status": 200,
+      "mailStubCalls": 2,
+      "curlStubCalls": 1,
+      "fieldErrors": []
+    },
+    {
+      "case": "receipt first send",
+      "status": 200,
+      "mailStubCalls": 2,
+      "curlStubCalls": 1,
+      "fieldErrors": []
+    },
+    {
+      "case": "receipt retry sends no email",
+      "status": 200,
+      "mailStubCalls": 0,
+      "curlStubCalls": 1,
+      "fieldErrors": []
+    },
+    {
+      "case": "receipt at 599 seconds still duplicate",
+      "status": 200,
+      "mailStubCalls": 0,
+      "curlStubCalls": 1,
+      "fieldErrors": []
+    },
+    {
+      "case": "receipt at 600 seconds expires",
+      "status": 200,
+      "mailStubCalls": 2,
+      "curlStubCalls": 1,
+      "fieldErrors": []
+    },
+    {
+      "case": "failed mail receipt",
+      "status": 502,
+      "mailStubCalls": 1,
+      "curlStubCalls": 1,
+      "fieldErrors": []
+    },
+    {
+      "case": "known failure can retry safely",
+      "status": 200,
+      "mailStubCalls": 2,
+      "curlStubCalls": 1,
+      "fieldErrors": []
+    },
+    {
+      "case": "transport exception stays private",
+      "status": 503,
+      "mailStubCalls": 1,
+      "curlStubCalls": 1,
+      "fieldErrors": []
+    },
+    {
+      "case": "uncertain receipt blocks unsafe retry",
+      "status": 409,
+      "mailStubCalls": 0,
+      "curlStubCalls": 1,
+      "fieldErrors": []
+    },
+    {
+      "case": "concurrent duplicate sends exactly once",
+      "status": 200,
+      "mailStubCalls": 2
+    },
+    {
+      "case": "parallel rate limit allows exactly five",
+      "statuses": [
+        200,
+        200,
+        200,
+        200,
+        200,
+        429
+      ]
+    },
+    {
+      "case": "untrusted CF header cannot bypass rate limit",
+      "status": 429,
+      "mailStubCalls": 0,
+      "curlStubCalls": 0,
+      "fieldErrors": []
+    },
+    {
+      "case": "verified Cloudflare proxy uses visitor IP",
+      "status": 200,
+      "mailStubCalls": 2,
+      "curlStubCalls": 1,
+      "fieldErrors": []
+    },
+    {
+      "case": "explicit proxy override supported",
+      "status": 200,
+      "mailStubCalls": 2,
+      "curlStubCalls": 1,
+      "fieldErrors": []
+    },
+    {
+      "case": "expired receipts cleaned on next request",
+      "status": 200,
+      "mailStubCalls": 2,
+      "curlStubCalls": 1,
+      "fieldErrors": []
+    },
+    {
+      "case": "receipts contain hashes/state/time only; expired records reaped",
+      "remainingRecords": 1
+    }
+  ],
+  "sourceSha256": "6ed71b5e6865ac530b5b544f582fc2cbe9931be4923ac04e7ce4f0baea6c4e75"
+}

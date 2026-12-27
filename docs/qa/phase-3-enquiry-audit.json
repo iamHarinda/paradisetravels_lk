@@ -1,0 +1,265 @@
+{
+  "php": "8.5.12",
+  "nativeMailAndCurlDisabled": true,
+  "realSubmissions": 0,
+  "sourceSha256": "e0ca58de28d81a0e13b234b4f049bb1ea43573e532ce687ef92dc5aa271caa60",
+  "cases": [
+    {
+      "case": "GET rejected",
+      "status": 405,
+      "ok": false,
+      "mailStubCalls": 0,
+      "curlStubCalls": 0,
+      "fieldErrors": [],
+      "deprecations": []
+    },
+    {
+      "case": "honeypot ignored without sending",
+      "status": 200,
+      "ok": true,
+      "mailStubCalls": 0,
+      "curlStubCalls": 0,
+      "fieldErrors": [],
+      "deprecations": []
+    },
+    {
+      "case": "required fields rejected",
+      "status": 422,
+      "ok": false,
+      "mailStubCalls": 0,
+      "curlStubCalls": 0,
+      "fieldErrors": [
+        "name",
+        "email",
+        "message"
+      ],
+      "deprecations": []
+    },
+    {
+      "case": "invalid email rejected",
+      "status": 422,
+      "ok": false,
+      "mailStubCalls": 0,
+      "curlStubCalls": 0,
+      "fieldErrors": [
+        "email"
+      ],
+      "deprecations": []
+    },
+    {
+      "case": "short message rejected",
+      "status": 422,
+      "ok": false,
+      "mailStubCalls": 0,
+      "curlStubCalls": 0,
+      "fieldErrors": [
+        "message"
+      ],
+      "deprecations": []
+    },
+    {
+      "case": "header-injection email rejected",
+      "status": 422,
+      "ok": false,
+      "mailStubCalls": 0,
+      "curlStubCalls": 0,
+      "fieldErrors": [
+        "email"
+      ],
+      "deprecations": []
+    },
+    {
+      "case": "array name rejected",
+      "status": 422,
+      "ok": false,
+      "mailStubCalls": 0,
+      "curlStubCalls": 0,
+      "fieldErrors": [
+        "name"
+      ],
+      "deprecations": []
+    },
+    {
+      "case": "HTML text escaped in notifications",
+      "status": 200,
+      "ok": true,
+      "mailStubCalls": 2,
+      "curlStubCalls": 0,
+      "fieldErrors": [],
+      "deprecations": []
+    },
+    {
+      "case": "missing Turnstile token rejected when configured",
+      "status": 400,
+      "ok": false,
+      "mailStubCalls": 0,
+      "curlStubCalls": 0,
+      "fieldErrors": [],
+      "deprecations": []
+    },
+    {
+      "case": "invalid Turnstile response rejected",
+      "status": 400,
+      "ok": false,
+      "mailStubCalls": 0,
+      "curlStubCalls": 1,
+      "fieldErrors": [],
+      "deprecations": [
+        "curl_close deprecated on PHP 8.5"
+      ]
+    },
+    {
+      "case": "Turnstile network failure rejected",
+      "status": 400,
+      "ok": false,
+      "mailStubCalls": 0,
+      "curlStubCalls": 1,
+      "fieldErrors": [],
+      "deprecations": [
+        "curl_close deprecated on PHP 8.5"
+      ]
+    },
+    {
+      "case": "synthetic Turnstile success accepted",
+      "status": 200,
+      "ok": true,
+      "mailStubCalls": 2,
+      "curlStubCalls": 1,
+      "fieldErrors": [],
+      "deprecations": [
+        "curl_close deprecated on PHP 8.5"
+      ]
+    },
+    {
+      "case": "empty Turnstile secret bypasses verification",
+      "status": 200,
+      "ok": true,
+      "mailStubCalls": 2,
+      "curlStubCalls": 0,
+      "fieldErrors": [],
+      "deprecations": []
+    },
+    {
+      "case": "wrong Turnstile hostname is not checked",
+      "status": 200,
+      "ok": true,
+      "mailStubCalls": 2,
+      "curlStubCalls": 1,
+      "fieldErrors": [],
+      "deprecations": [
+        "curl_close deprecated on PHP 8.5"
+      ]
+    },
+    {
+      "case": "staff mail failure returns error",
+      "status": 502,
+      "ok": false,
+      "mailStubCalls": 1,
+      "curlStubCalls": 0,
+      "fieldErrors": [],
+      "deprecations": []
+    },
+    {
+      "case": "traveller confirmation failure still returns success",
+      "status": 200,
+      "ok": true,
+      "mailStubCalls": 2,
+      "curlStubCalls": 0,
+      "fieldErrors": [],
+      "deprecations": []
+    },
+    {
+      "case": "webhook failure still returns success",
+      "status": 200,
+      "ok": true,
+      "mailStubCalls": 2,
+      "curlStubCalls": 1,
+      "fieldErrors": [],
+      "deprecations": [
+        "curl_close deprecated on PHP 8.5"
+      ]
+    },
+    {
+      "case": "cross-origin submission is not rejected",
+      "status": 200,
+      "ok": true,
+      "mailStubCalls": 2,
+      "curlStubCalls": 0,
+      "fieldErrors": [],
+      "deprecations": []
+    },
+    {
+      "case": "trip details lack semantic range validation",
+      "status": 200,
+      "ok": true,
+      "mailStubCalls": 2,
+      "curlStubCalls": 0,
+      "fieldErrors": [],
+      "deprecations": []
+    },
+    {
+      "case": "rate-limit attempt 1",
+      "status": 200,
+      "ok": true,
+      "mailStubCalls": 2,
+      "curlStubCalls": 0,
+      "fieldErrors": [],
+      "deprecations": []
+    },
+    {
+      "case": "rate-limit attempt 2",
+      "status": 200,
+      "ok": true,
+      "mailStubCalls": 2,
+      "curlStubCalls": 0,
+      "fieldErrors": [],
+      "deprecations": []
+    },
+    {
+      "case": "rate-limit attempt 3",
+      "status": 200,
+      "ok": true,
+      "mailStubCalls": 2,
+      "curlStubCalls": 0,
+      "fieldErrors": [],
+      "deprecations": []
+    },
+    {
+      "case": "rate-limit attempt 4",
+      "status": 200,
+      "ok": true,
+      "mailStubCalls": 2,
+      "curlStubCalls": 0,
+      "fieldErrors": [],
+      "deprecations": []
+    },
+    {
+      "case": "rate-limit attempt 5",
+      "status": 200,
+      "ok": true,
+      "mailStubCalls": 2,
+      "curlStubCalls": 0,
+      "fieldErrors": [],
+      "deprecations": []
+    },
+    {
+      "case": "rate-limit attempt 6",
+      "status": 429,
+      "ok": false,
+      "mailStubCalls": 0,
+      "curlStubCalls": 0,
+      "fieldErrors": [],
+      "deprecations": []
+    },
+    {
+      "case": "untrusted Cloudflare-IP header changes rate bucket",
+      "status": 200,
+      "ok": true,
+      "mailStubCalls": 2,
+      "curlStubCalls": 0,
+      "fieldErrors": [],
+      "deprecations": []
+    }
+  ],
+  "passed": 26
+}

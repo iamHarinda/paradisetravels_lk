@@ -9,14 +9,14 @@ const ko = langFromPath(Astro.url.pathname) === 'ko';
 const T = ko
   ? {
       label: '쿠키 설정',
-      text: '사이트 개선을 위해 Google Analytics와 Microsoft Clarity 쿠키를 사용해도 될까요? 동의하지 않아도 사이트는 그대로 이용할 수 있습니다.',
+      text: '사이트 개선을 위해 Google Analytics, Microsoft Clarity, Ahrefs 쿠키를 사용해도 될까요? 동의하지 않아도 사이트는 그대로 이용할 수 있습니다.',
       more: '개인정보 처리방침',
       yes: '동의',
       no: '거부',
     }
   : {
       label: 'Cookie choice',
-      text: 'May we use Google Analytics and Microsoft Clarity cookies to understand how the site is used and improve it? The site works the same either way.',
+      text: 'May we use Google Analytics, Microsoft Clarity and Ahrefs analytics to understand how the site is used and improve it? The site works the same either way.',
       more: 'Privacy policy',
       yes: 'Accept',
       no: 'Decline',
@@ -93,7 +93,7 @@ const T = ko
   document.querySelectorAll('[data-consent-reopen]').forEach((a) =>
     a.addEventListener('click', (e) => {
       e.preventDefault();
-      document.documentElement.dataset.consent = 'unset';
+      (window as unknown as { ptConsentOpen?: () => void }).ptConsentOpen?.();
     }),
   );
 </script>

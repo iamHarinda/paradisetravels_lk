@@ -1,0 +1,53 @@
+---
+import { SIGNATURE_EXPERIENCES } from '../../data/travel-offers';
+import { photo } from '../../lib/photos';
+import Media from '../ui/Media.astro';
+import SectionHeading from '../ui/SectionHeading.astro';
+---
+
+<section class="container-site pb-16 sm:pb-20" aria-labelledby="signature-heading">
+  <SectionHeading
+    eyebrow="Signature experiences"
+    title="An island of possibilities. *A journey that’s yours.*"
+    id="signature-heading"
+  />
+  <div class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-6">
+    {SIGNATURE_EXPERIENCES.map((experience, i) => {
+      const image = photo(experience.photo);
+      return (
+        <article
+          class:list={[
+            'group relative overflow-hidden rounded-media bg-surface ring-1 ring-line',
+            i < 2 ? 'lg:col-span-3' : 'lg:col-span-2',
+          ]}
+        >
+          <div class="aspect-[16/9] overflow-hidden">
+            <Media
+              image={image.image}
+              alt={image.alt}
+              sizes={
+                i < 2
+                  ? '(min-width: 1024px) 46vw, (min-width: 640px) 45vw, 92vw'
+                  : '(min-width: 1024px) 30vw, (min-width: 640px) 45vw, 92vw'
+              }
+            />
+          </div>
+          <div class="p-6">
+            <h3 class="text-2xl">
+              <a
+                href={experience.href}
+                class="after:absolute after:inset-0 after:rounded-media after:focus-visible:outline-3 after:focus-visible:outline-focus"
+              >
+                {experience.title}
+              </a>
+            </h3>
+            <p class="mt-3 text-sm text-muted">{experience.text}</p>
+            <span class="mt-5 inline-block text-sm font-semibold text-primary" aria-hidden="true">
+              Discover the possibilities →
+            </span>
+          </div>
+        </article>
+      );
+    })}
+  </div>
+</section>

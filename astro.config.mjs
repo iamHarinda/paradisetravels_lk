@@ -33,8 +33,31 @@ const DATED = Object.fromEntries(
       .filter(([, d]) => d && d > SITE_REBUILT);
   }),
 );
+const UPGRADED_PAGES = new Set([
+  '/',
+  '/about',
+  '/services',
+  '/leadership/upul-thabrew',
+  '/partnerships/south-korea',
+  '/destinations',
+  '/destinations/bentota',
+  '/photo-credits',
+  '/contact',
+  '/plan-your-trip',
+  '/services/air-ticketing',
+  '/services/visa-consultation',
+  '/experiences',
+  '/experiences/beaches',
+  '/experiences/scenic-train-journeys',
+  '/tours',
+]);
 /** @param {string} url */
-const lastmod = (url) => DATED[new URL(url).pathname] ?? SITE_REBUILT;
+const lastmod = (url) => {
+  const path = new URL(url).pathname;
+  return UPGRADED_PAGES.has(path) || /^\/(destinations|experiences|tours)\/[^/]+$/.test(path)
+    ? '2026-11-09'
+    : (DATED[path] ?? SITE_REBUILT);
+};
 
 /**
  * Writes dist/.htaccess (clean URLs, 301 redirects, caching, security headers) + dist/_astro/.htaccess.

@@ -2,78 +2,148 @@
 import PageLayout from '../layouts/PageLayout.astro';
 import PageHero from '../components/ui/PageHero.astro';
 import CtaBlock from '../components/ui/CtaBlock.astro';
-import Icon from '../components/ui/Icon.astro';
+import LeaderCard from '../components/ui/LeaderCard.astro';
+import LicenceRegistrations from '../components/ui/LicenceRegistrations.astro';
+import Button from '../components/ui/Button.astro';
 import { SITE } from '../lib/site';
 import { photo } from '../lib/photos';
-import LeaderCard from '../components/ui/LeaderCard.astro';
-import { getEntries } from '../lib/content';
-
-const hero = photo('colombo-fort');
-
+import { PLANNING_STEPS } from '../data/travel-offers';
+const hero = photo('kandy-colonial');
 const values = [
-  {
-    title: 'Honest advice',
-    text: 'We tell you about the monsoon, the traffic and the crowds — not just the highlights.',
-  },
-  { title: 'One team', text: 'From the flight to the farewell, the same people look after you.' },
-  { title: 'Local roots', text: `Based in Nugegoda, Colombo, since ${SITE.foundingYear}.` },
-  { title: 'Korean spoken', text: 'Our Chairman speaks Korean fluently — 30+ years of experience with Korea.' },
+  ['Customer care', 'Listen first, then shape the journey around the traveller.'],
+  ['Trust & integrity', 'Explain options, inclusions and conditions clearly.'],
+  ['Professionalism', 'Give the practical details the attention they deserve.'],
+  ['Reliability', 'Coordinate carefully and communicate as plans develop.'],
+  ['Partnership', 'Build relationships through understanding and shared priorities.'],
+  ['Local pride', 'Share Sri Lanka’s places, traditions and hospitality with care.'],
+  ['Responsible tourism', 'Respect communities, wildlife and the places we visit.'],
 ];
-const leader = (await getEntries('team')).find((t) => t.data.order === 1);
 ---
 
 <PageLayout
-  title={`About Paradise Travels | Colombo Since ${SITE.foundingYear}`}
-  description={`Paradise Travels (Pvt) Ltd is a family-run travel agency in Nugegoda, Colombo, arranging Sri Lanka tours, visas and air tickets since ${SITE.foundingYear}.`}
+  title="About Paradise Travels | Sri Lanka & Beyond"
+  description="Discover the people and approach behind Paradise Travels: personalised Sri Lanka journeys, careful coordination and an international tourism outlook."
   breadcrumbs={[{ name: 'About', href: '/about' }]}
 >
   <PageHero
-    eyebrow="About us"
-    title={`Arranging travel from Colombo *since ${SITE.foundingYear}.*`}
-    intro="Paradise Travels started as an air-ticketing agency and grew into a full travel partner: tailor-made Sri Lanka tours, visa consultation and air tickets — still run personally from our office in Nugegoda."
-    tone="heritage"
+    eyebrow="About Paradise Travels"
+    title="Rooted in Sri Lanka. *Connected to the World.*"
+    intro="A local perspective, a personal approach and an international outlook. We travel the world."
     image={hero.image}
     imageAlt={hero.alt}
   />
-
-  <section class="container-site grid gap-12 pb-16 lg:grid-cols-[2fr_1fr]">
-    <div class="prose">
-      <h2>Our story</h2>
-      <p>
-        {SITE.legalName} was established in {SITE.foundingYear}. For many years our work focused on international air
-        tickets and consolidator fares from Sri Lanka to Asia, the Middle East, Europe, Africa, the Americas and the
-        South Pacific — for families, groups and workers travelling overseas.
-      </p>
-      <p>
-        Over time our clients asked us for more: hotels, transport, guides, visas, events. Today we look after
-        travellers coming to Sri Lanka as well as Sri Lankans travelling abroad — with the same team handling every part
-        of the journey.
-      </p>
-      <h3>The Korea connection</h3>
-      <p>
-        Our Chairman and Managing Director, {leader?.data.name ?? 'our founder'}, has more than 30 years of experience
-        with Korea and speaks Korean fluently. Korea is our leading market today, and Korean travellers can plan their
-        trip with us in their own language — by KakaoTalk, WhatsApp, phone or email.
+  <section class="container-site grid gap-10 pb-16 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16" aria-labelledby="who-heading">
+    <div>
+      <p class="eyebrow">Who we are</p>
+      <h2 id="who-heading" class="mt-4 text-h2">
+        Travel brings us together.
+      </h2>
+      <p class="mt-5 text-sm text-muted">
+        {SITE.legalName}
+        <br />
+        Nugegoda, Colombo · Established {SITE.foundingYear}
       </p>
     </div>
-    <aside class="space-y-4">
-      {values.map((v) => (
-        <div class="rounded-card bg-surface p-5 ring-1 ring-line shadow-card">
-          <h3 class="flex items-center gap-2 text-lg font-semibold">
-            <Icon name="check" class="size-4 text-ocean-500 dark:text-lagoon-300" /> {v.title}
-          </h3>
-          <p class="mt-1 text-sm text-muted">{v.text}</p>
+    <div class="prose">
+      <p>
+        Paradise Travels Private Limited brings together a passion for travel, an appreciation of Sri Lanka’s
+        extraordinary diversity and an international outlook shaped by meaningful business relationships.
+      </p>
+      <p>
+        From cultural discoveries and scenic escapes to carefully coordinated travel arrangements, our focus is on
+        making every journey clearer, more comfortable and more rewarding.
+      </p>
+      <p>
+        With a particular interest in strengthening tourism connections between Sri Lanka and South Korea, we look
+        beyond individual journeys to the long-term relationships that help people, businesses and destinations connect.
+      </p>
+    </div>
+  </section>
+  <section class="bg-band py-16" aria-labelledby="approach-heading">
+    <div class="container-site">
+      <p class="eyebrow">Our approach</p>
+      <h2 id="approach-heading" class="mt-4 text-h2">
+        Listen. Plan. Coordinate.
+      </h2>
+      <p class="mt-5 max-w-[65ch] text-lg text-muted">
+        Good travel planning is a conversation. We help you explore the options, understand the practical details and
+        decide what belongs in your journey.
+      </p>
+      <ol class="mt-8 grid gap-6 md:grid-cols-3">
+        {PLANNING_STEPS.map((step, i) => (
+          <li class="rounded-card bg-surface p-6 ring-1 ring-line">
+            <p class="text-sm font-semibold text-gold-700 dark:text-gold-400">0{i + 1}</p>
+            <h3 class="mt-3 text-2xl">{step.title}</h3>
+            <p class="mt-3 text-sm text-muted">{step.text}</p>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+  <section class="container-site grid gap-10 py-16 lg:grid-cols-2 lg:gap-16">
+    <div>
+      <p class="eyebrow">Our vision</p>
+      <h2 class="mt-4 text-3xl">Journeys with a wider purpose.</h2>
+      <p class="mt-4 text-muted">
+        To become a trusted international travel partner connecting Sri Lanka, South Korea and destinations around the
+        world through meaningful travel experiences and lasting relationships.
+      </p>
+    </div>
+    <div>
+      <p class="eyebrow">Our mission</p>
+      <h2 class="mt-4 text-3xl">Care in every arrangement.</h2>
+      <p class="mt-4 text-muted">
+        To coordinate enjoyable, reliable and well-organised travel experiences through customer-focused service, local
+        knowledge, international cooperation and responsible business partnerships.
+      </p>
+    </div>
+  </section>
+  <section class="container-site pb-16" aria-labelledby="values-heading">
+    <p class="eyebrow">Our values</p>
+    <h2 id="values-heading" class="mt-4 text-h2">
+      The principles behind the planning.
+    </h2>
+    <dl class="mt-8 grid gap-x-10 gap-y-6 sm:grid-cols-2 lg:grid-cols-3">
+      {values.map(([title, text]) => (
+        <div class="border-t border-line pt-5">
+          <dt class="text-lg font-semibold">{title}</dt>
+          <dd class="mt-2 text-sm text-muted">{text}</dd>
         </div>
       ))}
-    </aside>
+    </dl>
   </section>
-
-  <section class="container-site pb-24" aria-labelledby="team-heading">
-    <h2 id="team-heading" class="text-h2">
-      Leadership
+  <section class="bg-band py-16">
+    <div class="container-site grid gap-8 lg:grid-cols-2 lg:gap-16">
+      <div>
+        <p class="eyebrow">Our international outlook</p>
+        <h2 class="mt-4 text-h2">Relationships that reach beyond the itinerary.</h2>
+      </div>
+      <div>
+        <p class="text-lg text-muted">
+          Travel professionals need a clear point of contact who understands both the visitor’s expectations and the
+          destination. Our Sri Lanka–South Korea focus brings that conversation into our tourism planning and
+          partnership discussions.
+        </p>
+        <p class="mt-4 text-muted">
+          Cooperation begins with an agreed purpose, a realistic scope and the right service-provider arrangements. Each
+          proposal is considered individually.
+        </p>
+        <Button href="/partnerships/south-korea" variant="secondary" class="mt-6">
+          Explore International Partnerships
+        </Button>
+      </div>
+    </div>
+  </section>
+  <LicenceRegistrations />
+  <section class="container-site py-16" aria-labelledby="team-heading">
+    <p class="eyebrow">Meet our leadership</p>
+    <h2 id="team-heading" class="mt-4 text-h2">
+      A personal perspective on connection.
     </h2>
-    <LeaderCard class="mt-8 max-w-3xl" />
+    <LeaderCard class="mt-8 max-w-4xl" />
   </section>
-
-  <CtaBlock />
+  <CtaBlock
+    title="Let’s shape your Sri Lanka journey."
+    text="Tell us what you would like to experience, and the kind of travel support you need."
+  />
 </PageLayout>

@@ -5,7 +5,7 @@ import { SITE, whatsappLink } from '../../lib/site';
 import { langFromPath } from '../../lib/i18n';
 
 // Desktop floating contact (docs/04 §5.10): one button expanding to WhatsApp / KakaoTalk / Email / Call.
-// Pure <details> — no third-party script. KakaoTalk links to the phone number until the Channel URL exists.
+// Pure <details> — no third-party script. KakaoTalk goes to the QR code on the contact page.
 const page = new URL(Astro.url.pathname, Astro.site);
 const ko = langFromPath(Astro.url.pathname) === 'ko';
 ---
@@ -29,11 +29,11 @@ const ko = langFromPath(Astro.url.pathname) === 'ko';
     </li>
     <li>
       <a
-        href={`tel:${SITE.phoneE164}`}
+        href={ko ? '/ko/contact#kakao' : '/contact#kakao'}
         class="flex items-center gap-3 rounded-lg px-3 py-3 hover:bg-sky-100 dark:hover:bg-white/5"
         data-track="kakao"
       >
-        <BrandBadge name="kakao" class="size-7" /> {ko ? '카카오톡' : 'KakaoTalk'}: {SITE.phone}
+        <BrandBadge name="kakao" class="size-7" /> {ko ? '카카오톡' : 'KakaoTalk'}
       </a>
     </li>
     <li>

@@ -6,6 +6,9 @@
 
 declare(strict_types=1);
 
+// API failures must never expose PHP warnings, filesystem paths or configuration values.
+ini_set('display_errors', '0');
+
 const SITE_NAME = 'Paradise Travels';
 const LEGAL_NAME = 'Paradise Travels (Pvt) Ltd';
 const SITE_PHONE = '+94 77 393 9989';
@@ -23,6 +26,7 @@ function pt_config(): array
         'mail_from_name' => SITE_NAME,
         'turnstile_secret' => '',
         'lead_webhook_url' => '',
+        'trusted_proxy_cidrs' => null,
     ];
     // Preferred: one level above public_html. Fallback for hosts whose open_basedir stops PHP reading there:
     // public_html/api/paradise-config.php (blocked from the web by .htaccess, and it prints nothing if run).
@@ -60,6 +64,7 @@ function pt_respond(int $status, array $json, ?string $redirect = null, string $
 {
     http_response_code($status);
     header('Cache-Control: no-store');
+    header('X-Content-Type-Options: nosniff');
     if (pt_wants_json()) {
         header('Content-Type: application/json; charset=utf-8');
         echo json_encode($json, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
@@ -91,15 +96,129 @@ function pt_success(string $kind, string $lang): never
     pt_respond(200, ['ok' => true, 'redirect' => $location], $location);
 }
 
-/** 5 submissions / 10 minutes / IP, stored in the temp dir (shared hosting has no shared memory). */
+/** Only trust a visitor-IP header when the connecting peer is a verified proxy. */
+function pt_in_cidr(string $ip, string $cidr): bool
+{
+    $parts = explode('/', $cidr, 2);
+    $address = @inet_pton($ip); $network = @inet_pton($parts[0]);
+    if ($address === false || $network === false || strlen($address) !== strlen($network)) return false;
+    if (isset($parts[1]) && !ctype_digit($parts[1])) return false;
+    $bits = isset($parts[1]) && ctype_digit($parts[1]) ? (int) $parts[1] : strlen($network) * 8;
+    if ($bits < 0 || $bits > strlen($network) * 8) return false;
+    $whole = intdiv($bits, 8); $remaining = $bits % 8;
+    return substr($address, 0, $whole) === substr($network, 0, $whole)
+        && (!$remaining || ((ord($address[$whole]) ^ ord($network[$whole])) & (255 << (8 - $remaining))) === 0);
+}
+
+function pt_client_ip(): string
+{
+    $peer = $_SERVER['REMOTE_ADDR'] ?? '';
+    if (!filter_var($peer, FILTER_VALIDATE_IP)) throw new RuntimeException('Invalid client address');
+    // https://www.cloudflare.com/ips-v4 and /ips-v6, checked 9 November 2026.
+    // No runtime IP-list service is called.
+    $cloudflare = ['173.245.48.0/20','103.21.244.0/22','103.22.200.0/22','103.31.4.0/22','141.101.64.0/18','108.162.192.0/18','190.93.240.0/20','188.114.96.0/20','197.234.240.0/22','198.41.128.0/17','162.158.0.0/15','104.16.0.0/13','104.24.0.0/14','172.64.0.0/13','131.0.72.0/22','2400:cb00::/32','2606:4700::/32','2803:f800::/32','2405:b500::/32','2405:8100::/32','2a06:98c0::/29','2c0f:f248::/32'];
+    $trusted = pt_config()['trusted_proxy_cidrs'] ?? $cloudflare;
+    if (!is_array($trusted)) throw new RuntimeException('Invalid proxy configuration');
+    $visitor = $_SERVER['HTTP_CF_CONNECTING_IP'] ?? '';
+    if (filter_var($visitor, FILTER_VALIDATE_IP)) foreach ($trusted as $range) {
+        if (is_string($range) && pt_in_cidr($peer, $range)) return $visitor;
+    }
+    return $peer;
+}
+
+function pt_local_request(): bool
+{
+    $host = strtolower(trim((string) (parse_url('http://' . ($_SERVER['HTTP_HOST'] ?? ''), PHP_URL_HOST) ?? ''), '[]'));
+    return in_array($_SERVER['REMOTE_ADDR'] ?? '', ['127.0.0.1','::1'], true) && in_array($host, ['localhost','127.0.0.1','::1'], true);
+}
+
+function pt_allowed_origin(string $url): bool
+{
+    $parts = parse_url($url);
+    if (!$parts || isset($parts['user']) || isset($parts['pass'])) return false;
+    $host = strtolower($parts['host'] ?? ''); $scheme = strtolower($parts['scheme'] ?? '');
+    if ($scheme === 'https' && in_array($host, ['paradisetravels.lk','www.paradisetravels.lk'], true) && (!isset($parts['port']) || $parts['port'] === 443)) return true;
+    return pt_local_request() && $scheme === 'http' && in_array(trim($host,'[]'), ['localhost','127.0.0.1','::1'], true);
+}
+
+function pt_request_guard(): void
+{
+    if (($_SERVER['REQUEST_METHOD'] ?? '') !== 'POST') { header('Allow: POST'); pt_error(405, 'Please use the form on our website.'); }
+    if ((int) ($_SERVER['CONTENT_LENGTH'] ?? 0) > 65536) pt_error(413, 'The request is too large. Please shorten your message.');
+    $type = strtolower(explode(';', $_SERVER['CONTENT_TYPE'] ?? 'application/x-www-form-urlencoded')[0]);
+    if (!in_array($type, ['application/x-www-form-urlencoded','multipart/form-data'], true)) pt_error(415, 'Please use the form on our website.');
+    $origin = $_SERVER['HTTP_ORIGIN'] ?? null;
+    $referer = $_SERVER['HTTP_REFERER'] ?? null;
+    if (($_SERVER['HTTP_SEC_FETCH_SITE'] ?? '') === 'cross-site' || ($origin !== null && !pt_allowed_origin($origin)) || ($origin === null && $referer !== null && !pt_allowed_origin($referer))) pt_error(403, 'Please use the form on our website.');
+    // Missing Origin/Referer remains valid for privacy tools and non-JavaScript forms; Turnstile still applies.
+}
+
+/** Same five submissions / ten-minute window, with one exclusive read/check/write lock. */
 function pt_rate_limited(string $ip, int $limit = 5, int $window = 600): bool
 {
     $file = sys_get_temp_dir() . '/pt-rate-' . hash('sha256', $ip);
-    $now = time();
-    $hits = is_file($file) ? array_filter(array_map('intval', explode(',', (string) file_get_contents($file))), fn ($t) => $now - $t < $window) : [];
-    $hits[] = $now;
-    @file_put_contents($file, implode(',', $hits), LOCK_EX);
-    return count($hits) > $limit;
+    $handle = @fopen($file, 'c+');
+    if (!$handle || !flock($handle, LOCK_EX)) throw new RuntimeException('Rate storage unavailable');
+    try {
+        @chmod($file, 0600);
+        $now = time();
+        $hits = array_values(array_filter(array_map('intval', explode(',', (string) stream_get_contents($handle))), fn($t) => $t <= $now && $now - $t < $window));
+        $hits[] = $now; $limited = count($hits) > $limit;
+        $text = implode(',', array_slice($hits, -($limit + 1)));
+        rewind($handle);
+        if (!ftruncate($handle, 0) || fwrite($handle, $text) !== strlen($text) || !fflush($handle)) throw new RuntimeException('Rate storage unavailable');
+        return $limited;
+    } finally { flock($handle, LOCK_UN); fclose($handle); }
+}
+
+/** Remove only expired, unlocked receipt records. Idle files are reaped on subsequent request cleanup. */
+function pt_receipt_cleanup(): void
+{
+    foreach (glob(sys_get_temp_dir() . '/pt-paradise-receipt-*') ?: [] as $file) {
+        $handle = @fopen($file, 'r+');
+        if (!$handle) continue;
+        if (flock($handle, LOCK_EX | LOCK_NB)) {
+            $parts = explode(',', (string) fgets($handle, 64));
+            if (count($parts) === 2 && ctype_digit(trim($parts[1])) && time() - (int) $parts[1] >= 600) @unlink($file);
+            flock($handle, LOCK_UN);
+        }
+        fclose($handle);
+    }
+}
+
+/** Payload-HMAC filename + P/S/F state and timestamp only. No lead content/contact data is stored. */
+function pt_receipt_begin(string $kind, array $data): array
+{
+    foreach (['page','utm_source','utm_medium','utm_campaign'] as $name) unset($data[$name]);
+    if (isset($data['interests']) && is_array($data['interests'])) sort($data['interests']);
+    ksort($data);
+    $key = pt_config()['turnstile_secret'];
+    if ($key === '' && !pt_local_request()) throw new RuntimeException('Missing verification configuration');
+    $digest = hash_hmac('sha256', $kind . json_encode($data, JSON_THROW_ON_ERROR | JSON_UNESCAPED_UNICODE), $key ?: 'local-only-no-live-delivery');
+    $file = sys_get_temp_dir() . '/pt-paradise-receipt-' . $digest;
+    $handle = @fopen($file, 'c+');
+    if (!$handle) throw new RuntimeException('Receipt storage unavailable');
+    if (!flock($handle, LOCK_EX | LOCK_NB)) { fclose($handle); header('Retry-After: 2'); pt_error(409, 'Your request is being processed. Please wait before trying again.'); }
+    // Cleanup may have unlinked a file opened just before its lock was acquired. Never send on a stale inode.
+    clearstatcache(true, $file);
+    if (@fileinode($file) !== fstat($handle)['ino']) { flock($handle, LOCK_UN); fclose($handle); throw new RuntimeException('Receipt changed during cleanup'); }
+    @chmod($file, 0600);
+    $parts = explode(',', (string) stream_get_contents($handle));
+    if (count($parts) === 2 && ctype_digit($parts[1]) && time() - (int) $parts[1] < 600) {
+        if ($parts[0] === 'S') return [$handle, true];
+        if ($parts[0] === 'P') { flock($handle, LOCK_UN); fclose($handle); pt_error(409, 'We cannot confirm the status of your earlier request. Please contact us before resubmitting.'); }
+    }
+    $record = 'P,' . time(); rewind($handle);
+    if (!ftruncate($handle, 0) || fwrite($handle, $record) !== strlen($record) || !fflush($handle)) { flock($handle, LOCK_UN); fclose($handle); throw new RuntimeException('Receipt storage unavailable'); }
+    return [$handle, false];
+}
+
+function pt_receipt_finish($handle, bool $sent): void
+{
+    rewind($handle);
+    // A failed/uncertain status write leaves P intact, preventing an unsafe duplicate retry.
+    $ok = fwrite($handle, $sent ? 'S' : 'F') === 1;
+    if (!$ok || !fflush($handle)) throw new RuntimeException('Receipt update unavailable');
 }
 
 function pt_post(string $url, array|string $body, array $headers = []): ?string
@@ -113,18 +232,21 @@ function pt_post(string $url, array|string $body, array $headers = []): ?string
         CURLOPT_HTTPHEADER => $headers,
     ]);
     $res = curl_exec($ch);
-    curl_close($ch);
-    return is_string($res) ? $res : null;
+    $status = curl_getinfo($ch, CURLINFO_RESPONSE_CODE);
+    return is_string($res) && $status >= 200 && $status < 300 ? $res : null;
 }
 
 function pt_turnstile_ok(?string $token, string $ip): bool
 {
     $secret = pt_config()['turnstile_secret'];
-    if ($secret === '') return true; // not configured yet (docs/CONTENT-TODO.md §9)
+    if ($secret === '') {
+        if (pt_local_request()) return true;
+        throw new RuntimeException('Missing verification configuration');
+    }
     if (!$token) return false;
     $res = pt_post('https://challenges.cloudflare.com/turnstile/v0/siteverify', ['secret' => $secret, 'response' => $token, 'remoteip' => $ip]);
     $data = $res ? json_decode($res, true) : null;
-    return is_array($data) && !empty($data['success']);
+    return is_array($data) && !empty($data['success']) && is_string($data['hostname'] ?? null) && in_array(strtolower($data['hostname']), ['paradisetravels.lk','www.paradisetravels.lk'], true);
 }
 
 function pt_mail(string $to, string $subject, string $html, string $text, ?string $replyTo = null): bool
@@ -143,22 +265,35 @@ function pt_mail(string $to, string $subject, string $html, string $text, ?strin
         . "--$boundary\r\nContent-Type: text/html; charset=UTF-8\r\nContent-Transfer-Encoding: base64\r\n\r\n"
         . chunk_split(base64_encode($html))
         . "--$boundary--";
-    return mail($to, mb_encode_mimeheader($subject, 'UTF-8'), $body, implode("\r\n", $headers), '-f' . $cfg['mail_from']);
+    return @mail($to, mb_encode_mimeheader($subject, 'UTF-8'), $body, implode("\r\n", $headers), '-f' . $cfg['mail_from']);
 }
 
 /** Field reader: trims, caps length, returns '' when missing. Arrays come from `name[]` inputs. */
+function pt_invalid_field(string $name): never
+{
+    $ko = ($_POST['language'] ?? '') === 'ko';
+    pt_error(422, $ko ? '표시된 항목을 확인해 주세요.' : 'Please check the highlighted fields.', [$name => $ko ? '표시된 항목을 확인해 주세요.' : 'Please enter a valid value within the form limits.']);
+}
+
 function pt_field(string $name, int $max = 200): string
 {
-    $v = $_POST[$name] ?? '';
-    if (is_array($v)) return '';
-    return mb_substr(trim((string) $v), 0, $max);
+    $value = $_POST[$name] ?? '';
+    if (!is_string($value) || !mb_check_encoding($value, 'UTF-8')) pt_invalid_field($name);
+    $value = trim($value);
+    if (mb_strlen($value) > $max || preg_match('/[\x00-\x08\x0B\x0C\x0E-\x1F\x7F]/u', $value)) pt_invalid_field($name);
+    return $value;
 }
 
 function pt_list(string $name, int $maxItems = 20): array
 {
-    $v = $_POST[$name] ?? [];
-    $v = is_array($v) ? $v : [$v];
-    return array_slice(array_values(array_filter(array_map(fn ($s) => mb_substr(trim((string) $s), 0, 60), $v), 'strlen')), 0, $maxItems);
+    $value = $_POST[$name] ?? [];
+    if (!is_array($value) || count($value) > $maxItems) pt_invalid_field($name);
+    $result = [];
+    foreach ($value as $item) {
+        if (!is_string($item) || !mb_check_encoding($item, 'UTF-8') || mb_strlen($item) > 60 || preg_match('/[\x00-\x1F\x7F]/u', $item)) pt_invalid_field($name);
+        if (trim($item) !== '') $result[] = trim($item);
+    }
+    return array_values(array_unique($result));
 }
 
 /**
@@ -166,27 +301,39 @@ function pt_list(string $name, int $maxItems = 20): array
  */
 function pt_handle(string $kind, string $label, array $extra, ?callable $validate = null): never
 {
-    if (($_SERVER['REQUEST_METHOD'] ?? '') !== 'POST') pt_error(405, 'Please use the form on our website.');
+    try { pt_process($kind, $label, $extra, $validate); }
+    catch (Throwable $error) {
+        // Never return exception/transport/configuration details to a visitor.
+        $ko = ($_POST['language'] ?? '') === 'ko';
+        pt_error(503, $ko ? '전송 중 문제가 발생했습니다. ' . SITE_EMAIL . ' 또는 왓츠앱 ' . SITE_PHONE . '으로 연락해 주세요.' : 'We could not safely process your request. Please contact us by email or WhatsApp.');
+    }
+}
 
-    $ip = $_SERVER['HTTP_CF_CONNECTING_IP'] ?? $_SERVER['REMOTE_ADDR'] ?? 'unknown';
+function pt_process(string $kind, string $label, array $extra, ?callable $validate = null): never
+{
+    pt_request_guard();
+    $ip = pt_client_ip();
+    pt_receipt_cleanup();
     $lang = ($_POST['language'] ?? '') === 'ko' ? 'ko' : 'en';
     $ko = $lang === 'ko';
 
     if (pt_field('company_website') !== '') pt_success($kind, $lang); // honeypot: pretend success
-    if (getenv('PT_NO_RATE_LIMIT') !== '1' && pt_rate_limited($ip)) { // flag is only set by the local test server
+    if (!(getenv('PT_NO_RATE_LIMIT') === '1' && PHP_SAPI === 'cli-server' && pt_local_request()) && pt_rate_limited($ip)) { // flag is only set by the local test server
         pt_error(429, $ko ? '요청이 너무 많습니다. 잠시 후 다시 시도하시거나 왓츠앱으로 연락해 주세요.' : 'Too many requests — please wait a few minutes, or message us on WhatsApp.');
     }
-    if (!pt_turnstile_ok($_POST['cf-turnstile-response'] ?? null, $ip)) {
+    if (!pt_turnstile_ok(pt_field('cf-turnstile-response', 2048), $ip)) {
         pt_error(400, $ko ? '스팸 확인에 실패했습니다. 다시 시도해 주세요.' : 'The spam check failed. Please try again.');
     }
 
+    $preferred = pt_field('preferredContact', 20);
+    if ($preferred !== '' && !in_array($preferred, ['whatsapp','email','kakao','phone'], true)) pt_invalid_field('preferredContact');
     $data = [
         'name' => pt_field('name', 120),
         'email' => pt_field('email', 200),
         'phoneCode' => pt_field('phoneCode', 8),
         'phone' => pt_field('phone', 30),
         'country' => pt_field('country', 80),
-        'preferredContact' => in_array($_POST['preferredContact'] ?? '', ['whatsapp', 'email', 'kakao', 'phone'], true) ? $_POST['preferredContact'] : 'email',
+        'preferredContact' => $preferred ?: 'email',
         'page' => pt_field('page', 300),
         'utm_source' => pt_field('utm_source', 100),
         'utm_medium' => pt_field('utm_medium', 100),
@@ -205,6 +352,9 @@ function pt_handle(string $kind, string $label, array $extra, ?callable $validat
     $lead = ['kind' => $kind, 'receivedAt' => gmdate('c'), 'ip' => $ip] + $data + ['phone' => $phone];
     unset($lead['phoneCode']);
 
+    [$receipt, $duplicate] = pt_receipt_begin($kind, $data);
+    if ($duplicate) { flock($receipt, LOCK_UN); fclose($receipt); pt_success($kind, $lang); }
+
     // Staff email
     $rows = '';
     foreach ($lead as $k => $v) {
@@ -219,10 +369,15 @@ function pt_handle(string $kind, string $label, array $extra, ?callable $validat
     );
     $ok = pt_mail(pt_config()['mail_to'], "$label — {$data['name']}", $staffHtml, json_encode($lead, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE), $data['email']);
     if (!$ok) {
+        pt_receipt_finish($receipt, false);
+        flock($receipt, LOCK_UN); fclose($receipt);
         pt_error(502, $ko
             ? '전송 중 문제가 발생했습니다. ' . SITE_EMAIL . ' 또는 왓츠앱 ' . SITE_PHONE . '으로 연락해 주세요.'
             : 'Sorry — something went wrong sending your request. Please email ' . SITE_EMAIL . ' or WhatsApp ' . SITE_PHONE . '.');
     }
+
+    pt_receipt_finish($receipt, true);
+    flock($receipt, LOCK_UN); fclose($receipt);
 
     // Traveller confirmation (best effort)
     if ($ko) {
