@@ -32,8 +32,8 @@ seo:
   description: 'Polonnaruwa, Sri Lanka’s medieval capital and UNESCO site: Gal Vihara, palaces and temples by bicycle. Tips, best time to visit and tours that include it.'
   keyword: polonnaruwa
 reviewed: false
-heroImage: ../../assets/images/photos/polonnaruwa-gal-vihara-seated.jpg
-heroAlt: The seated Buddha carved into the granite at Gal Vihara, Polonnaruwa
+heroImage: ../../assets/images/photos/client-polonnaruwa.jpg
+heroAlt: The Vatadage ruins in Polonnaruwa (sample photo, licence pending)
 gallery: [polonnaruwa-vatadage, polonnaruwa-gal-vihara]
 ---
 

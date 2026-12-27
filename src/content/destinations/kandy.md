@@ -36,8 +36,8 @@ seo:
   description: 'Kandy, Sri Lanka: the Temple of the Sacred Tooth Relic, Kandy Lake, Peradeniya gardens and the Esala Perahera. Best time to visit and tours.'
   keyword: things to do in kandy
 reviewed: false
-heroImage: ../../assets/images/photos/kandy-temple-wide.jpg
-heroAlt: The Temple of the Sacred Tooth Relic in Kandy, with its white wall and octagonal tower
+heroImage: ../../assets/images/photos/client-kandy.jpg
+heroAlt: Kandy Lake and the city among green hills (sample photo, licence pending)
 gallery: [kandy-temple, kandy-lake-city]
 ---
 

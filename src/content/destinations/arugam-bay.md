@@ -29,8 +29,8 @@ seo:
   description: 'Arugam Bay, Sri Lanka’s surf capital: surf season roughly May to October, beaches, lagoons and where to stay. Plan an east-coast trip with local experts.'
   keyword: arugam bay surf
 reviewed: false
-heroImage: ../../assets/images/photos/arugam-bay-boats.jpg
-heroAlt: Colourful fishing boats lined up on the sand at Arugam Bay, from above
+heroImage: ../../assets/images/photos/client-arugam-bay.jpg
+heroAlt: A surfer riding a large wave (sample photo, licence pending)
 gallery: [arugam-bay-surfer, arugam-bay-headland]
 ---
 

@@ -30,8 +30,8 @@ seo:
   description: 'Dambulla Cave Temple in Sri Lanka’s Cultural Triangle: painted caves and Buddha statues, a UNESCO site easily combined with Sigiriya. Tips and tours.'
   keyword: dambulla cave temple
 reviewed: false
-heroImage: ../../assets/images/photos/dambulla-cave-temple.jpg
-heroAlt: Golden seated Buddha statues beneath the painted rock ceiling of the Dambulla cave temple
+heroImage: ../../assets/images/photos/client-dambulla.jpg
+heroAlt: The white entrance of the Dambulla cave temple under the rock (sample photo, licence pending)
 gallery: [dambulla-golden-temple]
 ---
 

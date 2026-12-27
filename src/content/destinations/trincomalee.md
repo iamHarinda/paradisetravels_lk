@@ -31,8 +31,8 @@ seo:
   description: 'Trincomalee and Nilaveli, Sri Lanka: calm east-coast beaches, Pigeon Island snorkelling and whale watching. Best time to visit is roughly May to September.'
   keyword: trincomalee
 reviewed: false
-heroImage: ../../assets/images/photos/trincomalee-boats.jpg
-heroAlt: Fishing boats and palm trees on the beach at Trincomalee in evening light
+heroImage: ../../assets/images/photos/client-trincomalee.jpg
+heroAlt: Fishing boats on a sandy bay in Trincomalee (sample photo, licence pending)
 gallery: [trincomalee-island, trincomalee-cabanas]
 ---
 

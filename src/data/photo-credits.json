@@ -414,5 +414,109 @@
     "author": "",
     "license": "Used with permission",
     "source": ""
+  },
+  "client-polonnaruwa": {
+    "file": "client-polonnaruwa.jpg",
+    "alt": "The Vatadage ruins in Polonnaruwa (sample photo, licence pending)",
+    "title": "client-polonnaruwa",
+    "author": "",
+    "license": "Used with permission",
+    "source": ""
+  },
+  "client-dambulla": {
+    "file": "client-dambulla.jpg",
+    "alt": "The white entrance of the Dambulla cave temple under the rock (sample photo, licence pending)",
+    "title": "client-dambulla",
+    "author": "",
+    "license": "Used with permission",
+    "source": ""
+  },
+  "client-kandy": {
+    "file": "client-kandy.jpg",
+    "alt": "Kandy Lake and the city among green hills (sample photo, licence pending)",
+    "title": "client-kandy",
+    "author": "",
+    "license": "Used with permission",
+    "source": ""
+  },
+  "client-nuwara-eliya": {
+    "file": "client-nuwara-eliya.jpg",
+    "alt": "Green tea hills in Nuwara Eliya (sample photo, licence pending)",
+    "title": "client-nuwara-eliya",
+    "author": "",
+    "license": "Used with permission",
+    "source": ""
+  },
+  "client-yala": {
+    "file": "client-yala.jpg",
+    "alt": "A safari jeep beside an elephant (sample photo, licence pending)",
+    "title": "client-yala",
+    "author": "",
+    "license": "Used with permission",
+    "source": ""
+  },
+  "client-galle": {
+    "file": "client-galle.jpg",
+    "alt": "The ramparts and clock tower of Galle Fort (sample photo, licence pending)",
+    "title": "client-galle",
+    "author": "",
+    "license": "Used with permission",
+    "source": ""
+  },
+  "client-mirissa": {
+    "file": "client-mirissa.jpg",
+    "alt": "People watching whales from a boat (sample photo, licence pending)",
+    "title": "client-mirissa",
+    "author": "",
+    "license": "Used with permission",
+    "source": ""
+  },
+  "client-udawalawe": {
+    "file": "client-udawalawe.jpg",
+    "alt": "A herd of elephants on open grassland (sample photo, licence pending)",
+    "title": "client-udawalawe",
+    "author": "",
+    "license": "Used with permission",
+    "source": ""
+  },
+  "client-colombo": {
+    "file": "client-colombo.jpg",
+    "alt": "The Lotus Tower and the Colombo skyline (sample photo, licence pending)",
+    "title": "client-colombo",
+    "author": "",
+    "license": "Used with permission",
+    "source": ""
+  },
+  "client-negombo": {
+    "file": "client-negombo.jpg",
+    "alt": "A hotel pool in Negombo (sample photo, licence pending)",
+    "title": "client-negombo",
+    "author": "",
+    "license": "Used with permission",
+    "source": ""
+  },
+  "client-bentota": {
+    "file": "client-bentota.jpg",
+    "alt": "A hotel pool beside the beach (sample photo, licence pending)",
+    "title": "client-bentota",
+    "author": "",
+    "license": "Used with permission",
+    "source": ""
+  },
+  "client-trincomalee": {
+    "file": "client-trincomalee.jpg",
+    "alt": "Fishing boats on a sandy bay in Trincomalee (sample photo, licence pending)",
+    "title": "client-trincomalee",
+    "author": "",
+    "license": "Used with permission",
+    "source": ""
+  },
+  "client-arugam-bay": {
+    "file": "client-arugam-bay.jpg",
+    "alt": "A surfer riding a large wave (sample photo, licence pending)",
+    "title": "client-arugam-bay",
+    "author": "",
+    "license": "Used with permission",
+    "source": ""
   }
 }

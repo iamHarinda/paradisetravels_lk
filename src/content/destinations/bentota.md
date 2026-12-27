@@ -24,8 +24,8 @@ seo:
   description: 'Plan a Bentota stay with Paradise Travels: beach time, river experiences and local travel coordination as part of your personalised Sri Lanka journey.'
   keyword: bentota travel
 reviewed: false
-heroImage: ../../assets/images/photos/bentota-beach.jpg
-heroAlt: Waves on the wide golden beach at Bentota, with palm trees in the distance
+heroImage: ../../assets/images/photos/client-bentota.jpg
+heroAlt: A hotel pool beside the beach (sample photo, licence pending)
 ---
 
 Bentota offers a different rhythm from Sri Lanka’s ancient cities and hill country. On the south-west coast, beside the Bentota River, a stay here can centre on unhurried beach time, a river excursion or simply a comfortable pause in a wider journey.

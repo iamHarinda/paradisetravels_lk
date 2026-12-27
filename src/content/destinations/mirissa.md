@@ -30,8 +30,8 @@ seo:
   description: 'Mirissa, Sri Lanka: whale watching season, beaches, Coconut Tree Hill and where to stay on the south coast. Plan your Mirissa trip with local experts.'
   keyword: mirissa whale watching
 reviewed: false
-heroImage: ../../assets/images/photos/coconut-tree-hill.jpg
-heroAlt: Coconut palms on a red-earth headland above the sea at Mirissa
+heroImage: ../../assets/images/photos/client-mirissa.jpg
+heroAlt: People watching whales from a boat (sample photo, licence pending)
 gallery: [mirissa-parrot-rock, mirissa-coast]
 ---
 

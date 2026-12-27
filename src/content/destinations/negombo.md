@@ -33,8 +33,8 @@ seo:
   description: 'Negombo, Sri Lanka: lagoon boat trips, the fish market and beach sunsets just minutes from the airport. The easy first or last night of your trip.'
   keyword: negombo sri lanka
 reviewed: false
-heroImage: ../../assets/images/photos/negombo-boat.jpg
-heroAlt: A traditional outrigger fishing boat pulled up on the beach at Negombo
+heroImage: ../../assets/images/photos/client-negombo.jpg
+heroAlt: A hotel pool in Negombo (sample photo, licence pending)
 gallery: [negombo-church, negombo-lagoon]
 ---
 

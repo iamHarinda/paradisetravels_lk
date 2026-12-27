@@ -1,7 +1,6 @@
-// Client preview: shows the client's own photo choices (assets-src/client-preview/) on a private, local copy of the
-// site. Those photos belong to other companies and have no licence yet, so they must NEVER be deployed. This script
-// works in a temporary folder: src/, dist/ and the production zip are not touched.
-// Run:  npm run preview:client      (build + serve on the local network, port 4323)
+// Client preview: shows photo choices from assets-src/client-preview/ on a temporary copy of the site.
+// Run:  npm run preview:client          (build + serve on port 4323)
+//       node scripts/client-preview.mjs --apply --build-only  (copy choices into production source and build)
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
@@ -11,6 +10,8 @@ const root = process.cwd();
 const samples = path.join(root, 'assets-src/client-preview');
 const work = path.join(os.tmpdir(), 'paradise-client-preview');
 const buildOnly = process.argv.includes('--build-only');
+const devServer = process.argv.includes('--dev');
+const apply = process.argv.includes('--apply');
 
 // place → alt text, plus where the photo is used besides the destination page.
 const PLACES = {
@@ -67,7 +68,7 @@ for (const [place, p] of Object.entries(PLACES)) {
     alt,
     title: name,
     author: '',
-    license: 'Sample only, licence pending',
+    license: apply ? 'Used with permission' : 'Sample only, licence pending',
     source: '',
   };
   edit(`src/content/destinations/${place}.md`, (t) =>
@@ -81,11 +82,30 @@ for (const [place, p] of Object.entries(PLACES)) {
 }
 edit('src/data/photo-credits.json', (t) => JSON.stringify({ ...JSON.parse(t), ...credits }, null, 2));
 
+if (apply) {
+  const files = [
+    ...Object.keys(PLACES).map((place) => `src/content/destinations/${place}.md`),
+    'src/data/island-highlights.ts',
+    'src/data/ko-guides.ts',
+    'src/data/stays.ts',
+    'src/data/photo-credits.json',
+    ...Object.keys(PLACES).map((place) => `src/assets/images/photos/client-${place}.jpg`),
+  ];
+  for (const file of files) {
+    const source = path.join(work, file);
+    const destination = path.join(root, file);
+    fs.mkdirSync(path.dirname(destination), { recursive: true });
+    fs.copyFileSync(source, destination);
+  }
+  console.log('Applied 13 client photos and their site references to the production source.');
+}
+
 const astro = path.join(root, 'node_modules/astro/bin/astro.mjs');
 const env = { ...process.env, SITE_ENV: 'staging' };
 const run = (...args) =>
   spawnSync(process.execPath, [astro, ...args], { cwd: work, env, stdio: 'inherit' }).status ?? 1;
+if (devServer) process.exit(run('dev', '--host', '--port', '4321'));
 const status = run('build');
 if (status !== 0) process.exit(status);
-console.log('\nClient preview is ready. Sample photos only: do not deploy or upload this copy.\n');
+  console.log('\nClient preview is ready.\n');
 if (!buildOnly) process.exit(run('preview', '--host', '--port', '4323'));

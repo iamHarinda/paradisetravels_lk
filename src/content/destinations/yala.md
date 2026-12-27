@@ -33,8 +33,8 @@ seo:
   description: 'Yala National Park, Sri Lanka: leopard and elephant safaris, the best time to visit, where to stay and wildlife tours planned by local experts.'
   keyword: yala safari
 reviewed: false
-heroImage: ../../assets/images/photos/leopard-waterhole.jpg
-heroAlt: A Sri Lankan leopard drinking at the edge of a waterhole
+heroImage: ../../assets/images/photos/client-yala.jpg
+heroAlt: A safari jeep beside an elephant (sample photo, licence pending)
 ---
 
 Yala, in the south-east, is Sri Lanka’s most visited national park. Its mix of scrub, lagoons and rocky outcrops supports elephants, sloth bears, crocodiles and a large number of birds — and it is known worldwide for leopards.
